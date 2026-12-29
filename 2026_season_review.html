@@ -1,0 +1,2384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>Fantasy Football &amp; Friends — 2026 Season Almanac</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+<style>
+  :root {
+    color-scheme: light;
+    /* Light Sports Broadsheet — OKLCH Warm Archival Paper & Ink (no pure #fff/#000) */
+    --paper: oklch(97.2% 0.009 86);
+    --paper-2: oklch(94.2% 0.012 84);
+    --paper-card: oklch(99.1% 0.004 86);
+    --paper-hover: oklch(92.2% 0.014 82);
+
+    --ink: oklch(19.5% 0.014 68);
+    --ink-2: oklch(36% 0.014 68);
+    --ink-muted: oklch(48.5% 0.014 68);
+
+    --rule: oklch(84.5% 0.012 80);
+    --rule-strong: oklch(24% 0.014 68);
+
+    /* Editorial Ink Accents */
+    --focus: oklch(44% 0.145 250);
+    --focus-soft: oklch(44% 0.145 250 / 0.09);
+    --focus-rule: oklch(44% 0.145 250 / 0.45);
+
+    --turf: oklch(43% 0.115 152);
+    --turf-soft: oklch(43% 0.115 152 / 0.11);
+
+    --crimson: oklch(49% 0.175 24);
+    --crimson-soft: oklch(49% 0.175 24 / 0.11);
+
+    --ochre: oklch(54% 0.13 72);
+    --ochre-soft: oklch(68% 0.13 78 / 0.16);
+
+    --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+    --font-cond: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+    --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    min-height: 100dvh;
+    line-height: 1.5;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  /* Compact Newspaper Nameplate */
+  .nameplate {
+    border-bottom: 1px solid var(--rule);
+    background: var(--paper-card);
+  }
+  .nameplate-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 14px 24px 12px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px 24px;
+  }
+  .nameplate-left {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 12px;
+  }
+  .edition-kicker {
+    font-family: var(--font-cond);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--turf);
+  }
+  h1 {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: clamp(1.45rem, 2.5vw, 1.95rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .nameplate-meta {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    color: var(--ink-muted);
+  }
+
+  /* Slim Sticky Team Switcher Bar */
+  .switcher-bar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: oklch(97.2% 0.009 86 / 0.94);
+    backdrop-filter: blur(8px);
+    border-bottom: 2px solid var(--rule-strong);
+  }
+  .switcher-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 9px 24px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 18px;
+  }
+  .switcher-controls {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .switcher-label {
+    font-family: var(--font-cond);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin-right: 4px;
+  }
+  .team-select {
+    background: var(--paper-card);
+    color: var(--ink);
+    border: 1px solid oklch(74% 0.014 78);
+    border-radius: 3px;
+    padding: 6px 10px;
+    font-family: var(--font-sans);
+    font-size: 0.86rem;
+    font-weight: 600;
+    min-width: 240px;
+    cursor: pointer;
+    transition: border-color 0.14s var(--ease);
+  }
+  .team-select:hover { border-color: var(--ink); }
+
+  .ctrl-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 32px;
+    padding: 0 10px;
+    background: var(--paper-card);
+    color: var(--ink);
+    border: 1px solid oklch(74% 0.014 78);
+    border-radius: 3px;
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: border-color 0.14s var(--ease), background-color 0.14s var(--ease);
+  }
+  .ctrl-btn:hover { border-color: var(--ink); background: var(--paper-2); }
+  .ctrl-btn[data-copied="true"] { border-color: var(--turf); color: var(--turf); }
+
+  .active-summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    color: var(--ink-2);
+  }
+  .active-summary strong { color: var(--ink); }
+  .sep { color: var(--rule); }
+
+  /* Main Container */
+  .wrap {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 18px 24px 72px;
+  }
+
+  /* Accessible Single-Row Editorial Tabs */
+  .tablist {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 2px;
+    border-bottom: 1px solid var(--rule);
+    margin-bottom: 24px;
+    scrollbar-width: none;
+    scroll-snap-type: inline proximity;
+  }
+  .tablist::-webkit-scrollbar { display: none; }
+  .tab-btn {
+    position: relative;
+    flex: none;
+    scroll-snap-align: start;
+    background: transparent;
+    color: var(--ink-muted);
+    border: 0;
+    padding: 10px 16px;
+    font-family: var(--font-cond);
+    font-size: 1.02rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: color 0.14s var(--ease);
+    white-space: nowrap;
+  }
+  .tab-btn:hover { color: var(--ink); }
+  .tab-btn[aria-selected="true"] { color: var(--ink); }
+  .tab-btn[aria-selected="true"]::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    border-block-end: 3px solid var(--ink);
+  }
+
+  .tab-panel[hidden] { display: none; }
+
+  /* Broadsheet Editorial Section Structure (No Card Soup) */
+  .section {
+    margin-bottom: 34px;
+  }
+  .section-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px 16px;
+    border-top: 2px solid var(--rule-strong);
+    padding-top: 10px;
+    margin-bottom: 14px;
+  }
+  .section-title-group {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .section-num {
+    font-family: var(--font-cond);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--turf);
+  }
+  .section-title {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: 1.32rem;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+  }
+  .section-dek {
+    font-size: 0.84rem;
+    color: var(--ink-muted);
+    margin: 2px 0 0;
+  }
+
+  /* Contextual Info Icon & Shared Popover */
+  .info-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    padding: 0;
+    border-radius: 50%;
+    border: 1px solid oklch(70% 0.014 74);
+    background: transparent;
+    color: var(--ink-muted);
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    flex-shrink: 0;
+    vertical-align: middle;
+    transition: border-color 0.14s, color 0.14s, background-color 0.14s;
+  }
+  .info-btn:hover, .info-btn[aria-expanded="true"] {
+    border-color: var(--focus);
+    color: var(--focus);
+    background: var(--focus-soft);
+  }
+
+  .info-popover {
+    position: fixed;
+    z-index: 100;
+    max-width: 290px;
+    padding: 10px 12px;
+    background: var(--ink);
+    color: var(--paper-card);
+    border-radius: 4px;
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    line-height: 1.45;
+    box-shadow: 0 8px 24px oklch(15% 0.01 70 / 0.22);
+    pointer-events: auto;
+  }
+  .info-popover[hidden] { display: none; }
+  .info-popover-title {
+    font-family: var(--font-cond);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: oklch(86% 0.09 82);
+    margin-bottom: 3px;
+  }
+
+  /* Editorial Tag (Sharp 2px corners, used sparingly) */
+  .tag {
+    display: inline-block;
+    padding: 2px 6px;
+    border-radius: 2px;
+    font-family: var(--font-cond);
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    border: 1px solid var(--rule);
+    background: var(--paper-2);
+    color: var(--ink-2);
+    white-space: nowrap;
+  }
+  .tag.turf { background: var(--turf-soft); color: var(--turf); border-color: oklch(43% 0.115 152 / 0.35); }
+  .tag.crimson { background: var(--crimson-soft); color: var(--crimson); border-color: oklch(49% 0.175 24 / 0.35); }
+  .tag.ochre { background: var(--ochre-soft); color: var(--ochre); border-color: oklch(54% 0.13 72 / 0.38); }
+  .tag.focus { background: var(--focus-soft); color: var(--focus); border-color: var(--focus-rule); }
+
+  /* Broadsheet KPI Strip (Ruled Columns, No Box Shadow) */
+  .kpi-strip {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    border-top: 2px solid var(--rule-strong);
+    border-bottom: 1px solid var(--rule);
+    background: var(--paper-card);
+  }
+  .kpi-cell {
+    padding: 16px 18px;
+    border-right: 1px solid var(--rule);
+  }
+  .kpi-cell:last-child { border-right: 0; }
+  .kpi-lbl {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-cond);
+    font-size: 0.84rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+  }
+  .kpi-val {
+    margin-top: 4px;
+    font-family: var(--font-cond);
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.05;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink);
+  }
+  .kpi-sub {
+    margin-top: 5px;
+    font-size: 0.8rem;
+    color: var(--ink-2);
+  }
+
+  /* Grids */
+  .grid { display: grid; gap: 24px; }
+  .g-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .g-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+  /* Championship Scorebug Matchup */
+  .champ-board {
+    display: grid;
+    grid-template-columns: 1fr 190px 1fr;
+    border: 1px solid var(--rule);
+    background: var(--paper-card);
+  }
+  .champ-side {
+    padding: 18px 20px;
+    cursor: pointer;
+    transition: background-color 0.14s var(--ease);
+    border-left: 4px solid transparent;
+  }
+  .champ-side:hover { background: var(--paper-2); }
+  .champ-side.active-focus {
+    background: var(--focus-soft);
+    border-left-color: var(--focus);
+  }
+  .champ-side.right-side {
+    border-left: 0;
+    border-right: 4px solid transparent;
+  }
+  .champ-side.right-side.active-focus {
+    border-right-color: var(--focus);
+  }
+  .champ-kicker {
+    font-family: var(--font-cond);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+  }
+  .champ-name {
+    margin: 4px 0 8px;
+    font-family: var(--font-serif);
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .champ-stats {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--ink-2);
+    line-height: 1.7;
+  }
+  .champ-mid {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 16px 12px;
+    border-left: 1px solid var(--rule);
+    border-right: 1px solid var(--rule);
+    background: var(--paper-2);
+    text-align: center;
+  }
+  .champ-vs {
+    font-family: var(--font-cond);
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: var(--ochre);
+  }
+  .champ-h2h {
+    margin-top: 6px;
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    color: var(--ink-2);
+    line-height: 1.6;
+  }
+
+  /* Broadsheet Tables (Fits 1280px cleanly, zero card wrapper) */
+  .table-region {
+    overflow-x: auto;
+    border-top: 1px solid var(--rule-strong);
+    border-bottom: 1px solid var(--rule-strong);
+    background: var(--paper-card);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.84rem;
+  }
+  th, td {
+    padding: 8px 8px;
+    text-align: left;
+    border-bottom: 1px solid var(--rule);
+    white-space: nowrap;
+  }
+  thead th {
+    background: var(--paper-2);
+    color: var(--ink-2);
+    font-family: var(--font-cond);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid var(--rule-strong);
+  }
+  th.sortable-th { padding: 0; }
+  .th-inner {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    padding: 0 6px;
+  }
+  th.num .th-inner { justify-content: flex-end; }
+  .sort-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 36px;
+    padding: 6px 2px;
+    background: transparent;
+    border: 0;
+    color: inherit;
+    font: inherit;
+    letter-spacing: inherit;
+    text-transform: inherit;
+    cursor: pointer;
+  }
+  .sort-btn:hover { color: var(--ink); }
+  th[aria-sort] .sort-btn { color: var(--ink); }
+  .sort-icon {
+    display: inline-block;
+    width: 9px;
+    font-size: 0.65rem;
+    opacity: 0.35;
+  }
+  th[aria-sort="ascending"] .sort-icon::after { content: "▲"; }
+  th[aria-sort="descending"] .sort-icon::after { content: "▼"; }
+  th:not([aria-sort]) .sort-icon::after { content: "⇅"; }
+  th[aria-sort] .sort-icon { opacity: 1; color: var(--focus); }
+
+  tbody tr:last-child td { border-bottom: 0; }
+  tbody tr.clickable { cursor: pointer; }
+  tbody tr.clickable:hover { background: var(--paper-hover); }
+  tbody tr.active-team { background: var(--focus-soft); }
+  tbody tr.active-team td:first-child { box-shadow: inset 3px 0 0 var(--focus); }
+
+  .num {
+    text-align: right;
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+  .pos { color: var(--turf); font-weight: 600; }
+  .neg { color: var(--crimson); font-weight: 600; }
+  .muted { color: var(--ink-muted); }
+  .team-cell-mgr {
+    font-size: 0.76rem;
+    color: var(--ink-muted);
+    margin-left: 4px;
+  }
+
+  /* Playoff Scorebug Rows & Trade Ledger */
+  .ledger {
+    border-top: 1px solid var(--rule);
+    background: var(--paper-card);
+  }
+  .scorebug-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .scorebug-row.highlight-row {
+    background: var(--focus-soft);
+    box-shadow: inset 3px 0 0 var(--focus);
+  }
+  .scorebug-kicker {
+    font-family: var(--font-cond);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ochre);
+    margin-bottom: 2px;
+  }
+  .scorebug-kicker.consol { color: var(--ink-muted); }
+  .scorebug-teams { font-size: 0.88rem; }
+  .scorebug-scores {
+    text-align: right;
+    white-space: nowrap;
+    flex-shrink: 0;
+    font-family: var(--font-mono);
+    font-size: 0.88rem;
+  }
+  .scorebug-proj {
+    font-size: 0.73rem;
+    color: var(--ink-muted);
+    margin-top: 2px;
+  }
+
+  .trade-row {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .trade-row.highlight-row {
+    background: var(--focus-soft);
+    box-shadow: inset 3px 0 0 var(--focus);
+  }
+  .trade-date {
+    font-family: var(--font-cond);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ochre);
+    margin-bottom: 5px;
+  }
+  .trade-body { font-size: 0.86rem; line-height: 1.6; }
+
+  /* Charts */
+  .chart-frame {
+    background: var(--paper-card);
+    border: 1px solid var(--rule);
+    padding: 16px 18px 14px;
+  }
+  .chart-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 4px;
+  }
+  .chart-title {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: 1.12rem;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+  }
+  .chart-sub {
+    margin: 0 0 12px;
+    font-size: 0.8rem;
+    color: var(--ink-muted);
+  }
+  .chart-box { position: relative; height: 340px; width: 100%; }
+  .chart-box.tall { height: 420px; }
+
+  /* Editorial Superlatives (Featured Strip + Ruled Ledger) */
+  .feature-awards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 24px;
+  }
+  .feature-award {
+    background: var(--paper-card);
+    border: 1px solid var(--rule);
+    border-top: 3px solid var(--rule-strong);
+    padding: 16px 18px;
+  }
+  .feature-award.active-winner {
+    border-top-color: var(--focus);
+    background: oklch(98.5% 0.008 250);
+  }
+  .award-kicker {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-cond);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ochre);
+  }
+  .award-winner {
+    margin: 5px 0 3px;
+    font-family: var(--font-serif);
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .award-stat {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--focus);
+    margin-bottom: 6px;
+  }
+  .award-desc {
+    font-size: 0.82rem;
+    color: var(--ink-2);
+    line-height: 1.48;
+  }
+
+  .ledger-awards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border-top: 1px solid var(--rule-strong);
+    border-left: 1px solid var(--rule);
+    background: var(--paper-card);
+  }
+  .ledger-award {
+    padding: 14px 16px;
+    border-right: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+  }
+  .ledger-award.active-winner {
+    background: var(--focus-soft);
+  }
+  .ledger-award .award-winner { font-size: 1.04rem; }
+
+  /* Heatmap */
+  .heat td {
+    text-align: center;
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.75rem;
+    padding: 7px 5px;
+  }
+  .heat td.team-col {
+    text-align: left;
+    font-family: var(--font-sans);
+    font-weight: 600;
+    font-size: 0.82rem;
+    padding-left: 10px;
+    position: sticky;
+    left: 0;
+    background: var(--paper-card);
+  }
+  .heat tr.active-team td.team-col { background: oklch(94.5% 0.015 250); }
+  .heat td.top3 { background: var(--turf-soft); color: var(--turf); font-weight: 600; }
+  .heat td.bot3 { background: var(--crimson-soft); color: var(--crimson); font-weight: 600; }
+
+  /* Deep Dive Team Banner */
+  .dd-banner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px 20px;
+    margin-bottom: 14px;
+  }
+  .dd-banner h2 {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: 1.7rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .dd-meta {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--ink-muted);
+  }
+
+  .week-select {
+    background: var(--paper-card);
+    color: var(--ink);
+    border: 1px solid oklch(74% 0.014 78);
+    border-radius: 3px;
+    padding: 6px 10px;
+    font-family: var(--font-sans);
+    font-size: 0.83rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  /* Responsive */
+  @media (max-width: 1024px) {
+    .g-2, .feature-awards, .ledger-awards { grid-template-columns: 1fr; }
+    .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .kpi-cell:nth-child(2) { border-right: 0; }
+    .kpi-cell:nth-child(1), .kpi-cell:nth-child(2) { border-bottom: 1px solid var(--rule); }
+    .champ-board { grid-template-columns: 1fr; }
+    .champ-mid { border-left: 0; border-right: 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+  }
+  @media (max-width: 640px) {
+    .nameplate-inner, .switcher-inner, .wrap { padding-left: 16px; padding-right: 16px; }
+    .kpi-strip { grid-template-columns: 1fr; }
+    .kpi-cell { border-right: 0; border-bottom: 1px solid var(--rule); }
+    .kpi-cell:last-child { border-bottom: 0; }
+    .team-select { min-width: 185px; }
+  }
+
+  @media (forced-colors: active) {
+    .tab-btn[aria-selected="true"]::after { border-block-end-color: Highlight; }
+    .tag, .ctrl-btn, .team-select, .chart-frame { border-color: CanvasText; }
+    tbody tr.active-team { outline: 2px solid Highlight; }
+  }
+</style>
+</head>
+<body>
+
+<header class="nameplate">
+  <div class="nameplate-inner">
+    <div class="nameplate-left">
+      <span class="edition-kicker">2026 Season Almanac</span>
+      <h1 id="masthead-title">Fantasy Football and Friends</h1>
+    </div>
+    <div class="nameplate-meta" id="masthead-meta">Yahoo League #429175 · 10 Teams · Half-PPR · Weeks 1–15 + Wk 16 Semis</div>
+  </div>
+</header>
+
+<div class="switcher-bar" role="region" aria-label="Team perspective controls">
+  <div class="switcher-inner">
+    <div class="switcher-controls">
+      <label class="switcher-label" for="team-select">Perspective</label>
+      <button type="button" class="ctrl-btn" id="btn-prev" aria-label="Previous team" title="Previous team ([)">← Prev</button>
+      <select id="team-select" class="team-select" aria-label="Select team to inspect"></select>
+      <button type="button" class="ctrl-btn" id="btn-next" aria-label="Next team" title="Next team (])">Next →</button>
+      <button type="button" class="ctrl-btn" id="btn-share" title="Copy direct link for this team">Copy Link</button>
+    </div>
+    <div class="active-summary" id="active-summary"></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="tablist" role="tablist" aria-label="Season almanac sections">
+    <button type="button" role="tab" class="tab-btn" id="tab-overview" data-tab="overview" aria-selected="true">Overview &amp; Standings</button>
+    <button type="button" role="tab" class="tab-btn" id="tab-deepdive" data-tab="deepdive" aria-selected="false">Team Deep Dive</button>
+    <button type="button" role="tab" class="tab-btn" id="tab-charts" data-tab="charts" aria-selected="false">Analytics &amp; Charts</button>
+    <button type="button" role="tab" class="tab-btn" id="tab-superlatives" data-tab="superlatives" aria-selected="false">League Superlatives</button>
+    <button type="button" role="tab" class="tab-btn" id="tab-heatmap" data-tab="heatmap" aria-selected="false">Heatmap &amp; Matchups</button>
+  </div>
+
+  <!-- TAB 1: OVERVIEW -->
+  <section id="panel-overview" class="tab-panel" role="tabpanel" aria-labelledby="tab-overview">
+    <div class="section kpi-strip" id="overview-kpis"></div>
+
+    <div class="section">
+      <div class="section-head">
+        <div>
+          <div class="section-title-group">
+            <span class="section-num">01 /</span>
+            <h2 class="section-title">Week 17 Championship Preview <button type="button" class="info-btn" data-info-title="Championship Preview" data-info="Head-to-head comparison of the two Week 16 semifinal winners heading into the Dec 29 – Jan 4 Championship Final. Click either team to switch perspective." aria-label="About Championship Preview">i</button></h2>
+          </div>
+          <p class="section-dek">Dec 29 – Jan 4 · Click either finalist to inspect their full season</p>
+        </div>
+        <span class="tag ochre">Championship Final</span>
+      </div>
+      <div class="champ-board" id="champ-preview"></div>
+    </div>
+
+    <div class="section">
+      <div class="section-head">
+        <div>
+          <div class="section-title-group">
+            <span class="section-num">02 /</span>
+            <h2 class="section-title" id="standings-heading">Final Regular Season Standings &amp; True Talent <button type="button" class="info-btn" data-info-title="Standings & True Talent" data-info="Final Weeks 1–15 standings paired with schedule-adjusted metrics (All-Play, Expected Wins, Luck) and Yahoo's post-draft grades. Click any column header to sort or any row to switch teams." aria-label="About Standings">i</button></h2>
+          </div>
+          <p class="section-dek">Click any column header to sort · Click any team row to switch perspective</p>
+        </div>
+      </div>
+      <div id="standings-status" class="sr-only" role="status"></div>
+      <div class="table-region" role="region" aria-labelledby="standings-heading" tabindex="0">
+        <table id="standings-table">
+          <caption class="sr-only">Final Regular Season Standings and True Talent Metrics</caption>
+          <thead>
+            <tr>
+              <th scope="col" class="sortable-th" data-type="number" aria-sort="ascending">
+                <div class="th-inner"><button type="button" class="sort-btn" commandfor="standings-table" command="--sort" aria-description="Sortable">Seed <span class="sort-icon" aria-hidden="true"></span></button></div>
+              </th>
+              <th scope="col" class="sortable-th" data-type="string">
+                <div class="th-inner"><button type="button" class="sort-btn" commandfor="standings-table" command="--sort" aria-description="Sortable">Team <span class="sort-icon" aria-hidden="true"></span></button></div>
+              </th>
+              <th scope="col" class="sortable-th num" data-type="number">
+                <div class="th-inner"><button type="button" class="sort-btn" commandfor="standings-table" command="--sort" aria-description="Sortable">W-L <span class="sort-icon" aria-hidden="true"></span></button></div>
+              </th>
+              <th scope="col" class="sortable-th num" data-type="number">
+                <div class="th-inner">
+                  <button type="button" class="sort-btn" commandfor="standings-table" command="--sort" aria-description="Sortable">PF <span class="sort-icon" aria-hidden="true"></span></button>
+                  <button type="button" class="info-btn" data-info-title="Points For (PF)" data-info="Total fantasy points scored across the 15-week regular season." aria-label="About PF">i</button>
+                </div>
+              </th>
+              <th scope="col" class="sortable-th num" data-type="number">
+                <div class="th-inner">
+                  <button type="button" class="sort-btn" commandfor="standings-table" command="--sort" aria-description="Sortable">PA <span class="sort-icon" aria-hidden="true"></span></button>
+                  <button type="button" class="info-btn" data-info-title="Points Against (PA)" data-info="Total points scored by opponents across Weeks 1–15. Higher PA means a tougher schedule." aria-label="About PA">i</button>
+                </div>
+              </th>
+              <th scope="col" class="sortable-th num" data-type="number">
+                <div class="th-inner">
+                  <button type="button" class="sort-btn" commandfor="standings-table" command="--sort" aria-description="Sortable">Diff <span class="sort-icon" aria-hidden="true"></span></button>
+                  <button type="button" class="info-btn" data-info-title="Point Differential" data-info="Points For minus Points Against across the 15-week regular season." aria-label="About Diff">i</button>
+                </div>
+              </th>
+              <th scope="col" class="sortable-th num" data-type="number">
+                <div class="th-inner">
+                  <button type="button" class="sort-btn" commandfor="standings-table" command="--sort" aria-description="Sortable">All-Play <span class="sort-icon" aria-hidden="true"></span></button>
+                  <button type="button" class="info-btn" data-info-title="All-Play Record" data-info="Hypothetical record if you played all 9 other teams every week (135 games total). Best pure measure of roster strength independent of schedule." aria-label="About All-Play">i</button>
+                </div>
+              </th>
+              <th scope="col" class="sortable-th num" data-type="number">
+                <div class="th-inner">
+                  <button type="button" class="sort-btn" commandfor="standings-table" command="--sort" aria-description="Sortable">Exp W <span class="sort-icon" aria-hidden="true"></span></button>
+                  <button type="button" class="info-btn" data-info-title="Expected Wins" data-info="All-Play Win % × 15 regular-season games. How many wins an average schedule would have produced." aria-label="About Expected Wins">i</button>
+                </div>
+              </th>
+              <th scope="col" class="sortable-th num" data-type="number">
+                <div class="th-inner">
+                  <button type="button" class="sort-btn" commandfor="standings-table" command="--sort" aria-description="Sortable">Luck <span class="sort-icon" aria-hidden="true"></span></button>
+                  <button type="button" class="info-btn" data-info-title="Schedule Luck" data-info="Actual Wins minus Expected Wins. Positive = benefited from opponent timing; negative = robbed by tough weekly matchups." aria-label="About Luck">i</button>
+                </div>
+              </th>
+              <th scope="col" class="sortable-th num" data-type="number">
+                <div class="th-inner">
+                  <button type="button" class="sort-btn" commandfor="standings-table" command="--sort" aria-description="Sortable">StdDev <span class="sort-icon" aria-hidden="true"></span></button>
+                  <button type="button" class="info-btn" data-info-title="Weekly StdDev" data-info="Standard deviation of weekly scores (Weeks 1–15). Lower = steady floor; higher = boom-or-bust volatility." aria-label="About StdDev">i</button>
+                </div>
+              </th>
+              <th scope="col" class="sortable-th num" data-type="number">
+                <div class="th-inner">
+                  <button type="button" class="sort-btn" commandfor="standings-table" command="--sort" aria-description="Sortable">vs Proj <span class="sort-icon" aria-hidden="true"></span></button>
+                  <button type="button" class="info-btn" data-info-title="vs Yahoo Projection" data-info="Average weekly points scored above or below Yahoo's pre-game lineup projection (Weeks 1–15)." aria-label="About vs Proj">i</button>
+                </div>
+              </th>
+              <th scope="col" class="sortable-th" data-type="number">
+                <div class="th-inner">
+                  <button type="button" class="sort-btn" commandfor="standings-table" command="--sort" aria-description="Sortable">Grade <span class="sort-icon" aria-hidden="true"></span></button>
+                  <button type="button" class="info-btn" data-info-title="Draft Grade" data-info="Yahoo's automated post-draft letter grade based on projected starter scoring." aria-label="About Draft Grade">i</button>
+                </div>
+              </th>
+              <th scope="col" class="sortable-th num" data-type="number">
+                <div class="th-inner"><button type="button" class="sort-btn" commandfor="standings-table" command="--sort" aria-description="Sortable">Moves <span class="sort-icon" aria-hidden="true"></span></button></div>
+              </th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="grid g-2">
+      <div class="section">
+        <div class="section-head">
+          <div>
+            <div class="section-title-group">
+              <span class="section-num">03 /</span>
+              <h2 class="section-title">Week 16 Playoff Results <button type="button" class="info-btn" data-info-title="Week 16 Postseason" data-info="Championship Semifinals (#1–#4) and Consolation Semifinals (#5–#8). Seeds #9 and #10 were eliminated after Week 15." aria-label="About Week 16 Results">i</button></h2>
+            </div>
+            <p class="section-dek">Actual scores vs. Yahoo pre-game projections</p>
+          </div>
+        </div>
+        <div class="ledger" id="playoff-results"></div>
+      </div>
+
+      <div class="section">
+        <div class="section-head">
+          <div>
+            <div class="section-title-group">
+              <span class="section-num">04 /</span>
+              <h2 class="section-title">Season Trade Log <button type="button" class="info-btn" data-info-title="Season Trades" data-info="Every completed trade before the Nov 28 league trade deadline." aria-label="About Trade Log">i</button></h2>
+            </div>
+            <p class="section-dek" id="trade-count-sub"></p>
+          </div>
+        </div>
+        <div class="ledger" id="trade-log"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 2: TEAM DEEP DIVE -->
+  <section id="panel-deepdive" class="tab-panel" role="tabpanel" aria-labelledby="tab-deepdive" hidden>
+    <div class="dd-banner">
+      <h2 id="dd-title">Team Deep Dive</h2>
+      <div class="dd-meta" id="dd-sub"></div>
+    </div>
+
+    <div class="section kpi-strip" id="dd-kpis"></div>
+
+    <div class="section">
+      <div class="chart-frame">
+        <div class="chart-head">
+          <h3 class="chart-title"><span id="dd-chart-title">Weekly Score vs. Yahoo Projection</span> <button type="button" class="info-btn" data-info-title="Weekly Score vs. Projection" data-info="Green bar = Win, Red bar = Loss, Ochre line = Yahoo pre-game projection. Teams #9 and #10 did not play a Week 16 matchup and show Weeks 1–15 only." aria-label="About Weekly Score chart">i</button></h3>
+        </div>
+        <p class="chart-sub">Green bar = Win · Red bar = Loss · Ochre line = Yahoo pre-game projection</p>
+        <div class="chart-box"><canvas id="chart-teamweeks"></canvas></div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-head">
+        <div>
+          <div class="section-title-group">
+            <span class="section-num">01 /</span>
+            <h2 class="section-title" id="dd-h2h-heading">Head-to-Head Record vs. League <button type="button" class="info-btn" data-info-title="Head-to-Head Ledger" data-info="Combined Weeks 1–15 regular season plus Week 16 playoff/consolation matchups against every opponent. Click any row to jump to that team." aria-label="About Head-to-Head">i</button></h2>
+          </div>
+          <p class="section-dek">Click any opponent row to switch perspective</p>
+        </div>
+      </div>
+      <div class="table-region" role="region" aria-labelledby="dd-h2h-heading" tabindex="0">
+        <table id="dd-h2h-table">
+          <thead>
+            <tr>
+              <th scope="col">Opponent</th>
+              <th scope="col" class="num">Record</th>
+              <th scope="col" class="num">Avg PF</th>
+              <th scope="col" class="num">Avg PA</th>
+              <th scope="col" class="num">Avg Margin</th>
+              <th scope="col">Game Log</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="grid g-2">
+      <div class="section">
+        <div class="section-head">
+          <div>
+            <div class="section-title-group">
+              <span class="section-num">02 /</span>
+              <h2 class="section-title" id="dd-draft-heading">Draft Audit <button type="button" class="info-btn" data-info-title="Draft Audit" data-info="All 15 draft picks compared against Week 16 rosters. 2026 Pts shows season totals for any player rostered in the league in Week 16 (— if unrostered)." aria-label="About Draft Audit">i</button></h2>
+            </div>
+            <p class="section-dek" id="dd-draft-sub"></p>
+          </div>
+        </div>
+        <div class="table-region" role="region" aria-labelledby="dd-draft-heading" tabindex="0">
+          <table id="dd-draft-table">
+            <thead>
+              <tr>
+                <th scope="col">Rd (Pick)</th>
+                <th scope="col">Player</th>
+                <th scope="col">Pos</th>
+                <th scope="col">Status</th>
+                <th scope="col" class="num">2026 Pts</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-head">
+          <div>
+            <div class="section-title-group">
+              <span class="section-num">03 /</span>
+              <h2 class="section-title" id="dd-roster-heading">Week 16 Roster <button type="button" class="info-btn" data-info-title="Week 16 Roster" data-info="Final Week 16 starters, bench, and IR slots with actual points, Yahoo pre-game projections, season totals, and how each player was acquired (Draft, Trade, or Waiver)." aria-label="About Week 16 Roster">i</button></h2>
+            </div>
+            <p class="section-dek" id="dd-roster-sub"></p>
+          </div>
+        </div>
+        <div class="table-region" role="region" aria-labelledby="dd-roster-heading" tabindex="0">
+          <table id="dd-roster-table">
+            <thead>
+              <tr>
+                <th scope="col">Slot</th>
+                <th scope="col">Player</th>
+                <th scope="col">Acq</th>
+                <th scope="col" class="num">Wk 16</th>
+                <th scope="col" class="num">Proj</th>
+                <th scope="col" class="num">Season</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 3: ANALYTICS & CHARTS -->
+  <section id="panel-charts" class="tab-panel" role="tabpanel" aria-labelledby="tab-charts" hidden>
+    <div class="section">
+      <div class="chart-frame">
+        <div class="chart-head">
+          <h3 class="chart-title">Weekly Standings Trajectory — Bump Chart (Weeks 1–15) <button type="button" class="info-btn" data-info-title="Weekly Rank Bump Chart" data-info="Tracks each team's live standings seed (1st at top, 10th at bottom) after every regular-season week, ranked by cumulative W-L and tiebroken by cumulative PF. Dashed line marks the Top-4 playoff cutoff." aria-label="About Bump Chart">i</button></h3>
+        </div>
+        <p class="chart-sub">Selected team highlighted in blue · Hover any line to inspect week-by-week seed &amp; record · Shaded band = Top-4 Playoff Zone</p>
+        <div class="chart-box tall"><canvas id="chart-bump"></canvas></div>
+      </div>
+    </div>
+
+    <div class="grid g-2 section">
+      <div class="chart-frame">
+        <div class="chart-head">
+          <h3 class="chart-title">True Talent vs. Actual Wins <button type="button" class="info-btn" data-info-title="Schedule Luck Scatter" data-info="Plots All-Play Expected Wins (horizontal) against Actual Wins (vertical). Teams above the dashed 45° diagonal won more than scoring deserved; teams below were robbed by schedule timing." aria-label="About Luck Scatter">i</button></h3>
+        </div>
+        <p class="chart-sub">Above diagonal = favorable schedule · Below = robbed by schedule</p>
+        <div class="chart-box"><canvas id="chart-luck"></canvas></div>
+      </div>
+
+      <div class="chart-frame">
+        <div class="chart-head">
+          <h3 class="chart-title">Points For vs. Points Against Quadrants <button type="button" class="info-btn" data-info-title="PF vs. PA Quadrants" data-info="Crosshairs mark the 10-team league averages for PF and PA. Top-left = dominant offense + soft slate; Top-right = strong team facing tough opponents; Bottom-right = tough break." aria-label="About PF vs PA">i</button></h3>
+        </div>
+        <p class="chart-sub">Dashed crosshairs mark league-average PF &amp; PA</p>
+        <div class="chart-box"><canvas id="chart-pfpa"></canvas></div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="chart-frame">
+        <div class="chart-head">
+          <h3 class="chart-title">Ceiling, Average &amp; Floor (Weeks 1–15) <button type="button" class="info-btn" data-info-title="Scoring Range" data-info="Each horizontal bar spans a team's lowest to highest regular-season score (Weeks 1–15), sorted by weekly average (ochre dot). Narrower bars indicate higher week-to-week consistency." aria-label="About Scoring Range">i</button></h3>
+        </div>
+        <p class="chart-sub">Sorted by weekly scoring average · Ochre dot = season mean · Highlighted bar = selected team</p>
+        <div class="chart-box tall"><canvas id="chart-range"></canvas></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 4: SUPERLATIVES -->
+  <section id="panel-superlatives" class="tab-panel" role="tabpanel" aria-labelledby="tab-superlatives" hidden>
+    <div class="section">
+      <div class="section-head">
+        <div>
+          <div class="section-title-group">
+            <span class="section-num">01 /</span>
+            <h2 class="section-title">Season-Defining Headlines <button type="button" class="info-btn" data-info-title="League Superlatives" data-info="All superlatives are calculated across the 15-week regular season (Weeks 1–15) so every team is judged on the same 15-game sample." aria-label="About Superlatives">i</button></h2>
+          </div>
+          <p class="section-dek">The three narratives that shaped the 2026 regular season</p>
+        </div>
+      </div>
+      <div class="feature-awards" id="awards-featured"></div>
+    </div>
+
+    <div class="section">
+      <div class="section-head">
+        <div>
+          <div class="section-title-group">
+            <span class="section-num">02 /</span>
+            <h2 class="section-title">League Record Book &amp; Honors</h2>
+          </div>
+          <p class="section-dek">Single-week extremes, variance, and management awards (Weeks 1–15)</p>
+        </div>
+      </div>
+      <div class="ledger-awards" id="awards-ledger"></div>
+    </div>
+  </section>
+
+  <!-- TAB 5: HEATMAP & MATCHUPS -->
+  <section id="panel-heatmap" class="tab-panel" role="tabpanel" aria-labelledby="tab-heatmap" hidden>
+    <div class="section">
+      <div class="section-head">
+        <div>
+          <div class="section-title-group">
+            <span class="section-num">01 /</span>
+            <h2 class="section-title" id="heat-heading">Weekly Scoring Heatmap (Weeks 1–16) <button type="button" class="info-btn" data-info-title="Weekly Heatmap" data-info="Green cells mark a Top-3 league score for that week; Red cells mark a Bottom-3 score. Dashes (—) in Week 16 indicate teams eliminated after Week 15." aria-label="About Heatmap">i</button></h2>
+          </div>
+          <p class="section-dek">Green = Top-3 weekly score · Red = Bottom-3 weekly score · Click any team row to switch perspective</p>
+        </div>
+      </div>
+      <div class="table-region" role="region" aria-labelledby="heat-heading" tabindex="0">
+        <table class="heat" id="heat-table"></table>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-head">
+        <div>
+          <div class="section-title-group">
+            <span class="section-num">02 /</span>
+            <h2 class="section-title" id="matchups-heading">Weekly Matchup Explorer <button type="button" class="info-btn" data-info-title="Matchup Explorer" data-info="Final head-to-head scores compared against Yahoo's pre-game lineup projections, actual-minus-projected delta for each team, and margin of victory." aria-label="About Matchup Explorer">i</button></h2>
+          </div>
+          <p class="section-dek">Winning team shown in forest green · Active team matchup highlighted</p>
+        </div>
+        <select id="week-select" class="week-select" aria-label="Select week"></select>
+      </div>
+      <div class="table-region" role="region" aria-labelledby="matchups-heading" tabindex="0">
+        <table id="week-matchups-table">
+          <thead>
+            <tr>
+              <th scope="col">Matchup</th>
+              <th scope="col" class="num">Actual</th>
+              <th scope="col" class="num">Proj</th>
+              <th scope="col" class="num">vs Proj</th>
+              <th scope="col" class="num">Margin</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="info-popover" class="info-popover" role="tooltip" hidden>
+  <div class="info-popover-title" id="info-popover-title"></div>
+  <div id="info-popover-body"></div>
+</div>
+
+<script id="fallback-data" type="application/json">{"meta":{"league_id":"429175","league_name":"Fantasy Football and Friends","season":2026,"teams_count":10,"scoring":"Half-PPR (0.5/rec), 4pt Pass TD, Fractional","roster":"QB, 2 WR, 2 RB, TE, W/R/T, K, DEF, 6 BN, 1 IR","playoffs":"4 teams, Weeks 16-17","regular_season_weeks":15,"my_team":"2024 - 2025 Champion","my_team_id":3,"my_manager":"Matthew","extracted_at":"2026-12-28"},"teams":[{"id":6,"rank":1,"playoff":true,"name":"Njigba Turtles 🐢","manager":"Ryan","w":12,"l":3,"t":0,"pf":1961.72,"pa":1431.1,"moves":40,"trades":2,"rating":855,"level":"Platinum","streak":"W-2","draft_grade":"D+","projected_record":"7-8-0","projected_finish":null},{"id":3,"rank":2,"playoff":true,"name":"2024 - 2025 Champion","manager":"Matthew","w":9,"l":6,"t":0,"pf":1736.16,"pa":1641.74,"moves":33,"trades":0,"rating":691,"level":"Silver","streak":"W-3","draft_grade":"D+","projected_record":"10-5-0","projected_finish":"3rd"},{"id":2,"rank":3,"playoff":true,"name":"Aww Shoughs","manager":"JP","w":9,"l":6,"t":0,"pf":1675.42,"pa":1647.46,"moves":10,"trades":0,"rating":588,"level":"Bronze","streak":"W-5","draft_grade":"C","projected_record":"8-7-0","projected_finish":"4th"},{"id":7,"rank":4,"playoff":true,"name":"Lost Season","manager":"Zachary","w":9,"l":6,"t":0,"pf":1554.14,"pa":1645.42,"moves":12,"trades":0,"rating":582,"level":"Bronze","streak":"W-4","draft_grade":"D-","projected_record":"6-9-0","projected_finish":"7th"},{"id":4,"rank":5,"playoff":false,"name":"Never Gonna Gibbs You Up","manager":"Jon","w":8,"l":7,"t":0,"pf":1787.14,"pa":1675.36,"moves":15,"trades":0,"rating":599,"level":"Bronze","streak":"L-2","draft_grade":"A","projected_record":"11-4-0","projected_finish":null},{"id":5,"rank":6,"playoff":false,"name":"Tray Taylor","manager":"Jesus Vieyra","w":7,"l":8,"t":0,"pf":1594.14,"pa":1617.84,"moves":9,"trades":1,"rating":573,"level":"Bronze","streak":"L-4","draft_grade":"F","projected_record":"6-9-0","projected_finish":null},{"id":10,"rank":7,"playoff":false,"name":"Golden Hour","manager":"Jason","w":6,"l":9,"t":0,"pf":1618.88,"pa":1733.88,"moves":23,"trades":1,"rating":709,"level":"Gold","streak":"W-1","draft_grade":"F","projected_record":"3-12-0","projected_finish":"10th"},{"id":9,"rank":8,"playoff":false,"name":"Cash 4 Clunkers","manager":"Daniel","w":6,"l":9,"t":0,"pf":1546.18,"pa":1688.04,"moves":5,"trades":0,"rating":580,"level":"Bronze","streak":"L-3","draft_grade":"D+","projected_record":"6-9-0","projected_finish":null},{"id":1,"rank":9,"playoff":false,"name":"Trade Deadline 11/28","manager":"L (Commish)","w":5,"l":10,"t":0,"pf":1568.12,"pa":1765.58,"moves":53,"trades":0,"rating":691,"level":"Silver","streak":"L-4","draft_grade":"B-","projected_record":"11-4-0","projected_finish":"1st"},{"id":8,"rank":10,"playoff":false,"name":"Straight Up MID 🗑️","manager":"Marvince","w":4,"l":11,"t":0,"pf":1527.82,"pa":1723.3,"moves":29,"trades":0,"rating":582,"level":"Bronze","streak":"L-1","draft_grade":"D+","projected_record":"7-8-0","projected_finish":null}],"matchups":[{"w":1,"a":"2024 - 2025 Champion","sa":130.86,"pa":108.73,"b":"Never Gonna Gibbs You Up","sb":101.02,"pb":114.88,"type":"reg"},{"w":1,"a":"Trade Deadline 11/28","sa":99.52,"pa":101.91,"b":"Lost Season","sb":89.76,"pb":111.14,"type":"reg"},{"w":1,"a":"Aww Shoughs","sa":137.56,"pa":96.41,"b":"Njigba Turtles 🐢","sb":152.26,"pb":112.14,"type":"reg"},{"w":1,"a":"Tray Taylor","sa":122.16,"pa":109.84,"b":"Straight Up MID 🗑️","sb":87.76,"pb":107.85,"type":"reg"},{"w":1,"a":"Cash 4 Clunkers","sa":141.9,"pa":108.04,"b":"Golden Hour","sb":128.9,"pb":102.52,"type":"reg"},{"w":2,"a":"2024 - 2025 Champion","sa":149.92,"pa":120.31,"b":"Aww Shoughs","sb":86.12,"pb":107.86,"type":"reg"},{"w":2,"a":"Trade Deadline 11/28","sa":112.28,"pa":98.67,"b":"Cash 4 Clunkers","sb":118.76,"pb":107.71,"type":"reg"},{"w":2,"a":"Never Gonna Gibbs You Up","sa":106.96,"pa":116.91,"b":"Golden Hour","sb":86.66,"pb":88.52,"type":"reg"},{"w":2,"a":"Tray Taylor","sa":72.88,"pa":103.66,"b":"Lost Season","sb":100.08,"pb":106.85,"type":"reg"},{"w":2,"a":"Njigba Turtles 🐢","sa":121.94,"pa":114.19,"b":"Straight Up MID 🗑️","sb":101.4,"pb":108.15,"type":"reg"},{"w":3,"a":"2024 - 2025 Champion","sa":122.86,"pa":118.87,"b":"Njigba Turtles 🐢","sb":99.4,"pb":114.11,"type":"reg"},{"w":3,"a":"Trade Deadline 11/28","sa":110.24,"pa":106.53,"b":"Never Gonna Gibbs You Up","sb":150.18,"pb":118.32,"type":"reg"},{"w":3,"a":"Aww Shoughs","sa":122.5,"pa":106.16,"b":"Golden Hour","sb":80.98,"pb":102.71,"type":"reg"},{"w":3,"a":"Tray Taylor","sa":108.78,"pa":107.61,"b":"Cash 4 Clunkers","sb":104.04,"pb":108.91,"type":"reg"},{"w":3,"a":"Lost Season","sa":87.74,"pa":94.41,"b":"Straight Up MID 🗑️","sb":82.04,"pb":92.87,"type":"reg"},{"w":4,"a":"2024 - 2025 Champion","sa":101.52,"pa":116.62,"b":"Golden Hour","sb":128.08,"pb":110.13,"type":"reg"},{"w":4,"a":"Trade Deadline 11/28","sa":79.1,"pa":105.07,"b":"Aww Shoughs","sb":145.74,"pb":110.17,"type":"reg"},{"w":4,"a":"Never Gonna Gibbs You Up","sa":108.32,"pa":121.44,"b":"Tray Taylor","sb":94.52,"pb":110.07,"type":"reg"},{"w":4,"a":"Njigba Turtles 🐢","sa":90.56,"pa":116.68,"b":"Lost Season","sb":121.28,"pb":104.52,"type":"reg"},{"w":4,"a":"Straight Up MID 🗑️","sa":105.08,"pa":103.14,"b":"Cash 4 Clunkers","sb":118.5,"pb":116.96,"type":"reg"},{"w":5,"a":"2024 - 2025 Champion","sa":114.9,"pa":113.21,"b":"Trade Deadline 11/28","sb":115.56,"pb":112.12,"type":"reg"},{"w":5,"a":"Aww Shoughs","sa":91.54,"pa":108.45,"b":"Tray Taylor","sb":138.0,"pb":109.7,"type":"reg"},{"w":5,"a":"Never Gonna Gibbs You Up","sa":149.86,"pa":118.41,"b":"Straight Up MID 🗑️","sb":127.88,"pb":97.69,"type":"reg"},{"w":5,"a":"Njigba Turtles 🐢","sa":150.78,"pa":109.23,"b":"Golden Hour","sb":118.84,"pb":115.95,"type":"reg"},{"w":5,"a":"Lost Season","sa":139.52,"pa":94.74,"b":"Cash 4 Clunkers","sb":131.24,"pb":124.34,"type":"reg"},{"w":6,"a":"2024 - 2025 Champion","sa":104.3,"pa":98.45,"b":"Tray Taylor","sb":100.28,"pb":108.7,"type":"reg"},{"w":6,"a":"Trade Deadline 11/28","sa":101.68,"pa":105.04,"b":"Golden Hour","sb":112.74,"pb":112.91,"type":"reg"},{"w":6,"a":"Aww Shoughs","sa":97.2,"pa":117.21,"b":"Straight Up MID 🗑️","sb":99.14,"pb":93.81,"type":"reg"},{"w":6,"a":"Never Gonna Gibbs You Up","sa":66.66,"pa":108.09,"b":"Lost Season","sb":85.18,"pb":99.57,"type":"reg"},{"w":6,"a":"Njigba Turtles 🐢","sa":120.94,"pa":114.92,"b":"Cash 4 Clunkers","sb":99.02,"pb":114.41,"type":"reg"},{"w":7,"a":"2024 - 2025 Champion","sa":91.98,"pa":107.17,"b":"Straight Up MID 🗑️","sb":97.76,"pb":102.66,"type":"reg"},{"w":7,"a":"Trade Deadline 11/28","sa":99.44,"pa":116.68,"b":"Njigba Turtles 🐢","sb":110.12,"pb":124.1,"type":"reg"},{"w":7,"a":"Aww Shoughs","sa":118.72,"pa":123.39,"b":"Lost Season","sb":78.2,"pb":97.4,"type":"reg"},{"w":7,"a":"Never Gonna Gibbs You Up","sa":116.72,"pa":112.79,"b":"Cash 4 Clunkers","sb":129.58,"pb":115.79,"type":"reg"},{"w":7,"a":"Tray Taylor","sa":114.22,"pa":112.86,"b":"Golden Hour","sb":99.3,"pb":105.64,"type":"reg"},{"w":8,"a":"2024 - 2025 Champion","sa":130.06,"pa":115.18,"b":"Lost Season","sb":76.38,"pb":108.17,"type":"reg"},{"w":8,"a":"Trade Deadline 11/28","sa":108.46,"pa":102.21,"b":"Tray Taylor","sb":138.28,"pb":111.01,"type":"reg"},{"w":8,"a":"Aww Shoughs","sa":98.98,"pa":105.55,"b":"Cash 4 Clunkers","sb":103.4,"pb":116.95,"type":"reg"},{"w":8,"a":"Never Gonna Gibbs You Up","sa":93.4,"pa":112.57,"b":"Njigba Turtles 🐢","sb":134.88,"pb":126.42,"type":"reg"},{"w":8,"a":"Straight Up MID 🗑️","sa":92.52,"pa":94.84,"b":"Golden Hour","sb":124.9,"pb":120.95,"type":"reg"},{"w":9,"a":"2024 - 2025 Champion","sa":117.06,"pa":112.3,"b":"Cash 4 Clunkers","sb":67.3,"pb":107.88,"type":"reg"},{"w":9,"a":"Trade Deadline 11/28","sa":119.66,"pa":105.89,"b":"Straight Up MID 🗑️","sb":111.88,"pb":107.16,"type":"reg"},{"w":9,"a":"Aww Shoughs","sa":113.56,"pa":119.64,"b":"Never Gonna Gibbs You Up","sb":103.58,"pb":119.59,"type":"reg"},{"w":9,"a":"Tray Taylor","sa":102.52,"pa":103.89,"b":"Njigba Turtles 🐢","sb":132.28,"pb":118.32,"type":"reg"},{"w":9,"a":"Lost Season","sa":86.32,"pa":107.71,"b":"Golden Hour","sb":132.98,"pb":121.52,"type":"reg"},{"w":10,"a":"2024 - 2025 Champion","sa":112.64,"pa":104.34,"b":"Never Gonna Gibbs You Up","sb":202.56,"pb":121.12,"type":"reg"},{"w":10,"a":"Trade Deadline 11/28","sa":127.82,"pa":105.26,"b":"Lost Season","sb":76.76,"pb":99.12,"type":"reg"},{"w":10,"a":"Aww Shoughs","sa":76.88,"pa":106.09,"b":"Njigba Turtles 🐢","sb":169.82,"pb":126.34,"type":"reg"},{"w":10,"a":"Tray Taylor","sa":106.16,"pa":108.56,"b":"Straight Up MID 🗑️","sb":96.3,"pb":98.5,"type":"reg"},{"w":10,"a":"Cash 4 Clunkers","sa":97.72,"pa":115.01,"b":"Golden Hour","sb":114.28,"pb":117.28,"type":"reg"},{"w":11,"a":"2024 - 2025 Champion","sa":106.46,"pa":113.55,"b":"Aww Shoughs","sb":129.04,"pb":110.81,"type":"reg"},{"w":11,"a":"Trade Deadline 11/28","sa":119.26,"pa":114.59,"b":"Cash 4 Clunkers","sb":101.26,"pb":112.27,"type":"reg"},{"w":11,"a":"Never Gonna Gibbs You Up","sa":111.8,"pa":113.99,"b":"Golden Hour","sb":84.44,"pb":106.43,"type":"reg"},{"w":11,"a":"Tray Taylor","sa":133.5,"pa":106.4,"b":"Lost Season","sb":83.4,"pb":104.03,"type":"reg"},{"w":11,"a":"Njigba Turtles 🐢","sa":128.96,"pa":118.58,"b":"Straight Up MID 🗑️","sb":61.6,"pb":100.35,"type":"reg"},{"w":12,"a":"2024 - 2025 Champion","sa":61.04,"pa":103.68,"b":"Njigba Turtles 🐢","sb":149.86,"pb":129.52,"type":"reg"},{"w":12,"a":"Trade Deadline 11/28","sa":98.6,"pa":110.71,"b":"Never Gonna Gibbs You Up","sb":147.6,"pb":102.46,"type":"reg"},{"w":12,"a":"Aww Shoughs","sa":116.3,"pa":117.01,"b":"Golden Hour","sb":113.72,"pb":97.61,"type":"reg"},{"w":12,"a":"Tray Taylor","sa":79.34,"pa":97.27,"b":"Cash 4 Clunkers","sb":131.42,"pb":104.66,"type":"reg"},{"w":12,"a":"Lost Season","sa":154.5,"pa":106.18,"b":"Straight Up MID 🗑️","sb":113.52,"pb":97.71,"type":"reg"},{"w":13,"a":"2024 - 2025 Champion","sa":124.08,"pa":110.33,"b":"Golden Hour","sb":105.76,"pb":96.53,"type":"reg"},{"w":13,"a":"Trade Deadline 11/28","sa":73.1,"pa":117.11,"b":"Aww Shoughs","sb":91.96,"pb":112.68,"type":"reg"},{"w":13,"a":"Never Gonna Gibbs You Up","sa":115.82,"pa":114.94,"b":"Tray Taylor","sb":99.14,"pb":91.88,"type":"reg"},{"w":13,"a":"Njigba Turtles 🐢","sa":133.9,"pa":134.98,"b":"Lost Season","sb":137.68,"pb":106.99,"type":"reg"},{"w":13,"a":"Straight Up MID 🗑️","sa":112.26,"pa":95.4,"b":"Cash 4 Clunkers","sb":61.32,"pb":98.2,"type":"reg"},{"w":14,"a":"2024 - 2025 Champion","sa":122.84,"pa":108.71,"b":"Trade Deadline 11/28","sb":98.04,"pb":111.68,"type":"reg"},{"w":14,"a":"Aww Shoughs","sa":109.18,"pa":112.26,"b":"Tray Taylor","sb":99.78,"pb":112.95,"type":"reg"},{"w":14,"a":"Never Gonna Gibbs You Up","sa":98.28,"pa":87.06,"b":"Straight Up MID 🗑️","sb":138.68,"pb":106.82,"type":"reg"},{"w":14,"a":"Njigba Turtles 🐢","sa":160.22,"pa":129.11,"b":"Golden Hour","sb":54.5,"pb":71.17,"type":"reg"},{"w":14,"a":"Lost Season","sa":108.84,"pa":105.19,"b":"Cash 4 Clunkers","sb":97.64,"pb":94.23,"type":"reg"},{"w":15,"a":"2024 - 2025 Champion","sa":145.64,"pa":123.15,"b":"Tray Taylor","sb":84.58,"pb":110.0,"type":"reg"},{"w":15,"a":"Trade Deadline 11/28","sa":105.36,"pa":106.86,"b":"Golden Hour","sb":132.8,"pb":109.63,"type":"reg"},{"w":15,"a":"Aww Shoughs","sa":140.14,"pa":113.9,"b":"Straight Up MID 🗑️","sb":100.0,"pb":108.59,"type":"reg"},{"w":15,"a":"Never Gonna Gibbs You Up","sa":114.38,"pa":117.35,"b":"Lost Season","sb":128.5,"pb":110.28,"type":"reg"},{"w":15,"a":"Njigba Turtles 🐢","sa":105.8,"pa":126.64,"b":"Cash 4 Clunkers","sb":43.08,"pb":97.59,"type":"reg"},{"w":16,"a":"2024 - 2025 Champion","sa":130.64,"pa":122.68,"b":"Aww Shoughs","sb":69.5,"pb":112.65,"type":"champ_semi"},{"w":16,"a":"Njigba Turtles 🐢","sa":125.82,"pa":122.51,"b":"Lost Season","sb":91.24,"pb":114.04,"type":"champ_semi"},{"w":16,"a":"Never Gonna Gibbs You Up","sa":98.64,"pa":120.1,"b":"Cash 4 Clunkers","sb":69.8,"pb":94.32,"type":"consol_semi"},{"w":16,"a":"Tray Taylor","sa":94.44,"pa":112.44,"b":"Golden Hour","sb":92.28,"pb":106.37,"type":"consol_semi"}],"trades":[{"date":"2026-10-07","team_a":"Tray Taylor","a_got":["Omarion Hampton (RB)","Braelon Allen (RB)"],"team_b":"Njigba Turtles 🐢","b_got":["Matthew Golden (WR)"]},{"date":"2026-11-24","team_a":"Njigba Turtles 🐢","a_got":["Chris Olave (WR)","Rachaad White (RB)"],"team_b":"Golden Hour","b_got":["Blake Corum (RB)","DJ Moore (WR)"]}],"drafts":{"1":[{"rd":1,"ovr":6,"player":"Christian McCaffrey","nfl":"SF","pos":"RB","status":"Starter","season_pts":289.1},{"rd":2,"ovr":15,"player":"Chase Brown","nfl":"Cin","pos":"RB","status":"Bench","season_pts":153.2},{"rd":3,"ovr":26,"player":"Nico Collins","nfl":"Hou","pos":"WR","status":"Starter","season_pts":147.8},{"rd":4,"ovr":35,"player":"Rashee Rice","nfl":"KC","pos":"WR","status":"Bench","season_pts":104.1},{"rd":5,"ovr":46,"player":"Garrett Wilson","nfl":"NYJ","pos":"WR","status":"Bench","season_pts":164.0},{"rd":6,"ovr":55,"player":"Quinshon Judkins","nfl":"Cle","pos":"RB","status":"Bench","season_pts":117.2},{"rd":7,"ovr":66,"player":"Drake Maye","nfl":"NE","pos":"QB","status":"Dropped","season_pts":null},{"rd":8,"ovr":75,"player":"Jonathon Brooks","nfl":"Car","pos":"RB","status":"Dropped","season_pts":null},{"rd":9,"ovr":86,"player":"Mike Evans","nfl":"SF","pos":"WR","status":"Starter","season_pts":123.1},{"rd":10,"ovr":95,"player":"Alec Pierce","nfl":"Ind","pos":"WR","status":"Dropped","season_pts":null},{"rd":11,"ovr":106,"player":"Travis Kelce","nfl":"KC","pos":"TE","status":"Starter","season_pts":160.4},{"rd":12,"ovr":115,"player":"Stefon Diggs","nfl":"Was","pos":"WR","status":"Bench","season_pts":131.6},{"rd":13,"ovr":126,"player":"Josh Jacobs","nfl":"GB","pos":"RB","status":"Bench","season_pts":85.7},{"rd":14,"ovr":135,"player":"Jonah Coleman","nfl":"Den","pos":"RB","status":"Dropped","season_pts":149.6},{"rd":15,"ovr":146,"player":"Tyler Allgeier","nfl":"Ari","pos":"RB","status":"Dropped","season_pts":140.7}],"2":[{"rd":1,"ovr":2,"player":"Bijan Robinson","nfl":"Atl","pos":"RB","status":"Bench","season_pts":240.6},{"rd":2,"ovr":19,"player":"A.J. Brown","nfl":"NE","pos":"WR","status":"IR","season_pts":18.3},{"rd":3,"ovr":22,"player":"Ashton Jeanty","nfl":"LV","pos":"RB","status":"Starter","season_pts":218.1},{"rd":4,"ovr":39,"player":"Malik Nabers","nfl":"NYG","pos":"WR","status":"Starter","season_pts":165.1},{"rd":5,"ovr":42,"player":"Luther Burden III","nfl":"Chi","pos":"WR","status":"Starter","season_pts":161.1},{"rd":6,"ovr":59,"player":"Sam LaPorta","nfl":"Det","pos":"TE","status":"Bench","season_pts":109.7},{"rd":7,"ovr":62,"player":"TreVeyon Henderson","nfl":"NE","pos":"RB","status":"Dropped","season_pts":null},{"rd":8,"ovr":79,"player":"Caleb Williams","nfl":"Chi","pos":"QB","status":"Starter","season_pts":234.46},{"rd":9,"ovr":82,"player":"Brandon Aubrey","nfl":"Dal","pos":"K","status":"Starter","season_pts":134.0},{"rd":10,"ovr":99,"player":"George Kittle","nfl":"SF","pos":"TE","status":"Starter","season_pts":173.4},{"rd":11,"ovr":102,"player":"De'Zhaun Stribling","nfl":"SF","pos":"WR","status":"Dropped","season_pts":null},{"rd":12,"ovr":119,"player":"Rachaad White","nfl":"Was","pos":"RB","status":"Dropped","season_pts":null},{"rd":13,"ovr":122,"player":"Seahawks","nfl":"Sea","pos":"DEF","status":"Starter","season_pts":126.0},{"rd":14,"ovr":139,"player":"Woody Marks","nfl":"Hou","pos":"RB","status":"Dropped","season_pts":103.1},{"rd":15,"ovr":142,"player":"Tyler Shough","nfl":"NO","pos":"QB","status":"Bench","season_pts":192.12}],"3":[{"rd":1,"ovr":3,"player":"Ja'Marr Chase","nfl":"Cin","pos":"WR","status":"Starter","season_pts":238.2},{"rd":2,"ovr":18,"player":"Kenneth Walker III","nfl":"KC","pos":"RB","status":"Starter","season_pts":249.8},{"rd":3,"ovr":23,"player":"Josh Allen","nfl":"Buf","pos":"QB","status":"Starter","season_pts":367.72},{"rd":4,"ovr":38,"player":"Jeremiyah Love","nfl":"Ari","pos":"RB","status":"Bench","season_pts":60.2},{"rd":5,"ovr":43,"player":"Davante Adams","nfl":"LAR","pos":"WR","status":"IR","season_pts":87.0},{"rd":6,"ovr":58,"player":"David Montgomery","nfl":"Hou","pos":"RB","status":"Dropped","season_pts":null},{"rd":7,"ovr":63,"player":"Tony Pollard","nfl":"Ten","pos":"RB","status":"Starter","season_pts":220.4},{"rd":8,"ovr":78,"player":"Quentin Johnston","nfl":"LAC","pos":"WR","status":"Dropped","season_pts":null},{"rd":9,"ovr":83,"player":"Brian Thomas Jr.","nfl":"Jax","pos":"WR","status":"Dropped","season_pts":null},{"rd":10,"ovr":98,"player":"Courtland Sutton","nfl":"Den","pos":"WR","status":"Dropped","season_pts":null},{"rd":11,"ovr":103,"player":"Jayden Reed","nfl":"GB","pos":"WR","status":"Dropped","season_pts":null},{"rd":12,"ovr":118,"player":"Mark Andrews","nfl":"Bal","pos":"TE","status":"Dropped","season_pts":null},{"rd":13,"ovr":123,"player":"Eagles","nfl":"Phi","pos":"DEF","status":"Dropped","season_pts":null},{"rd":14,"ovr":138,"player":"Chris Rodriguez Jr.","nfl":"Jax","pos":"RB","status":"Dropped","season_pts":null},{"rd":15,"ovr":143,"player":"Jake Bates","nfl":"Det","pos":"K","status":"Dropped","season_pts":132.0}],"4":[{"rd":1,"ovr":1,"player":"Jahmyr Gibbs","nfl":"Det","pos":"RB","status":"Starter","season_pts":354.1},{"rd":2,"ovr":20,"player":"George Pickens","nfl":"Dal","pos":"WR","status":"Starter","season_pts":193.9},{"rd":3,"ovr":21,"player":"Kyren Williams","nfl":"LAR","pos":"RB","status":"Bench","season_pts":185.3},{"rd":4,"ovr":40,"player":"Cam Skattebo","nfl":"NYG","pos":"RB","status":"Starter","season_pts":126.1},{"rd":5,"ovr":41,"player":"Jaylen Waddle","nfl":"Den","pos":"WR","status":"Bench","season_pts":114.5},{"rd":6,"ovr":60,"player":"Jalen Hurts","nfl":"Phi","pos":"QB","status":"Dropped","season_pts":null},{"rd":7,"ovr":61,"player":"Parker Washington","nfl":"Jax","pos":"WR","status":"Starter","season_pts":140.8},{"rd":8,"ovr":80,"player":"Harold Fannin Jr.","nfl":"Cle","pos":"TE","status":"Starter","season_pts":149.7},{"rd":9,"ovr":81,"player":"Carnell Tate","nfl":"Ten","pos":"WR","status":"Bench","season_pts":142.7},{"rd":10,"ovr":100,"player":"Jacory Croskey-Merritt","nfl":"Was","pos":"RB","status":"Starter","season_pts":119.2},{"rd":11,"ovr":101,"player":"Jordan Mason","nfl":"Min","pos":"RB","status":"Bench","season_pts":81.8},{"rd":12,"ovr":120,"player":"Brock Purdy","nfl":"SF","pos":"QB","status":"Starter","season_pts":307.18},{"rd":13,"ovr":121,"player":"Keaton Mitchell","nfl":"LAC","pos":"RB","status":"Dropped","season_pts":null},{"rd":14,"ovr":140,"player":"Harrison Mevis","nfl":"LAR","pos":"K","status":"Dropped","season_pts":null},{"rd":15,"ovr":141,"player":"Vikings","nfl":"Min","pos":"DEF","status":"Starter","season_pts":145.0}],"5":[{"rd":1,"ovr":4,"player":"Saquon Barkley","nfl":"Phi","pos":"RB","status":"Bench","season_pts":104.9},{"rd":2,"ovr":17,"player":"Derrick Henry","nfl":"Bal","pos":"RB","status":"Starter","season_pts":199.88},{"rd":3,"ovr":24,"player":"Zay Flowers","nfl":"Bal","pos":"WR","status":"Starter","season_pts":178.9},{"rd":4,"ovr":37,"player":"Tre' Harris","nfl":"LAC","pos":"WR","status":"Dropped","season_pts":null},{"rd":5,"ovr":44,"player":"Colston Loveland","nfl":"Chi","pos":"TE","status":"Bench","season_pts":77.9},{"rd":6,"ovr":57,"player":"Jameson Williams","nfl":"Det","pos":"WR","status":"Starter","season_pts":169.2},{"rd":7,"ovr":64,"player":"Christian Watson","nfl":"GB","pos":"WR","status":"Starter","season_pts":226.86},{"rd":8,"ovr":77,"player":"Joe Burrow","nfl":"Cin","pos":"QB","status":"Starter","season_pts":341.92},{"rd":9,"ovr":84,"player":"Rams","nfl":"LAR","pos":"DEF","status":"Starter","season_pts":89.0},{"rd":10,"ovr":97,"player":"RJ Harvey","nfl":"Den","pos":"RB","status":"Dropped","season_pts":101.0},{"rd":11,"ovr":104,"player":"Dalton Kincaid","nfl":"Buf","pos":"TE","status":"Starter","season_pts":112.6},{"rd":12,"ovr":117,"player":"Cameron Dicker","nfl":"LAC","pos":"K","status":"Dropped","season_pts":null},{"rd":13,"ovr":124,"player":"Matthew Golden","nfl":"GB","pos":"WR","status":"Traded","season_pts":218.2},{"rd":14,"ovr":137,"player":"KC Concepcion Jr.","nfl":"Cle","pos":"WR","status":"Dropped","season_pts":125.8},{"rd":15,"ovr":144,"player":"Jaxson Dart","nfl":"NYG","pos":"QB","status":"Dropped","season_pts":null}],"6":[{"rd":1,"ovr":10,"player":"Jaxon Smith-Njigba","nfl":"Sea","pos":"WR","status":"Starter","season_pts":327.46},{"rd":2,"ovr":11,"player":"Omarion Hampton","nfl":"LAC","pos":"RB","status":"Traded","season_pts":142.1},{"rd":3,"ovr":30,"player":"Breece Hall","nfl":"NYJ","pos":"RB","status":"Dropped","season_pts":null},{"rd":4,"ovr":31,"player":"Trey McBride","nfl":"Ari","pos":"TE","status":"Starter","season_pts":183.7},{"rd":5,"ovr":50,"player":"DJ Moore","nfl":"Buf","pos":"WR","status":"Traded","season_pts":149.8},{"rd":6,"ovr":51,"player":"Bucky Irving","nfl":"TB","pos":"RB","status":"Dropped","season_pts":null},{"rd":7,"ovr":70,"player":"Marvin Harrison Jr.","nfl":"Hou","pos":"WR","status":"Dropped","season_pts":null},{"rd":8,"ovr":71,"player":"Jayden Daniels","nfl":"Was","pos":"QB","status":"Dropped","season_pts":207.38},{"rd":9,"ovr":90,"player":"Chuba Hubbard","nfl":"Car","pos":"RB","status":"Starter","season_pts":324.2},{"rd":10,"ovr":91,"player":"Blake Corum","nfl":"LAR","pos":"RB","status":"Traded","season_pts":196.5},{"rd":11,"ovr":110,"player":"Kyle Monangai","nfl":"Chi","pos":"RB","status":"Dropped","season_pts":null},{"rd":12,"ovr":111,"player":"Bo Nix","nfl":"Den","pos":"QB","status":"Dropped","season_pts":null},{"rd":13,"ovr":130,"player":"Zach Charbonnet","nfl":"Sea","pos":"RB","status":"IR","season_pts":80.0},{"rd":14,"ovr":131,"player":"Steelers","nfl":"Pit","pos":"DEF","status":"Dropped","season_pts":null},{"rd":15,"ovr":150,"player":"Wil Lutz","nfl":"Den","pos":"K","status":"Dropped","season_pts":132.0}],"7":[{"rd":1,"ovr":8,"player":"James Cook III","nfl":"Buf","pos":"RB","status":"Starter","season_pts":260.9},{"rd":2,"ovr":13,"player":"Justin Jefferson","nfl":"Min","pos":"WR","status":"Starter","season_pts":183.7},{"rd":3,"ovr":28,"player":"DeVonta Smith","nfl":"Phi","pos":"WR","status":"Bench","season_pts":137.9},{"rd":4,"ovr":33,"player":"Travis Etienne Jr.","nfl":"NO","pos":"RB","status":"Starter","season_pts":92.7},{"rd":5,"ovr":48,"player":"Tetairoa McMillan","nfl":"Car","pos":"WR","status":"Starter","season_pts":217.1},{"rd":6,"ovr":53,"player":"Tyler Warren","nfl":"Ind","pos":"TE","status":"Bench","season_pts":109.7},{"rd":7,"ovr":68,"player":"Rhamondre Stevenson","nfl":"NE","pos":"RB","status":"Starter","season_pts":181.6},{"rd":8,"ovr":73,"player":"Justin Herbert","nfl":"LAC","pos":"QB","status":"Dropped","season_pts":null},{"rd":9,"ovr":88,"player":"Jordan Addison","nfl":"Min","pos":"WR","status":"Bench","season_pts":81.8},{"rd":10,"ovr":93,"player":"Texans","nfl":"Hou","pos":"DEF","status":"Dropped","season_pts":97.0},{"rd":11,"ovr":108,"player":"Kenny Gainwell","nfl":"TB","pos":"RB","status":"Dropped","season_pts":null},{"rd":12,"ovr":113,"player":"Jake Ferguson","nfl":"Dal","pos":"TE","status":"Dropped","season_pts":null},{"rd":13,"ovr":128,"player":"Jason Myers","nfl":"Sea","pos":"K","status":"Dropped","season_pts":null},{"rd":14,"ovr":133,"player":"Matthew Stafford","nfl":"LAR","pos":"QB","status":"Bench","season_pts":215.14},{"rd":15,"ovr":148,"player":"Xavier Worthy","nfl":"KC","pos":"WR","status":"Dropped","season_pts":null}],"8":[{"rd":1,"ovr":7,"player":"Jonathan Taylor","nfl":"Ind","pos":"RB","status":"Starter","season_pts":229.6},{"rd":2,"ovr":14,"player":"De'Von Achane","nfl":"Mia","pos":"RB","status":"Dropped","season_pts":null},{"rd":3,"ovr":27,"player":"Lamar Jackson","nfl":"Bal","pos":"QB","status":"Dropped","season_pts":null},{"rd":4,"ovr":34,"player":"Tee Higgins","nfl":"Cin","pos":"WR","status":"Starter","season_pts":187.7},{"rd":5,"ovr":47,"player":"Terry McLaurin","nfl":"Was","pos":"WR","status":"Dropped","season_pts":null},{"rd":6,"ovr":54,"player":"Emeka Egbuka","nfl":"TB","pos":"WR","status":"Bench","season_pts":118.8},{"rd":7,"ovr":67,"player":"Rome Odunze","nfl":"Chi","pos":"WR","status":"Starter","season_pts":160.0},{"rd":8,"ovr":74,"player":"Kyle Pitts Sr.","nfl":"Atl","pos":"TE","status":"Dropped","season_pts":97.4},{"rd":9,"ovr":87,"player":"MarShawn Lloyd","nfl":"GB","pos":"RB","status":"Dropped","season_pts":null},{"rd":10,"ovr":94,"player":"J.K. Dobbins","nfl":"Jax","pos":"RB","status":"Dropped","season_pts":null},{"rd":11,"ovr":107,"player":"Isaiah Likely","nfl":"NYG","pos":"TE","status":"Starter","season_pts":170.8},{"rd":12,"ovr":114,"player":"Broncos","nfl":"Den","pos":"DEF","status":"Dropped","season_pts":106.0},{"rd":13,"ovr":127,"player":"Makai Lemon","nfl":"Phi","pos":"WR","status":"Dropped","season_pts":null},{"rd":14,"ovr":134,"player":"Ka'imi Fairbairn","nfl":"Hou","pos":"K","status":"Dropped","season_pts":155.0},{"rd":15,"ovr":147,"player":"Jordan Love","nfl":"GB","pos":"QB","status":"Starter","season_pts":311.98}],"9":[{"rd":1,"ovr":5,"player":"Amon-Ra St. Brown","nfl":"Det","pos":"WR","status":"Starter","season_pts":215.4},{"rd":2,"ovr":16,"player":"Drake London","nfl":"Atl","pos":"WR","status":"Starter","season_pts":168.7},{"rd":3,"ovr":25,"player":"Javonte Williams","nfl":"Dal","pos":"RB","status":"Bench","season_pts":229.5},{"rd":4,"ovr":36,"player":"D'Andre Swift","nfl":"Chi","pos":"RB","status":"Starter","season_pts":217.4},{"rd":5,"ovr":45,"player":"Ladd McConkey","nfl":"LAC","pos":"WR","status":"Starter","season_pts":105.8},{"rd":6,"ovr":56,"player":"Tucker Kraft","nfl":"GB","pos":"TE","status":"Bench","season_pts":86.1},{"rd":7,"ovr":65,"player":"Jaylen Warren","nfl":"Pit","pos":"RB","status":"Starter","season_pts":169.5},{"rd":8,"ovr":76,"player":"Rico Dowdle","nfl":"Pit","pos":"RB","status":"Bench","season_pts":65.5},{"rd":9,"ovr":85,"player":"DK Metcalf","nfl":"Pit","pos":"WR","status":"Bench","season_pts":122.5},{"rd":10,"ovr":96,"player":"Dak Prescott","nfl":"Dal","pos":"QB","status":"Bench","season_pts":330.04},{"rd":11,"ovr":105,"player":"Michael Pittman Jr.","nfl":"Pit","pos":"WR","status":"Dropped","season_pts":null},{"rd":12,"ovr":116,"player":"Hunter Henry","nfl":"NE","pos":"TE","status":"Bench","season_pts":104.9},{"rd":13,"ovr":125,"player":"Wan'Dale Robinson","nfl":"Ten","pos":"WR","status":"Dropped","season_pts":null},{"rd":14,"ovr":136,"player":"Jared Goff","nfl":"Det","pos":"QB","status":"Starter","season_pts":256.7},{"rd":15,"ovr":145,"player":"Patriots","nfl":"NE","pos":"DEF","status":"Dropped","season_pts":null}],"10":[{"rd":1,"ovr":9,"player":"Puka Nacua","nfl":"LAR","pos":"WR","status":"Dropped","season_pts":null},{"rd":2,"ovr":12,"player":"CeeDee Lamb","nfl":"Dal","pos":"WR","status":"Starter","season_pts":255.8},{"rd":3,"ovr":29,"player":"Brock Bowers","nfl":"LV","pos":"TE","status":"Bench","season_pts":161.8},{"rd":4,"ovr":32,"player":"Chris Olave","nfl":"NO","pos":"WR","status":"Traded","season_pts":207.8},{"rd":5,"ovr":49,"player":"Jadarian Price","nfl":"Sea","pos":"RB","status":"Dropped","season_pts":null},{"rd":6,"ovr":52,"player":"Bhayshul Tuten","nfl":"Jax","pos":"RB","status":"Starter","season_pts":184.1},{"rd":7,"ovr":69,"player":"Chris Godwin Jr.","nfl":"TB","pos":"WR","status":"Dropped","season_pts":null},{"rd":8,"ovr":72,"player":"Josh Downs","nfl":"KC","pos":"WR","status":"Bench","season_pts":103.2},{"rd":9,"ovr":89,"player":"Trevor Lawrence","nfl":"Jax","pos":"QB","status":"Bench","season_pts":246.52},{"rd":10,"ovr":92,"player":"Michael Wilson","nfl":"Ari","pos":"WR","status":"Dropped","season_pts":null},{"rd":11,"ovr":109,"player":"Mike Washington Jr.","nfl":"LV","pos":"RB","status":"Dropped","season_pts":null},{"rd":12,"ovr":112,"player":"Dallas Goedert","nfl":"Phi","pos":"TE","status":"Dropped","season_pts":null},{"rd":13,"ovr":129,"player":"Ravens","nfl":"Bal","pos":"DEF","status":"Dropped","season_pts":81.0},{"rd":14,"ovr":132,"player":"Romeo Doubs","nfl":"NE","pos":"WR","status":"Dropped","season_pts":null},{"rd":15,"ovr":149,"player":"Trey Smack","nfl":"GB","pos":"K","status":"Dropped","season_pts":null}]},"rosters_w16":{"1":[{"slot":"QB","player":"Cam Ward","nfl":"Ten","pos":"QB","w16":9.5,"w16_proj":19.35,"season_pts":248.2,"acq":"Waiver"},{"slot":"RB","player":"Christian McCaffrey","nfl":"SF","pos":"RB","w16":7.2,"w16_proj":17.77,"season_pts":289.1,"acq":"Draft Rd 1"},{"slot":"RB","player":"Sean Tucker","nfl":"TB","pos":"RB","w16":20.4,"w16_proj":15.26,"season_pts":65.5,"acq":"Waiver"},{"slot":"WR","player":"Nico Collins","nfl":"Hou","pos":"WR","w16":2.8,"w16_proj":11.39,"season_pts":147.8,"acq":"Draft Rd 3"},{"slot":"WR","player":"Mike Evans","nfl":"SF","pos":"WR","w16":0.0,"w16_proj":0.0,"season_pts":123.1,"acq":"Draft Rd 9"},{"slot":"TE","player":"Travis Kelce","nfl":"KC","pos":"TE","w16":9.0,"w16_proj":10.55,"season_pts":160.4,"acq":"Draft Rd 11"},{"slot":"W/R/T","player":"Omarion Hampton","nfl":"LAC","pos":"RB","w16":9.8,"w16_proj":12.94,"season_pts":142.1,"acq":"Waiver"},{"slot":"K","player":"(Empty)","nfl":null,"pos":null,"w16":null,"w16_proj":null,"season_pts":0.0,"acq":"Empty"},{"slot":"DEF","player":"Chiefs","nfl":"KC","pos":"DEF","w16":13.0,"w16_proj":4.89,"season_pts":112.0,"acq":"Waiver"},{"slot":"BN","player":"Josh Jacobs","nfl":"GB","pos":"RB","w16":4.6,"w16_proj":14.03,"season_pts":85.7,"acq":"Draft Rd 13"},{"slot":"BN","player":"Jayden Daniels","nfl":"Was","pos":"QB","w16":13.42,"w16_proj":16.99,"season_pts":207.38,"acq":"Waiver"},{"slot":"BN","player":"Rashee Rice","nfl":"KC","pos":"WR","w16":15.6,"w16_proj":8.29,"season_pts":104.1,"acq":"Draft Rd 4"},{"slot":"BN","player":"Chase Brown","nfl":"Cin","pos":"RB","w16":0.0,"w16_proj":0.0,"season_pts":153.2,"acq":"Draft Rd 2"},{"slot":"BN","player":"Stefon Diggs","nfl":"Was","pos":"WR","w16":1.2,"w16_proj":9.84,"season_pts":131.6,"acq":"Draft Rd 12"},{"slot":"BN","player":"Garrett Wilson","nfl":"NYJ","pos":"WR","w16":22.1,"w16_proj":11.66,"season_pts":164.0,"acq":"Draft Rd 5"},{"slot":"BN","player":"Quinshon Judkins","nfl":"Cle","pos":"RB","w16":4.5,"w16_proj":8.01,"season_pts":117.2,"acq":"Draft Rd 6"}],"2":[{"slot":"QB","player":"Caleb Williams","nfl":"Chi","pos":"QB","w16":7.4,"w16_proj":19.25,"season_pts":234.46,"acq":"Draft Rd 8"},{"slot":"RB","player":"Jonah Coleman","nfl":"Den","pos":"RB","w16":6.7,"w16_proj":12.38,"season_pts":149.6,"acq":"Waiver"},{"slot":"RB","player":"Brian Robinson Jr.","nfl":"Atl","pos":"RB","w16":4.2,"w16_proj":12.58,"season_pts":60.6,"acq":"Waiver"},{"slot":"WR","player":"Malik Nabers","nfl":"NYG","pos":"WR","w16":5.1,"w16_proj":13.3,"season_pts":165.1,"acq":"Draft Rd 4"},{"slot":"WR","player":"Luther Burden III","nfl":"Chi","pos":"WR","w16":3.7,"w16_proj":11.13,"season_pts":161.1,"acq":"Draft Rd 5"},{"slot":"TE","player":"George Kittle","nfl":"SF","pos":"TE","w16":3.7,"w16_proj":11.87,"season_pts":173.4,"acq":"Draft Rd 10"},{"slot":"W/R/T","player":"Ashton Jeanty","nfl":"LV","pos":"RB","w16":22.7,"w16_proj":16.18,"season_pts":218.1,"acq":"Draft Rd 3"},{"slot":"K","player":"Brandon Aubrey","nfl":"Dal","pos":"K","w16":8.0,"w16_proj":9.22,"season_pts":134.0,"acq":"Draft Rd 9"},{"slot":"DEF","player":"Seahawks","nfl":"Sea","pos":"DEF","w16":8.0,"w16_proj":6.74,"season_pts":126.0,"acq":"Draft Rd 13"},{"slot":"BN","player":"Bijan Robinson","nfl":"Atl","pos":"RB","w16":0.0,"w16_proj":0.0,"season_pts":240.6,"acq":"Draft Rd 1"},{"slot":"BN","player":"Sam LaPorta","nfl":"Det","pos":"TE","w16":4.0,"w16_proj":9.26,"season_pts":109.7,"acq":"Draft Rd 6"},{"slot":"BN","player":"Tank Dell","nfl":"Hou","pos":"WR","w16":0.0,"w16_proj":0.0,"season_pts":58.0,"acq":"Waiver"},{"slot":"BN","player":"Tyler Shough","nfl":"NO","pos":"QB","w16":0.0,"w16_proj":0.0,"season_pts":192.12,"acq":"Draft Rd 15"},{"slot":"BN","player":"Devaughn Vele","nfl":"NO","pos":"WR","w16":2.6,"w16_proj":7.13,"season_pts":113.4,"acq":"Waiver"},{"slot":"BN","player":"Ka'imi Fairbairn","nfl":"Hou","pos":"K","w16":6.0,"w16_proj":8.29,"season_pts":155.0,"acq":"Waiver"},{"slot":"IR","player":"A.J. Brown","nfl":"NE","pos":"WR","w16":0.0,"w16_proj":0.0,"season_pts":18.3,"acq":"Draft Rd 2"}],"3":[{"slot":"QB","player":"Josh Allen","nfl":"Buf","pos":"QB","w16":26.14,"w16_proj":22.57,"season_pts":367.72,"acq":"Draft Rd 3"},{"slot":"RB","player":"Kenneth Walker III","nfl":"KC","pos":"RB","w16":15.6,"w16_proj":17.44,"season_pts":249.8,"acq":"Draft Rd 2"},{"slot":"RB","player":"Tony Pollard","nfl":"Ten","pos":"RB","w16":18.0,"w16_proj":17.34,"season_pts":220.4,"acq":"Draft Rd 7"},{"slot":"WR","player":"Ja'Marr Chase","nfl":"Cin","pos":"WR","w16":11.5,"w16_proj":18.25,"season_pts":238.2,"acq":"Draft Rd 1"},{"slot":"WR","player":"Khalil Shakir","nfl":"Buf","pos":"WR","w16":19.8,"w16_proj":9.71,"season_pts":161.4,"acq":"Waiver"},{"slot":"TE","player":"Tommy Tremble","nfl":"Car","pos":"TE","w16":-0.1,"w16_proj":8.03,"season_pts":99.6,"acq":"Waiver"},{"slot":"W/R/T","player":"Tank Bigsby","nfl":"Phi","pos":"RB","w16":12.7,"w16_proj":11.15,"season_pts":30.1,"acq":"Waiver"},{"slot":"K","player":"Cam Little","nfl":"Jax","pos":"K","w16":18.0,"w16_proj":9.96,"season_pts":169.0,"acq":"Waiver"},{"slot":"DEF","player":"Texans","nfl":"Hou","pos":"DEF","w16":9.0,"w16_proj":8.23,"season_pts":97.0,"acq":"Waiver"},{"slot":"BN","player":"Tyler Allgeier","nfl":"Ari","pos":"RB","w16":14.5,"w16_proj":9.19,"season_pts":140.7,"acq":"Waiver"},{"slot":"BN","player":"Aaron Jones Sr.","nfl":"Min","pos":"RB","w16":11.0,"w16_proj":9.6,"season_pts":152.5,"acq":"Waiver"},{"slot":"BN","player":"Jeremiyah Love","nfl":"Ari","pos":"RB","w16":12.3,"w16_proj":7.19,"season_pts":60.2,"acq":"Draft Rd 4"},{"slot":"BN","player":"Fernando Mendoza","nfl":"LV","pos":"QB","w16":11.24,"w16_proj":20.51,"season_pts":102.52,"acq":"Waiver"},{"slot":"BN","player":"Harrison Wallace III","nfl":"Ari","pos":"WR","w16":7.0,"w16_proj":10.27,"season_pts":53.8,"acq":"Waiver"},{"slot":"BN","player":"Packers","nfl":"GB","pos":"DEF","w16":5.0,"w16_proj":5.56,"season_pts":99.0,"acq":"Waiver"},{"slot":"IR","player":"Davante Adams","nfl":"LAR","pos":"WR","w16":0.0,"w16_proj":0.0,"season_pts":87.0,"acq":"Draft Rd 5"}],"4":[{"slot":"QB","player":"Brock Purdy","nfl":"SF","pos":"QB","w16":4.64,"w16_proj":19.5,"season_pts":307.18,"acq":"Draft Rd 12"},{"slot":"RB","player":"Jahmyr Gibbs","nfl":"Det","pos":"RB","w16":22.4,"w16_proj":24.96,"season_pts":354.1,"acq":"Draft Rd 1"},{"slot":"RB","player":"Jacory Croskey-Merritt","nfl":"Was","pos":"RB","w16":20.7,"w16_proj":8.78,"season_pts":119.2,"acq":"Draft Rd 10"},{"slot":"WR","player":"George Pickens","nfl":"Dal","pos":"WR","w16":26.3,"w16_proj":13.86,"season_pts":193.9,"acq":"Draft Rd 2"},{"slot":"WR","player":"Parker Washington","nfl":"Jax","pos":"WR","w16":0.9,"w16_proj":15.18,"season_pts":140.8,"acq":"Draft Rd 7"},{"slot":"TE","player":"Harold Fannin Jr.","nfl":"Cle","pos":"TE","w16":8.4,"w16_proj":10.17,"season_pts":149.7,"acq":"Draft Rd 8"},{"slot":"W/R/T","player":"Cam Skattebo","nfl":"NYG","pos":"RB","w16":3.3,"w16_proj":10.11,"season_pts":126.1,"acq":"Draft Rd 4"},{"slot":"K","player":"Jake Bates","nfl":"Det","pos":"K","w16":5.0,"w16_proj":9.43,"season_pts":132.0,"acq":"Waiver"},{"slot":"DEF","player":"Vikings","nfl":"Min","pos":"DEF","w16":7.0,"w16_proj":8.11,"season_pts":145.0,"acq":"Draft Rd 15"},{"slot":"BN","player":"Kyren Williams","nfl":"LAR","pos":"RB","w16":7.6,"w16_proj":7.64,"season_pts":185.3,"acq":"Draft Rd 3"},{"slot":"BN","player":"Carnell Tate","nfl":"Ten","pos":"WR","w16":0.0,"w16_proj":0.0,"season_pts":142.7,"acq":"Draft Rd 9"},{"slot":"BN","player":"Jaylen Waddle","nfl":"Den","pos":"WR","w16":7.4,"w16_proj":8.51,"season_pts":114.5,"acq":"Draft Rd 5"},{"slot":"BN","player":"Jordan Mason","nfl":"Min","pos":"RB","w16":7.5,"w16_proj":7.94,"season_pts":81.8,"acq":"Draft Rd 11"},{"slot":"BN","player":"Jalen Coker","nfl":"Car","pos":"WR","w16":12.3,"w16_proj":9.06,"season_pts":132.8,"acq":"Waiver"},{"slot":"BN","player":"Sam Darnold","nfl":"Sea","pos":"QB","w16":11.22,"w16_proj":14.79,"season_pts":181.96,"acq":"Waiver"}],"5":[{"slot":"QB","player":"Joe Burrow","nfl":"Cin","pos":"QB","w16":21.48,"w16_proj":24.81,"season_pts":341.92,"acq":"Draft Rd 8"},{"slot":"RB","player":"Derrick Henry","nfl":"Bal","pos":"RB","w16":0.4,"w16_proj":13.81,"season_pts":199.88,"acq":"Draft Rd 2"},{"slot":"RB","player":"Braelon Allen","nfl":"NYJ","pos":"RB","w16":19.5,"w16_proj":10.63,"season_pts":163.8,"acq":"Trade"},{"slot":"WR","player":"Jameson Williams","nfl":"Det","pos":"WR","w16":13.0,"w16_proj":12.83,"season_pts":169.2,"acq":"Draft Rd 6"},{"slot":"WR","player":"Zay Flowers","nfl":"Bal","pos":"WR","w16":8.4,"w16_proj":13.84,"season_pts":178.9,"acq":"Draft Rd 3"},{"slot":"TE","player":"Dalton Kincaid","nfl":"Buf","pos":"TE","w16":14.6,"w16_proj":7.22,"season_pts":112.6,"acq":"Draft Rd 11"},{"slot":"W/R/T","player":"Christian Watson","nfl":"GB","pos":"WR","w16":8.06,"w16_proj":14.74,"season_pts":226.86,"acq":"Draft Rd 7"},{"slot":"K","player":"Tyler Bass","nfl":"Buf","pos":"K","w16":7.0,"w16_proj":8.77,"season_pts":154.0,"acq":"Waiver"},{"slot":"DEF","player":"Rams","nfl":"LAR","pos":"DEF","w16":2.0,"w16_proj":5.79,"season_pts":89.0,"acq":"Draft Rd 9"},{"slot":"BN","player":"Saquon Barkley","nfl":"Phi","pos":"RB","w16":0.0,"w16_proj":0.0,"season_pts":104.9,"acq":"Draft Rd 1"},{"slot":"BN","player":"Woody Marks","nfl":"Hou","pos":"RB","w16":8.9,"w16_proj":12.55,"season_pts":103.1,"acq":"Waiver"},{"slot":"BN","player":"Colston Loveland","nfl":"Chi","pos":"TE","w16":3.7,"w16_proj":7.47,"season_pts":77.9,"acq":"Draft Rd 5"},{"slot":"BN","player":"C.J. Stroud","nfl":"Hou","pos":"QB","w16":14.06,"w16_proj":17.06,"season_pts":285.52,"acq":"Waiver"},{"slot":"BN","player":"Broncos","nfl":"Den","pos":"DEF","w16":8.0,"w16_proj":5.48,"season_pts":106.0,"acq":"Waiver"},{"slot":"BN","player":"Bears","nfl":"Chi","pos":"DEF","w16":7.0,"w16_proj":6.39,"season_pts":115.0,"acq":"Waiver"}],"6":[{"slot":"QB","player":"Anthony Richardson Sr.","nfl":"Ind","pos":"QB","w16":20.42,"w16_proj":19.64,"season_pts":82.16,"acq":"Waiver"},{"slot":"RB","player":"Chuba Hubbard","nfl":"Car","pos":"RB","w16":16.7,"w16_proj":17.44,"season_pts":324.2,"acq":"Draft Rd 9"},{"slot":"RB","player":"Emanuel Wilson","nfl":"Sea","pos":"RB","w16":12.9,"w16_proj":11.34,"season_pts":112.7,"acq":"Waiver"},{"slot":"WR","player":"Jaxon Smith-Njigba","nfl":"Sea","pos":"WR","w16":22.7,"w16_proj":18.57,"season_pts":327.46,"acq":"Draft Rd 1"},{"slot":"WR","player":"Matthew Golden","nfl":"GB","pos":"WR","w16":14.5,"w16_proj":14.41,"season_pts":218.2,"acq":"Trade"},{"slot":"TE","player":"Trey McBride","nfl":"Ari","pos":"TE","w16":3.2,"w16_proj":12.84,"season_pts":183.7,"acq":"Draft Rd 4"},{"slot":"W/R/T","player":"Chris Olave","nfl":"NO","pos":"WR","w16":15.4,"w16_proj":13.75,"season_pts":207.8,"acq":"Trade"},{"slot":"K","player":"Jason Sanders","nfl":"NYJ","pos":"K","w16":10.0,"w16_proj":7.71,"season_pts":164.0,"acq":"Waiver"},{"slot":"DEF","player":"Buccaneers","nfl":"TB","pos":"DEF","w16":10.0,"w16_proj":6.81,"season_pts":128.0,"acq":"Waiver"},{"slot":"BN","player":"T.J. Hockenson","nfl":"Min","pos":"TE","w16":6.4,"w16_proj":9.88,"season_pts":127.3,"acq":"Waiver"},{"slot":"BN","player":"Emmett Johnson","nfl":"KC","pos":"RB","w16":4.3,"w16_proj":4.72,"season_pts":136.9,"acq":"Waiver"},{"slot":"BN","player":"Pat Bryant","nfl":"Den","pos":"WR","w16":22.1,"w16_proj":11.38,"season_pts":135.3,"acq":"Waiver"},{"slot":"BN","player":"Patrick Mahomes","nfl":"KC","pos":"QB","w16":14.84,"w16_proj":18.08,"season_pts":265.94,"acq":"Waiver"},{"slot":"BN","player":"Kaelon Black","nfl":"SF","pos":"RB","w16":1.0,"w16_proj":4.42,"season_pts":78.6,"acq":"Waiver"},{"slot":"BN","player":"49ers","nfl":"SF","pos":"DEF","w16":4.0,"w16_proj":5.48,"season_pts":119.0,"acq":"Waiver"},{"slot":"IR","player":"Zach Charbonnet","nfl":"Sea","pos":"RB","w16":0.0,"w16_proj":0.0,"season_pts":80.0,"acq":"Draft Rd 13"}],"7":[{"slot":"QB","player":"Kirk Cousins","nfl":"Min","pos":"QB","w16":14.34,"w16_proj":17.3,"season_pts":279.66,"acq":"Waiver"},{"slot":"RB","player":"James Cook III","nfl":"Buf","pos":"RB","w16":11.6,"w16_proj":15.35,"season_pts":260.9,"acq":"Draft Rd 1"},{"slot":"RB","player":"Rhamondre Stevenson","nfl":"NE","pos":"RB","w16":6.4,"w16_proj":14.51,"season_pts":181.6,"acq":"Draft Rd 7"},{"slot":"WR","player":"Tetairoa McMillan","nfl":"Car","pos":"WR","w16":16.7,"w16_proj":12.81,"season_pts":217.1,"acq":"Draft Rd 5"},{"slot":"WR","player":"Justin Jefferson","nfl":"Min","pos":"WR","w16":8.9,"w16_proj":16.01,"season_pts":183.7,"acq":"Draft Rd 2"},{"slot":"TE","player":"Kyle Pitts Sr.","nfl":"Atl","pos":"TE","w16":5.1,"w16_proj":8.72,"season_pts":97.4,"acq":"Waiver"},{"slot":"W/R/T","player":"Travis Etienne Jr.","nfl":"NO","pos":"RB","w16":6.2,"w16_proj":12.03,"season_pts":92.7,"acq":"Draft Rd 4"},{"slot":"K","player":"Matt Gay","nfl":"LV","pos":"K","w16":11.0,"w16_proj":9.51,"season_pts":156.0,"acq":"Waiver"},{"slot":"DEF","player":"Saints","nfl":"NO","pos":"DEF","w16":11.0,"w16_proj":7.8,"season_pts":82.0,"acq":"Waiver"},{"slot":"BN","player":"Matthew Stafford","nfl":"LAR","pos":"QB","w16":5.64,"w16_proj":12.27,"season_pts":215.14,"acq":"Draft Rd 14"},{"slot":"BN","player":"DeVonta Smith","nfl":"Phi","pos":"WR","w16":5.9,"w16_proj":11.66,"season_pts":137.9,"acq":"Draft Rd 3"},{"slot":"BN","player":"Tyler Warren","nfl":"Ind","pos":"TE","w16":17.8,"w16_proj":9.84,"season_pts":109.7,"acq":"Draft Rd 6"},{"slot":"BN","player":"Deebo Samuel Sr.","nfl":"SF","pos":"WR","w16":0.0,"w16_proj":0.0,"season_pts":115.6,"acq":"Waiver"},{"slot":"BN","player":"Jordan Addison","nfl":"Min","pos":"WR","w16":4.7,"w16_proj":9.37,"season_pts":81.8,"acq":"Draft Rd 9"},{"slot":"BN","player":"RJ Harvey","nfl":"Den","pos":"RB","w16":10.7,"w16_proj":9.4,"season_pts":101.0,"acq":"Waiver"}],"8":[{"slot":"QB","player":"Jordan Love","nfl":"GB","pos":"QB","w16":17.2,"w16_proj":19.16,"season_pts":311.98,"acq":"Draft Rd 15"},{"slot":"RB","player":"Jonathan Taylor","nfl":"Ind","pos":"RB","w16":13.0,"w16_proj":14.48,"season_pts":229.6,"acq":"Draft Rd 1"},{"slot":"RB","player":"Samaje Perine","nfl":"Cin","pos":"RB","w16":30.1,"w16_proj":14.52,"season_pts":111.9,"acq":"Waiver"},{"slot":"WR","player":"Rome Odunze","nfl":"Chi","pos":"WR","w16":8.6,"w16_proj":11.29,"season_pts":160.0,"acq":"Draft Rd 7"},{"slot":"WR","player":"Tee Higgins","nfl":"Cin","pos":"WR","w16":6.8,"w16_proj":15.41,"season_pts":187.7,"acq":"Draft Rd 4"},{"slot":"TE","player":"Isaiah Likely","nfl":"NYG","pos":"TE","w16":19.1,"w16_proj":11.49,"season_pts":170.8,"acq":"Draft Rd 11"},{"slot":"W/R/T","player":"Jakobi Meyers","nfl":"Jax","pos":"WR","w16":13.6,"w16_proj":9.33,"season_pts":132.7,"acq":"Waiver"},{"slot":"K","player":"Evan McPherson","nfl":"Cin","pos":"K","w16":13.0,"w16_proj":10.26,"season_pts":147.0,"acq":"Waiver"},{"slot":"DEF","player":"Jets","nfl":"NYJ","pos":"DEF","w16":15.0,"w16_proj":7.32,"season_pts":95.0,"acq":"Waiver"},{"slot":"BN","player":"Dylan Sampson","nfl":"Cle","pos":"RB","w16":6.6,"w16_proj":6.78,"season_pts":72.2,"acq":"Waiver"},{"slot":"BN","player":"Emeka Egbuka","nfl":"TB","pos":"WR","w16":18.9,"w16_proj":8.17,"season_pts":118.8,"acq":"Draft Rd 6"},{"slot":"BN","player":"Ryan Flournoy","nfl":"Dal","pos":"WR","w16":0.0,"w16_proj":7.17,"season_pts":96.5,"acq":"Waiver"}],"9":[{"slot":"QB","player":"Jared Goff","nfl":"Det","pos":"QB","w16":13.0,"w16_proj":19.8,"season_pts":256.7,"acq":"Draft Rd 14"},{"slot":"RB","player":"Jaylen Warren","nfl":"Pit","pos":"RB","w16":3.6,"w16_proj":12.84,"season_pts":169.5,"acq":"Draft Rd 7"},{"slot":"RB","player":"D'Andre Swift","nfl":"Chi","pos":"RB","w16":21.0,"w16_proj":12.24,"season_pts":217.4,"acq":"Draft Rd 4"},{"slot":"WR","player":"Amon-Ra St. Brown","nfl":"Det","pos":"WR","w16":12.9,"w16_proj":15.53,"season_pts":215.4,"acq":"Draft Rd 1"},{"slot":"WR","player":"Ladd McConkey","nfl":"LAC","pos":"WR","w16":7.7,"w16_proj":11.99,"season_pts":105.8,"acq":"Draft Rd 5"},{"slot":"TE","player":"Chig Okonkwo","nfl":"Was","pos":"TE","w16":3.6,"w16_proj":6.56,"season_pts":61.1,"acq":"Waiver"},{"slot":"W/R/T","player":"Drake London","nfl":"Atl","pos":"WR","w16":0.0,"w16_proj":0.0,"season_pts":168.7,"acq":"Draft Rd 2"},{"slot":"K","player":"Chris Boswell","nfl":"Pit","pos":"K","w16":0.0,"w16_proj":7.71,"season_pts":128.0,"acq":"Waiver"},{"slot":"DEF","player":"Ravens","nfl":"Bal","pos":"DEF","w16":8.0,"w16_proj":7.65,"season_pts":81.0,"acq":"Waiver"},{"slot":"BN","player":"Rico Dowdle","nfl":"Pit","pos":"RB","w16":3.6,"w16_proj":8.9,"season_pts":65.5,"acq":"Draft Rd 8"},{"slot":"BN","player":"DK Metcalf","nfl":"Pit","pos":"WR","w16":6.7,"w16_proj":8.4,"season_pts":122.5,"acq":"Draft Rd 9"},{"slot":"BN","player":"Javonte Williams","nfl":"Dal","pos":"RB","w16":5.4,"w16_proj":13.13,"season_pts":229.5,"acq":"Draft Rd 3"},{"slot":"BN","player":"Tucker Kraft","nfl":"GB","pos":"TE","w16":0.0,"w16_proj":0.0,"season_pts":86.1,"acq":"Draft Rd 6"},{"slot":"BN","player":"Dak Prescott","nfl":"Dal","pos":"QB","w16":21.88,"w16_proj":21.11,"season_pts":330.04,"acq":"Draft Rd 10"},{"slot":"BN","player":"Hunter Henry","nfl":"NE","pos":"TE","w16":2.7,"w16_proj":6.6,"season_pts":104.9,"acq":"Draft Rd 12"}],"10":[{"slot":"QB","player":"Bryce Young","nfl":"Car","pos":"QB","w16":13.28,"w16_proj":17.51,"season_pts":289.96,"acq":"Waiver"},{"slot":"RB","player":"Blake Corum","nfl":"LAR","pos":"RB","w16":14.0,"w16_proj":13.95,"season_pts":196.5,"acq":"Trade"},{"slot":"RB","player":"Bhayshul Tuten","nfl":"Jax","pos":"RB","w16":11.5,"w16_proj":14.54,"season_pts":184.1,"acq":"Draft Rd 6"},{"slot":"WR","player":"CeeDee Lamb","nfl":"Dal","pos":"WR","w16":9.2,"w16_proj":17.99,"season_pts":255.8,"acq":"Draft Rd 2"},{"slot":"WR","player":"KC Concepcion Jr.","nfl":"Cle","pos":"WR","w16":4.0,"w16_proj":10.1,"season_pts":125.8,"acq":"Waiver"},{"slot":"TE","player":"AJ Barner","nfl":"Sea","pos":"TE","w16":8.8,"w16_proj":5.42,"season_pts":91.2,"acq":"Waiver"},{"slot":"W/R/T","player":"DJ Moore","nfl":"Buf","pos":"WR","w16":12.5,"w16_proj":11.57,"season_pts":149.8,"acq":"Trade"},{"slot":"K","player":"Wil Lutz","nfl":"Den","pos":"K","w16":13.0,"w16_proj":7.94,"season_pts":132.0,"acq":"Waiver"},{"slot":"DEF","player":"Lions","nfl":"Det","pos":"DEF","w16":6.0,"w16_proj":7.35,"season_pts":94.0,"acq":"Waiver"},{"slot":"BN","player":"Josh Downs","nfl":"KC","pos":"WR","w16":5.2,"w16_proj":7.79,"season_pts":103.2,"acq":"Draft Rd 8"},{"slot":"BN","player":"Ollie Gordon II","nfl":"Mia","pos":"RB","w16":14.3,"w16_proj":10.86,"season_pts":131.0,"acq":"Waiver"},{"slot":"BN","player":"Trevor Lawrence","nfl":"Jax","pos":"QB","w16":14.64,"w16_proj":21.11,"season_pts":246.52,"acq":"Draft Rd 9"},{"slot":"BN","player":"Brock Bowers","nfl":"LV","pos":"TE","w16":14.5,"w16_proj":15.95,"season_pts":161.8,"acq":"Draft Rd 3"},{"slot":"BN","player":"Adonai Mitchell","nfl":"NYJ","pos":"WR","w16":0.0,"w16_proj":7.18,"season_pts":78.4,"acq":"Waiver"}]}}</script>
+<script>
+const SHORT_NAMES = {
+  6: "Njigba Turtles",
+  3: "24-25 Champ",
+  2: "Aww Shoughs",
+  7: "Lost Season",
+  4: "Gibbs You Up",
+  5: "Tray Taylor",
+  10: "Golden Hour",
+  9: "Cash 4 Clunkers",
+  1: "Trade Deadline",
+  8: "Straight Up MID"
+};
+
+const TEAM_COLORS = {
+  6: "#166534",
+  3: "#1d4ed8",
+  2: "#7c3aed",
+  7: "#b45309",
+  4: "#be123c",
+  5: "#0f766e",
+  10: "#a16207",
+  9: "#c2410c",
+  1: "#475569",
+  8: "#9d174d"
+};
+
+const GRADE_ORDER = { "A+":1,"A":2,"A-":3,"B+":4,"B":5,"B-":6,"C+":7,"C":8,"C-":9,"D+":10,"D":11,"D-":12,"F":13 };
+
+let RAW_DATA = null;
+let STATS = [];
+let TEAM_BY_ID = {};
+let TEAM_BY_NAME = {};
+let BY_WEEK = {};
+let BUMP_SERIES = {}; // teamId -> [{w, rank, wCount, lCount, cumPf}]
+let ACTIVE_TEAM_ID = 3;
+let ACTIVE_TAB = "overview";
+let CHARTS = {};
+
+async function loadData() {
+  if (location.protocol === "http:" || location.protocol === "https:") {
+    try {
+      const res = await fetch("./league_429175_2026.json", { cache: "no-store" });
+      if (res.ok) return await res.json();
+    } catch (_) { /* fall back to embedded JSON */ }
+  }
+  return JSON.parse(document.getElementById("fallback-data").textContent);
+}
+
+function fmtSigned(val, decimals = 2) {
+  const n = Number(val);
+  return `${n >= 0 ? "+" : ""}${n.toFixed(decimals)}`;
+}
+
+function fmtDate(iso) {
+  const d = new Date(iso + "T12:00:00");
+  return isNaN(d) ? iso : d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+}
+
+function escapeHtml(s) {
+  return String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+}
+
+function computeModel(data) {
+  TEAM_BY_ID = {};
+  TEAM_BY_NAME = {};
+  BY_WEEK = {};
+  BUMP_SERIES = {};
+
+  data.teams.forEach(t => {
+    const obj = {
+      ...t,
+      shortName: SHORT_NAMES[t.id] || t.name,
+      color: TEAM_COLORS[t.id] || "#1d4ed8",
+      diff: +(t.pf - t.pa).toFixed(2),
+      regScores: [],
+      regProjs: [],
+      allScores: {},
+      apW: 0, apL: 0, apT: 0,
+      closeW: 0, closeL: 0
+    };
+    TEAM_BY_ID[t.id] = obj;
+    TEAM_BY_NAME[t.name] = obj;
+    BUMP_SERIES[t.id] = [];
+  });
+
+  data.matchups.forEach(m => {
+    if (!BY_WEEK[m.w]) BY_WEEK[m.w] = [];
+    BY_WEEK[m.w].push(m);
+    const ta = TEAM_BY_NAME[m.a];
+    const tb = TEAM_BY_NAME[m.b];
+    ta.allScores[m.w] = { s: m.sa, p: m.pa, opp: m.b, oppId: tb.id, os: m.sb, won: m.sa > m.sb, type: m.type };
+    tb.allScores[m.w] = { s: m.sb, p: m.pb, opp: m.a, oppId: ta.id, os: m.sa, won: m.sb > m.sa, type: m.type };
+    if (m.type === "reg") {
+      ta.regScores.push(m.sa); ta.regProjs.push(m.pa);
+      tb.regScores.push(m.sb); tb.regProjs.push(m.pb);
+      if (Math.abs(m.sa - m.sb) <= 10) {
+        if (m.sa > m.sb) { ta.closeW++; tb.closeL++; }
+        else { tb.closeW++; ta.closeL++; }
+      }
+    }
+  });
+
+  const regWeeks = data.meta.regular_season_weeks || 15;
+
+  // All-Play + Weekly Standings Rank Bump Series (Weeks 1..15)
+  const running = {};
+  data.teams.forEach(t => { running[t.id] = { w: 0, l: 0, pf: 0 }; });
+
+  for (let w = 1; w <= regWeeks; w++) {
+    const entries = data.teams
+      .map(t => ({ id: t.id, name: t.name, rec: TEAM_BY_ID[t.id].allScores[w] }))
+      .sort((a, b) => b.rec.s - a.rec.s);
+
+    entries.forEach(e1 => {
+      entries.forEach(e2 => {
+        if (e1.id === e2.id) return;
+        if (e1.rec.s > e2.rec.s) TEAM_BY_ID[e1.id].apW++;
+        else if (e1.rec.s < e2.rec.s) TEAM_BY_ID[e1.id].apL++;
+        else TEAM_BY_ID[e1.id].apT++;
+      });
+      if (e1.rec.won) running[e1.id].w++; else running[e1.id].l++;
+      running[e1.id].pf += e1.rec.s;
+    });
+
+    const ranked = data.teams
+      .map(t => ({ id: t.id, ...running[t.id] }))
+      .sort((a, b) => b.w - a.w || b.pf - a.pf);
+
+    ranked.forEach((r, idx) => {
+      BUMP_SERIES[r.id].push({
+        w,
+        rank: idx + 1,
+        wCount: r.w,
+        lCount: r.l,
+        cumPf: +r.pf.toFixed(1)
+      });
+    });
+  }
+
+  STATS = Object.values(TEAM_BY_ID).map(t => {
+    const n = t.regScores.length;
+    const avg = t.regScores.reduce((a, b) => a + b, 0) / n;
+    const variance = t.regScores.reduce((a, b) => a + Math.pow(b - avg, 2), 0) / n;
+    const std = Math.sqrt(variance);
+    const apPct = (t.apW + 0.5 * t.apT) / (t.apW + t.apL + t.apT);
+    const expW = apPct * regWeeks;
+    const luck = t.w - expW;
+    const projDiff = t.regScores.reduce((acc, s, i) => acc + (s - t.regProjs[i]), 0) / n;
+    const playedWeeks = Object.keys(t.allScores).map(Number).sort((a, b) => a - b);
+    const last4 = playedWeeks.slice(-4).map(w => t.allScores[w].s);
+    const last4Avg = last4.reduce((a, b) => a + b, 0) / last4.length;
+    const w16 = t.allScores[16] || null;
+    const isFinalist = Boolean(w16 && w16.type === "champ_semi" && w16.won);
+    const statusLabel = isFinalist
+      ? `Week 17 Finalist (#${t.rank})`
+      : t.playoff
+        ? `Playoff Semifinalist (#${t.rank})`
+        : w16
+          ? `Consolation Bracket (#${t.rank})`
+          : `Eliminated · #${t.rank} (No Wk 16)`;
+
+    return {
+      ...t,
+      avg: +avg.toFixed(2),
+      std: +std.toFixed(2),
+      min: Math.min(...t.regScores),
+      max: Math.max(...t.regScores),
+      apPct: +(apPct * 100).toFixed(1),
+      expW: +expW.toFixed(1),
+      luck: +luck.toFixed(2),
+      projDiff: +projDiff.toFixed(1),
+      last4Avg: +last4Avg.toFixed(1),
+      w16,
+      isFinalist,
+      statusLabel,
+      pfRank: 0,
+      paRank: 0
+    };
+  }).sort((a, b) => a.rank - b.rank);
+
+  [...STATS].sort((a, b) => b.pf - a.pf).forEach((t, i) => { t.pfRank = i + 1; });
+  [...STATS].sort((a, b) => b.pa - a.pa).forEach((t, i) => { t.paRank = i + 1; });
+  STATS.forEach(t => { TEAM_BY_ID[t.id] = t; TEAM_BY_NAME[t.name] = t; });
+}
+
+function getInitialTeamId() {
+  const params = new URLSearchParams(location.search);
+  const qTeam = Number(params.get("team"));
+  if (qTeam && TEAM_BY_ID[qTeam]) return qTeam;
+  return RAW_DATA.meta.my_team_id || STATS[0].id;
+}
+
+function setActiveTeam(teamId, updateUrl = true) {
+  if (!TEAM_BY_ID[teamId]) return;
+  ACTIVE_TEAM_ID = teamId;
+  document.getElementById("team-select").value = String(teamId);
+
+  if (updateUrl) {
+    const url = new URL(location.href);
+    url.searchParams.set("team", String(teamId));
+    history.replaceState(null, "", url.toString());
+  }
+
+  renderSwitcherSummary();
+  renderOverviewDynamic();
+  renderTeamDeepDive();
+  renderSuperlatives();
+  renderHeatmap();
+  renderWeekMatchups(+document.getElementById("week-select").value);
+
+  if (ACTIVE_TAB === "deepdive") renderDeepDiveChart();
+  if (ACTIVE_TAB === "charts") renderOrUpdateAnalyticsCharts();
+}
+
+function cycleTeam(delta) {
+  const idx = STATS.findIndex(t => t.id === ACTIVE_TEAM_ID);
+  const next = STATS[(idx + delta + STATS.length) % STATS.length];
+  setActiveTeam(next.id);
+}
+
+function renderTeamSwitcher() {
+  const sel = document.getElementById("team-select");
+  sel.innerHTML = STATS.map(t =>
+    `<option value="${t.id}">#${t.rank} · ${escapeHtml(t.name)} (${escapeHtml(t.manager)})</option>`
+  ).join("");
+  sel.value = String(ACTIVE_TEAM_ID);
+  sel.addEventListener("change", () => setActiveTeam(Number(sel.value)));
+  document.getElementById("btn-prev").addEventListener("click", () => cycleTeam(-1));
+  document.getElementById("btn-next").addEventListener("click", () => cycleTeam(1));
+
+  const shareBtn = document.getElementById("btn-share");
+  shareBtn.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(location.href);
+      shareBtn.textContent = "Copied";
+      shareBtn.dataset.copied = "true";
+      setTimeout(() => { shareBtn.textContent = "Copy Link"; delete shareBtn.dataset.copied; }, 1600);
+    } catch (_) {
+      prompt("Copy team link:", location.href);
+    }
+  });
+
+  document.addEventListener("keydown", e => {
+    const tag = document.activeElement?.tagName;
+    if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+    if (e.key === "[") cycleTeam(-1);
+    if (e.key === "]") cycleTeam(1);
+  });
+}
+
+function renderSwitcherSummary() {
+  const t = TEAM_BY_ID[ACTIVE_TEAM_ID];
+  const tagCls = t.isFinalist ? "ochre" : (t.playoff ? "turf" : "");
+  document.getElementById("active-summary").innerHTML = `
+    <strong>${t.w}-${t.l}</strong>
+    <span class="sep">|</span>
+    <span>${t.pf.toFixed(1)} PF (#${t.pfRank})</span>
+    <span class="sep">|</span>
+    <span>Draft Grade ${escapeHtml(t.draft_grade)}</span>
+    <span class="tag ${tagCls}">${escapeHtml(t.statusLabel)}</span>
+  `;
+}
+
+function renderOverviewStatic() {
+  document.getElementById("masthead-title").textContent = RAW_DATA.meta.league_name;
+  document.getElementById("masthead-meta").textContent =
+    `Yahoo League #${RAW_DATA.meta.league_id} · ${RAW_DATA.meta.teams_count} Teams · Half-PPR · Weeks 1–15 + Wk 16 Semis`;
+
+  const tbody = document.querySelector("#standings-table tbody");
+  tbody.innerHTML = STATS.map(t => `
+    <tr class="clickable" data-team-id="${t.id}">
+      <td data-value="${t.rank}">${t.playoff ? '<span class="tag turf" style="margin-right:4px;">P</span>' : ""}${t.rank}</td>
+      <td data-value="${escapeHtml(t.name)}"><strong>${escapeHtml(t.name)}</strong><span class="team-cell-mgr">${escapeHtml(t.manager)}</span></td>
+      <td class="num" data-value="${t.w}">${t.w}-${t.l}</td>
+      <td class="num" data-value="${t.pf}">${t.pf.toFixed(2)}</td>
+      <td class="num" data-value="${t.pa}">${t.pa.toFixed(2)}</td>
+      <td class="num ${t.diff >= 0 ? "pos" : "neg"}" data-value="${t.diff}">${fmtSigned(t.diff)}</td>
+      <td class="num" data-value="${t.apPct}">${t.apW}-${t.apL} (${t.apPct}%)</td>
+      <td class="num" data-value="${t.expW}">${t.expW.toFixed(1)}</td>
+      <td class="num ${t.luck >= 0 ? "pos" : "neg"}" data-value="${t.luck}">${fmtSigned(t.luck)}</td>
+      <td class="num" data-value="${t.std}">${t.std.toFixed(1)}</td>
+      <td class="num ${t.projDiff >= 0 ? "pos" : "neg"}" data-value="${t.projDiff}">${fmtSigned(t.projDiff, 1)}</td>
+      <td data-value="${GRADE_ORDER[t.draft_grade] || 99}"><span class="tag">${escapeHtml(t.draft_grade)}</span></td>
+      <td class="num" data-value="${t.moves}">${t.moves}</td>
+    </tr>
+  `).join("");
+
+  tbody.addEventListener("click", e => {
+    const tr = e.target.closest("tr[data-team-id]");
+    if (tr) setActiveTeam(Number(tr.dataset.teamId));
+  });
+
+  const table = document.getElementById("standings-table");
+  const statusEl = document.getElementById("standings-status");
+  const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: "base" });
+
+  function sortBy(button) {
+    const th = button.closest("th");
+    const isNum = th.dataset.type === "number";
+    const prev = th.getAttribute("aria-sort");
+    let direction;
+    if (!prev) {
+      direction = (th.cellIndex === 0 || th.cellIndex === 1 || th.cellIndex === 4 || th.cellIndex === 11) ? "ascending" : "descending";
+    } else {
+      direction = prev === "ascending" ? "descending" : "ascending";
+    }
+
+    for (const header of table.tHead.rows[0].cells) header.removeAttribute("aria-sort");
+    th.setAttribute("aria-sort", direction);
+
+    const factor = direction === "ascending" ? 1 : -1;
+    const rows = [...tbody.rows].sort((a, b) => {
+      const va = a.cells[th.cellIndex].dataset.value ?? a.cells[th.cellIndex].textContent.trim();
+      const vb = b.cells[th.cellIndex].dataset.value ?? b.cells[th.cellIndex].textContent.trim();
+      return factor * (isNum ? Number(va) - Number(vb) : collator.compare(va, vb));
+    });
+
+    for (const row of rows) {
+      if (typeof tbody.moveBefore === "function") tbody.moveBefore(row, null);
+      else tbody.appendChild(row);
+    }
+    statusEl.textContent = `Sorted by ${button.textContent.trim()}, ${direction}, ${rows.length} rows`;
+  }
+
+  table.addEventListener("command", e => { if (e.command === "--sort") sortBy(e.source); });
+  if (!("commandForElement" in HTMLButtonElement.prototype)) {
+    for (const btn of table.tHead.querySelectorAll('button[command="--sort"]')) {
+      btn.addEventListener("click", () => sortBy(btn));
+    }
+  }
+}
+
+function renderOverviewDynamic() {
+  const t = TEAM_BY_ID[ACTIVE_TEAM_ID];
+  const leagueAvg = (STATS.reduce((a, b) => a + b.avg, 0) / STATS.length).toFixed(1);
+  const w16Note = t.w16
+    ? `Wk 16: ${t.w16.won ? "W" : "L"} ${t.w16.s.toFixed(2)}–${t.w16.os.toFixed(2)} vs ${t.w16.opp}`
+    : "No Week 16 matchup (eliminated after Wk 15)";
+
+  document.getElementById("overview-kpis").innerHTML = [
+    {
+      lbl: `${t.manager}'s Record`,
+      infoTitle: "Regular Season Record",
+      info: "Weeks 1–15 head-to-head record, playoff seed, total Points For rank, and All-Play record across 135 hypothetical matchups.",
+      val: `${t.w}-${t.l} (#${t.rank})`,
+      sub: `${t.pf.toFixed(2)} PF (#${t.pfRank}) · All-Play ${t.apW}-${t.apL} (${t.apPct}%)`
+    },
+    {
+      lbl: "Late-Season Form",
+      infoTitle: "Late-Season Form (Last 4)",
+      info: "Average weekly points across the team's 4 most recent played games, including Week 16 if active.",
+      val: `${t.last4Avg.toFixed(1)} pts/wk`,
+      sub: w16Note
+    },
+    {
+      lbl: "Draft Grade vs. Finish",
+      infoTitle: "Draft Grade vs. Actual Finish",
+      info: "Compares Yahoo's automated post-draft grade and projected record against the team's actual finish.",
+      val: `${t.draft_grade} → #${t.rank}`,
+      sub: `Yahoo Proj ${t.projected_record}${t.projected_finish ? ` (${t.projected_finish})` : ""} · ${t.moves} moves`
+    },
+    {
+      lbl: "Schedule Luck",
+      infoTitle: "Schedule Luck",
+      info: "Actual Wins minus All-Play Expected Wins. Positive = won close/favorable matchups; negative = faced opponents on their best weeks.",
+      val: `${fmtSigned(t.luck)} W`,
+      sub: `Exp ${t.expW.toFixed(1)} W · PA #${t.paRank} · League Avg ${leagueAvg}`
+    }
+  ].map(k => `
+    <div class="kpi-cell">
+      <div class="kpi-lbl">${escapeHtml(k.lbl)} <button type="button" class="info-btn" data-info-title="${escapeHtml(k.infoTitle)}" data-info="${escapeHtml(k.info)}" aria-label="About ${escapeHtml(k.lbl)}">i</button></div>
+      <div class="kpi-val">${escapeHtml(k.val)}</div>
+      <div class="kpi-sub">${escapeHtml(k.sub)}</div>
+    </div>
+  `).join("");
+
+  // Championship preview
+  const finalists = STATS.filter(x => x.isFinalist);
+  const f1 = finalists[0] || STATS[0];
+  const f2 = finalists[1] || STATS[1];
+  const h2hGames = RAW_DATA.matchups.filter(m =>
+    (m.a === f1.name && m.b === f2.name) || (m.a === f2.name && m.b === f1.name)
+  );
+  const f1Wins = h2hGames.filter(m => (m.a === f1.name ? m.sa > m.sb : m.sb > m.sa)).length;
+  const f2Wins = h2hGames.length - f1Wins;
+  const h2hLines = h2hGames.map(m => {
+    const aWon = m.sa > m.sb;
+    const wMgr = (aWon ? m.a : m.b) === f1.name ? f1.manager : f2.manager;
+    return `Wk ${m.w}: ${wMgr} ${Math.max(m.sa, m.sb).toFixed(1)}–${Math.min(m.sa, m.sb).toFixed(1)}`;
+  }).join("<br>");
+
+  const renderFinalist = (f, extraCls = "") => `
+    <div class="champ-side ${extraCls} ${f.id === ACTIVE_TEAM_ID ? "active-focus" : ""}" data-jump-team="${f.id}">
+      <div class="champ-kicker">#${f.rank} Seed · ${escapeHtml(f.manager)}${f.id === ACTIVE_TEAM_ID ? " · Viewing" : ""}</div>
+      <div class="champ-name">${escapeHtml(f.name)}</div>
+      <div class="champ-stats">
+        Record: <strong>${f.w}-${f.l}</strong> · All-Play: <strong>${f.apW}-${f.apL}</strong> (${f.apPct}%)<br>
+        Avg: <strong>${f.avg.toFixed(1)}</strong> · StdDev: <strong>${f.std.toFixed(1)}</strong> · Semis: <strong>${f.w16 ? f.w16.s.toFixed(2) : "—"}</strong><br>
+        vs Proj: <strong class="${f.projDiff >= 0 ? "pos" : "neg"}">${fmtSigned(f.projDiff, 1)}/wk</strong> · Draft Grade: <strong>${f.draft_grade}</strong>
+      </div>
+    </div>
+  `;
+
+  const champEl = document.getElementById("champ-preview");
+  champEl.innerHTML = `
+    ${renderFinalist(f1)}
+    <div class="champ-mid">
+      <div class="champ-vs">VS</div>
+      <div class="champ-h2h"><strong>2026 H2H: ${f1Wins}–${f2Wins}</strong><br>${h2hLines}</div>
+    </div>
+    ${renderFinalist(f2, "right-side")}
+  `;
+  champEl.querySelectorAll("[data-jump-team]").forEach(el => {
+    el.addEventListener("click", () => setActiveTeam(Number(el.dataset.jumpTeam)));
+  });
+
+  document.querySelectorAll("#standings-table tbody tr").forEach(tr => {
+    tr.classList.toggle("active-team", Number(tr.dataset.teamId) === ACTIVE_TEAM_ID);
+  });
+
+  const activeName = t.name;
+  document.getElementById("playoff-results").innerHTML = RAW_DATA.matchups.filter(m => m.w === 16).map(m => {
+    const involves = m.a === activeName || m.b === activeName;
+    const isChamp = m.type === "champ_semi";
+    const aWon = m.sa >= m.sb;
+    return `
+      <div class="scorebug-row ${involves ? "highlight-row" : ""}">
+        <div>
+          <div class="scorebug-kicker ${isChamp ? "" : "consol"}">${isChamp ? "Championship Semifinal" : "Consolation Semifinal"}</div>
+          <div class="scorebug-teams">
+            <strong class="${aWon ? "pos" : ""}">${escapeHtml(m.a)}</strong> <span class="muted">vs</span> <strong class="${!aWon ? "pos" : ""}">${escapeHtml(m.b)}</strong>
+          </div>
+        </div>
+        <div class="scorebug-scores">
+          <div><strong class="${aWon ? "pos" : ""}">${m.sa.toFixed(2)}</strong> – <strong class="${!aWon ? "pos" : ""}">${m.sb.toFixed(2)}</strong></div>
+          <div class="scorebug-proj">Proj ${m.pa.toFixed(1)} – ${m.pb.toFixed(1)}</div>
+        </div>
+      </div>
+    `;
+  }).join("");
+
+  document.getElementById("trade-count-sub").textContent = `${RAW_DATA.trades.length} completed trades before the Nov 28 deadline`;
+  document.getElementById("trade-log").innerHTML = RAW_DATA.trades.map(tr => {
+    const involves = tr.team_a === activeName || tr.team_b === activeName;
+    return `
+      <div class="trade-row ${involves ? "highlight-row" : ""}">
+        <div class="trade-date">${escapeHtml(fmtDate(tr.date))}</div>
+        <div class="trade-body">
+          <strong>${escapeHtml(tr.team_a)}</strong> received ${escapeHtml(tr.a_got.join(", "))}<br>
+          <strong>${escapeHtml(tr.team_b)}</strong> received ${escapeHtml(tr.b_got.join(", "))}
+        </div>
+      </div>
+    `;
+  }).join("");
+}
+
+function renderTeamDeepDive() {
+  const t = TEAM_BY_ID[ACTIVE_TEAM_ID];
+  const tid = String(t.id);
+  const draft = RAW_DATA.drafts[tid] || [];
+  const roster = RAW_DATA.rosters_w16[tid] || [];
+  const keptCount = draft.filter(d => d.status === "Starter" || d.status === "Bench" || d.status === "IR").length;
+  const starterKept = draft.filter(d => d.status === "Starter").length;
+  const beatProjCount = t.regScores.filter((s, i) => s > t.regProjs[i]).length;
+
+  document.getElementById("dd-title").textContent = t.name;
+  document.getElementById("dd-sub").textContent =
+    `Manager: ${t.manager} · Yahoo Rating ${t.rating} (${t.level}) · Streak ${t.streak} · Draft Grade ${t.draft_grade} (Proj ${t.projected_record})`;
+
+  document.getElementById("dd-kpis").innerHTML = [
+    {
+      lbl: "Record & True Talent",
+      infoTitle: "Record & True Talent",
+      info: "Actual W-L record compared to All-Play record, Expected Wins, and Schedule Luck across Weeks 1–15.",
+      val: `${t.w}-${t.l} (#${t.rank})`,
+      sub: `All-Play ${t.apW}-${t.apL} (${t.apPct}%) · Exp ${t.expW.toFixed(1)} W · Luck ${fmtSigned(t.luck)}`
+    },
+    {
+      lbl: "Scoring Profile",
+      infoTitle: "Scoring Profile (Weeks 1–15)",
+      info: "Weekly mean, highest score (Ceiling), lowest score (Floor), and standard deviation across the 15-week regular season.",
+      val: `${t.avg.toFixed(1)} pts/wk`,
+      sub: `Ceiling ${t.max.toFixed(1)} · Floor ${t.min.toFixed(1)} · StdDev ${t.std.toFixed(1)}`
+    },
+    {
+      lbl: "vs. Yahoo Projections",
+      infoTitle: "vs. Yahoo Projections",
+      info: "Average weekly points scored above or below Yahoo's pre-game lineup projection, plus record in close games decided by ≤10 pts.",
+      val: `${fmtSigned(t.projDiff, 1)}/wk`,
+      sub: `Beat proj in ${beatProjCount}/${t.regScores.length} reg weeks · Close games (≤10 pts): ${t.closeW}-${t.closeL}`
+    },
+    {
+      lbl: "Draft Retention",
+      infoTitle: "Draft Retention & Activity",
+      info: "How many of the team's 15 original draft picks remained on the Week 16 roster, plus total waiver moves and trades.",
+      val: `${keptCount}/15 Kept`,
+      sub: `${starterKept} drafted Wk 16 starters · ${t.moves} moves${t.trades ? ` · ${t.trades} trades` : ""}`
+    }
+  ].map(k => `
+    <div class="kpi-cell">
+      <div class="kpi-lbl">${escapeHtml(k.lbl)} <button type="button" class="info-btn" data-info-title="${escapeHtml(k.infoTitle)}" data-info="${escapeHtml(k.info)}" aria-label="About ${escapeHtml(k.lbl)}">i</button></div>
+      <div class="kpi-val">${escapeHtml(k.val)}</div>
+      <div class="kpi-sub">${escapeHtml(k.sub)}</div>
+    </div>
+  `).join("");
+
+  document.getElementById("dd-chart-title").textContent = `${t.name} — Weekly Score vs. Yahoo Projection`;
+
+  // Head-to-Head Matrix
+  const playedWeeks = Object.keys(t.allScores).map(Number).sort((a, b) => a - b);
+  const h2hMap = {};
+  STATS.filter(o => o.id !== t.id).forEach(o => {
+    h2hMap[o.id] = { opp: o, w: 0, l: 0, pf: 0, pa: 0, games: [] };
+  });
+  playedWeeks.forEach(w => {
+    const rec = t.allScores[w];
+    const entry = h2hMap[rec.oppId];
+    if (!entry) return;
+    if (rec.won) entry.w++; else entry.l++;
+    entry.pf += rec.s;
+    entry.pa += rec.os;
+    entry.games.push(`W${w}: ${rec.won ? "W" : "L"} ${rec.s.toFixed(1)}–${rec.os.toFixed(1)}`);
+  });
+
+  const h2hRows = Object.values(h2hMap).sort((a, b) => (b.w - b.l) - (a.w - a.l) || (b.pf - b.pa) - (a.pf - a.pa));
+  const h2hTbody = document.querySelector("#dd-h2h-table tbody");
+  h2hTbody.innerHTML = h2hRows.map(r => {
+    const gp = r.games.length || 1;
+    const margin = (r.pf - r.pa) / gp;
+    return `
+      <tr class="clickable" data-jump-team="${r.opp.id}">
+        <td><strong>${escapeHtml(r.opp.name)}</strong><span class="team-cell-mgr">${escapeHtml(r.opp.manager)}</span></td>
+        <td class="num ${r.w > r.l ? "pos" : (r.w < r.l ? "neg" : "")}">${r.w}-${r.l}</td>
+        <td class="num">${(r.pf / gp).toFixed(1)}</td>
+        <td class="num">${(r.pa / gp).toFixed(1)}</td>
+        <td class="num ${margin >= 0 ? "pos" : "neg"}">${fmtSigned(margin, 1)}</td>
+        <td class="muted" style="font-family:var(--font-mono);font-size:0.76rem;">${escapeHtml(r.games.join(" · "))}</td>
+      </tr>
+    `;
+  }).join("");
+  h2hTbody.querySelectorAll("tr[data-jump-team]").forEach(tr => {
+    tr.addEventListener("click", () => setActiveTeam(Number(tr.dataset.jumpTeam)));
+  });
+
+  // Draft Audit
+  document.getElementById("dd-draft-sub").textContent =
+    `Draft Grade ${t.draft_grade} (Proj ${t.projected_record}) → Actual #${t.rank} (${t.w}-${t.l}) · ${keptCount}/15 rostered in Wk 16`;
+  document.querySelector("#dd-draft-table tbody").innerHTML = draft.map(d => {
+    const stCls = d.status === "Starter" ? "turf" : (d.status === "Bench" ? "focus" : (d.status === "Traded" ? "ochre" : (d.status === "IR" ? "crimson" : "")));
+    return `
+      <tr>
+        <td class="num" style="text-align:left;">${d.rd} <span class="muted">(#${d.ovr})</span></td>
+        <td><strong>${escapeHtml(d.player)}</strong> <span class="muted">${escapeHtml(d.nfl)}</span></td>
+        <td><span class="tag">${escapeHtml(d.pos)}</span></td>
+        <td><span class="tag ${stCls}">${escapeHtml(d.status)}</span></td>
+        <td class="num">${d.season_pts !== null ? d.season_pts.toFixed(2) : "—"}</td>
+      </tr>
+    `;
+  }).join("");
+
+  // Week 16 Roster
+  const starters = roster.filter(r => r.slot !== "BN" && r.slot !== "IR");
+  const starterW16 = starters.reduce((sum, r) => sum + (r.w16 || 0), 0);
+  const starterProj = starters.reduce((sum, r) => sum + (r.w16_proj || 0), 0);
+  document.getElementById("dd-roster-sub").textContent =
+    `Starters Wk 16: ${starterW16.toFixed(2)} pts (Proj ${starterProj.toFixed(2)}) · ${roster.filter(r => r.acq === "Waiver").length} waiver adds`;
+
+  document.querySelector("#dd-roster-table tbody").innerHTML = roster.map(r => {
+    const isStarter = r.slot !== "BN" && r.slot !== "IR";
+    const slotCls = r.slot === "IR" ? "crimson" : (isStarter ? "focus" : "");
+    const acqCls = r.acq.startsWith("Draft") ? "turf" : (r.acq === "Trade" ? "ochre" : "");
+    return `
+      <tr>
+        <td><span class="tag ${slotCls}">${escapeHtml(r.slot)}</span></td>
+        <td><strong>${escapeHtml(r.player)}</strong>${r.nfl ? ` <span class="muted">${escapeHtml(r.nfl)}</span>` : ""}</td>
+        <td><span class="tag ${acqCls}">${escapeHtml(r.acq)}</span></td>
+        <td class="num">${r.w16 !== null ? r.w16.toFixed(2) : "—"}</td>
+        <td class="num muted">${r.w16_proj !== null ? r.w16_proj.toFixed(2) : "—"}</td>
+        <td class="num">${r.season_pts ? r.season_pts.toFixed(2) : "—"}</td>
+      </tr>
+    `;
+  }).join("");
+}
+
+function renderDeepDiveChart() {
+  const t = TEAM_BY_ID[ACTIVE_TEAM_ID];
+  const playedWeeks = Object.keys(t.allScores).map(Number).sort((a, b) => a - b);
+  const labels = playedWeeks.map(w => w === 16 ? "W16 (Post)" : `W${w}`);
+  const actuals = playedWeeks.map(w => t.allScores[w].s);
+  const projs = playedWeeks.map(w => t.allScores[w].p);
+  const barColors = playedWeeks.map(w => t.allScores[w].won ? "rgba(22, 101, 52, 0.78)" : "rgba(185, 28, 28, 0.72)");
+
+  if (CHARTS.teamWeeks) { CHARTS.teamWeeks.destroy(); }
+  CHARTS.teamWeeks = new Chart(document.getElementById("chart-teamweeks"), {
+    type: "bar",
+    data: {
+      labels,
+      datasets: [
+        { label: "Actual Score", data: actuals, backgroundColor: barColors, borderRadius: 2 },
+        { label: "Yahoo Projection", type: "line", data: projs, borderColor: "#b45309", backgroundColor: "#b45309", borderWidth: 2, pointRadius: 3, tension: 0.15 }
+      ]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: { position: "bottom", labels: { boxWidth: 12, usePointStyle: true } },
+        tooltip: {
+          callbacks: {
+            afterBody: items => {
+              const w = playedWeeks[items[0].dataIndex];
+              const rec = t.allScores[w];
+              return `vs ${rec.opp}: ${rec.won ? "WIN" : "LOSS"} (${rec.s.toFixed(2)} – ${rec.os.toFixed(2)})`;
+            }
+          }
+        }
+      },
+      scales: {
+        y: { beginAtZero: true, title: { display: true, text: "Points" }, grid: { color: "rgba(31, 35, 40, 0.08)" } },
+        x: { grid: { display: false } }
+      }
+    }
+  });
+}
+
+function renderSuperlatives() {
+  const regMatches = RAW_DATA.matchups.filter(m => m.type === "reg");
+  const allPerfs = regMatches.flatMap(m => [
+    { w: m.w, team: m.a, s: m.sa, p: m.pa, opp: m.b, os: m.sb },
+    { w: m.w, team: m.b, s: m.sb, p: m.pb, opp: m.a, os: m.sa }
+  ]);
+  const highWeek = [...allPerfs].sort((a, b) => b.s - a.s)[0];
+  const lowWeek = [...allPerfs].sort((a, b) => a.s - b.s)[0];
+  const biggestBlowout = [...regMatches].sort((a, b) => Math.abs(b.sa - b.sb) - Math.abs(a.sa - a.sb))[0];
+  const closestGame = [...regMatches].sort((a, b) => Math.abs(a.sa - a.sb) - Math.abs(b.sa - b.sb))[0];
+  const juggernaut = [...STATS].sort((a, b) => b.pf - a.pf)[0];
+  const luckiest = [...STATS].sort((a, b) => b.luck - a.luck)[0];
+  const unluckiest = [...STATS].sort((a, b) => a.luck - b.luck)[0];
+  const snub = [...STATS].filter(t => !t.playoff).sort((a, b) => b.pf - a.pf)[0];
+  const mostVolatile = [...STATS].sort((a, b) => b.std - a.std)[0];
+  const mostSteady = [...STATS].sort((a, b) => a.std - b.std)[0];
+  const waiverKing = [...STATS].sort((a, b) => b.moves - a.moves)[0];
+  const statue = [...STATS].sort((a, b) => a.moves - b.moves)[0];
+  const projCrusher = [...STATS].sort((a, b) => b.projDiff - a.projDiff)[0];
+
+  const blowoutWinner = biggestBlowout.sa > biggestBlowout.sb ? biggestBlowout.a : biggestBlowout.b;
+  const blowoutLoser = biggestBlowout.sa > biggestBlowout.sb ? biggestBlowout.b : biggestBlowout.a;
+  const closeWinner = closestGame.sa > closestGame.sb ? closestGame.a : closestGame.b;
+  const closeLoser = closestGame.sa > closestGame.sb ? closestGame.b : closestGame.a;
+  const activeName = TEAM_BY_ID[ACTIVE_TEAM_ID].name;
+
+  const FEATURED = [
+    {
+      title: "The Unstoppable Juggernaut",
+      team: juggernaut.name,
+      winner: `${juggernaut.name} (${juggernaut.manager})`,
+      stat: `${juggernaut.pf.toFixed(2)} PF · ${fmtSigned(juggernaut.diff)} Diff · ${juggernaut.apW}-${juggernaut.apL} All-Play`,
+      desc: `Led the league in scoring by 174.6 pts while facing the softest slate (${(juggernaut.pa / 15).toFixed(1)} PA/wk).`
+    },
+    {
+      title: "Biggest Playoff Snub",
+      team: snub.name,
+      winner: `${snub.name} (${snub.manager})`,
+      stat: `#${snub.pfRank} PF (${snub.pf.toFixed(2)}) · ${snub.apW}-${snub.apL} All-Play · Finished 5th`,
+      desc: `Outscored #4 seed Lost Season by 233.0 points yet missed the 4-team bracket at ${snub.w}-${snub.l} after a Week 15 loss to Zachary.`
+    },
+    {
+      title: "Horseshoe Playoff Run",
+      team: luckiest.name,
+      winner: `${luckiest.name} (${luckiest.manager})`,
+      stat: `${fmtSigned(luckiest.luck)} Luck · #${luckiest.pfRank} PF (${luckiest.pf.toFixed(2)}) · #${luckiest.rank} Seed`,
+      desc: `Clinched a playoff berth at ${luckiest.w}-${luckiest.l} despite ${luckiest.expW.toFixed(1)} Expected Wins and a ${luckiest.diff.toFixed(2)} differential.`
+    }
+  ];
+
+  const LEDGER = [
+    { title: "Nuclear Explosion (High Week)", team: highWeek.team, winner: highWeek.team, stat: `${highWeek.s.toFixed(2)} pts · Week ${highWeek.w}`, desc: `Cleared Yahoo projection by ${fmtSigned(highWeek.s - highWeek.p, 1)} against ${highWeek.opp}.` },
+    { title: "Rock Bottom (Low Week)", team: lowWeek.team, winner: lowWeek.team, stat: `${lowWeek.s.toFixed(2)} pts · Week ${lowWeek.w}`, desc: `Fell ${Math.abs(lowWeek.s - lowWeek.p).toFixed(1)} pts short of projection vs ${lowWeek.opp}.` },
+    { title: "All-Time Blowout", team: blowoutWinner, winner: blowoutWinner, stat: `+${Math.abs(biggestBlowout.sa - biggestBlowout.sb).toFixed(2)} margin · Week ${biggestBlowout.w}`, desc: `Defeated ${blowoutLoser} ${Math.max(biggestBlowout.sa, biggestBlowout.sb).toFixed(2)}–${Math.min(biggestBlowout.sa, biggestBlowout.sb).toFixed(2)}.` },
+    { title: "Closest Heartbreaker", team: closeWinner, winner: closeWinner, stat: `${Math.abs(closestGame.sa - closestGame.sb).toFixed(2)} pt margin · Week ${closestGame.w}`, desc: `Edged ${closeLoser} ${Math.max(closestGame.sa, closestGame.sb).toFixed(2)}–${Math.min(closestGame.sa, closestGame.sb).toFixed(2)}.` },
+    { title: "Worst Schedule Luck", team: unluckiest.name, winner: `${unluckiest.name} (${unluckiest.manager})`, stat: `${fmtSigned(unluckiest.luck)} Luck · #${unluckiest.paRank} Toughest PA`, desc: `Finished ${unluckiest.w}-${unluckiest.l} despite ${unluckiest.expW.toFixed(1)} expected wins and ${(unluckiest.pa / 15).toFixed(1)} PA/wk.` },
+    { title: "Boom-or-Bust Rollercoaster", team: mostVolatile.name, winner: `${mostVolatile.name} (${mostVolatile.manager})`, stat: `StdDev ${mostVolatile.std.toFixed(1)} (${mostVolatile.min.toFixed(1)}–${mostVolatile.max.toFixed(1)})`, desc: `Widest week-to-week scoring swings across the 15-week regular season.` },
+    { title: "Mr. Reliable (Lowest Variance)", team: mostSteady.name, winner: `${mostSteady.name} (${mostSteady.manager})`, stat: `StdDev ${mostSteady.std.toFixed(1)} (${mostSteady.min.toFixed(1)}–${mostSteady.max.toFixed(1)})`, desc: `Tightest scoring distribution week-to-week across all 15 regular-season games.` },
+    { title: "Waiver Wire Addict", team: waiverKing.name, winner: `${waiverKing.name} (${waiverKing.manager})`, stat: `${waiverKing.moves} Moves · ${(waiverKing.moves / statue.moves).toFixed(1)}× league minimum`, desc: `Most active roster churn in the league while battling the #${waiverKing.paRank} toughest PA slate.` },
+    { title: "Projection Crusher", team: projCrusher.name, winner: `${projCrusher.name} (${projCrusher.manager})`, stat: `${fmtSigned(projCrusher.projDiff, 1)} pts/wk vs Yahoo Proj`, desc: `Consistently outperformed Yahoo's weekly projections despite a ${projCrusher.draft_grade} draft grade.` }
+  ];
+
+  const renderCard = (a, cls) => {
+    const isMe = a.team === activeName;
+    return `
+      <article class="${cls} ${isMe ? "active-winner" : ""}">
+        <div class="award-kicker">
+          <span>${escapeHtml(a.title)}</span>
+          ${isMe ? '<span class="tag focus">Viewing</span>' : ""}
+        </div>
+        <div class="award-winner">${escapeHtml(a.winner)}</div>
+        <div class="award-stat">${escapeHtml(a.stat)}</div>
+        <div class="award-desc">${escapeHtml(a.desc)}</div>
+      </article>
+    `;
+  };
+
+  document.getElementById("awards-featured").innerHTML = FEATURED.map(a => renderCard(a, "feature-award")).join("");
+  document.getElementById("awards-ledger").innerHTML = LEDGER.map(a => renderCard(a, "ledger-award")).join("");
+}
+
+function renderHeatmap() {
+  const weeksArr = Array.from({ length: 16 }, (_, i) => i + 1);
+  const weekRanks = {};
+  weeksArr.forEach(w => {
+    const sc = STATS.map(t => t.allScores[w]?.s).filter(x => x !== undefined).sort((a, b) => b - a);
+    weekRanks[w] = { top3: sc[2], bot3: sc[sc.length - 3] };
+  });
+
+  let html = `<thead><tr><th scope="col">Team</th>${weeksArr.map(w => `<th scope="col" class="num">W${w}</th>`).join("")}<th scope="col" class="num">Avg</th></tr></thead><tbody>`;
+  STATS.forEach(t => {
+    html += `<tr class="clickable ${t.id === ACTIVE_TEAM_ID ? "active-team" : ""}" data-team-id="${t.id}"><td class="team-col">${escapeHtml(t.name)}</td>`;
+    weeksArr.forEach(w => {
+      const rec = t.allScores[w];
+      if (!rec) { html += `<td class="muted">—</td>`; return; }
+      const cls = rec.s >= weekRanks[w].top3 ? "top3" : (rec.s <= weekRanks[w].bot3 ? "bot3" : "");
+      html += `<td class="${cls}" title="Wk ${w} vs ${escapeHtml(rec.opp)} (${rec.os.toFixed(2)})">${rec.s.toFixed(1)}</td>`;
+    });
+    html += `<td style="font-weight:700;">${t.avg.toFixed(1)}</td></tr>`;
+  });
+  html += "</tbody>";
+
+  const tbl = document.getElementById("heat-table");
+  tbl.innerHTML = html;
+  tbl.querySelectorAll("tbody tr[data-team-id]").forEach(tr => {
+    tr.addEventListener("click", () => setActiveTeam(Number(tr.dataset.teamId)));
+  });
+}
+
+function initWeekSelector() {
+  const wkSel = document.getElementById("week-select");
+  for (let w = 1; w <= 16; w++) {
+    const opt = document.createElement("option");
+    opt.value = w;
+    opt.textContent = w === 16 ? "Week 16 (Playoff Semifinals)" : `Week ${w}`;
+    if (w === 16) opt.selected = true;
+    wkSel.appendChild(opt);
+  }
+  wkSel.addEventListener("change", () => renderWeekMatchups(+wkSel.value));
+}
+
+function renderWeekMatchups(w) {
+  const ms = BY_WEEK[w] || [];
+  const activeName = TEAM_BY_ID[ACTIVE_TEAM_ID].name;
+  document.querySelector("#week-matchups-table tbody").innerHTML = ms.map(m => {
+    const aWon = m.sa >= m.sb;
+    const involves = m.a === activeName || m.b === activeName;
+    return `
+      <tr class="${involves ? "active-team" : ""}">
+        <td><strong class="${aWon ? "pos" : ""}">${escapeHtml(m.a)}</strong> <span class="muted">vs</span> <strong class="${!aWon ? "pos" : ""}">${escapeHtml(m.b)}</strong></td>
+        <td class="num">${m.sa.toFixed(2)} – ${m.sb.toFixed(2)}</td>
+        <td class="num muted">${m.pa.toFixed(1)} – ${m.pb.toFixed(1)}</td>
+        <td class="num">${fmtSigned(m.sa - m.pa, 1)} / ${fmtSigned(m.sb - m.pb, 1)}</td>
+        <td class="num">${Math.abs(m.sa - m.sb).toFixed(2)}</td>
+      </tr>
+    `;
+  }).join("");
+}
+
+/* Custom Chart.js Plugins for Editorial Annotations (Zero external CDN plugin needed) */
+const bumpOverlayPlugin = {
+  id: "bumpOverlay",
+  beforeDatasetsDraw(chart) {
+    const { ctx, chartArea, scales: { y } } = chart;
+    if (!chartArea) return;
+    const cutoffY = y.getPixelForValue(4.5);
+    ctx.save();
+    // Playoff zone subtle turf wash (Ranks 1–4)
+    ctx.fillStyle = "rgba(22, 101, 52, 0.055)";
+    ctx.fillRect(chartArea.left, chartArea.top, chartArea.width, cutoffY - chartArea.top);
+    // Dashed Playoff Cutoff line
+    ctx.strokeStyle = "rgba(22, 101, 52, 0.5)";
+    ctx.lineWidth = 1.25;
+    ctx.setLineDash([5, 4]);
+    ctx.beginPath();
+    ctx.moveTo(chartArea.left, cutoffY);
+    ctx.lineTo(chartArea.right, cutoffY);
+    ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.fillStyle = "#166534";
+    ctx.font = '700 10px "Barlow Condensed", sans-serif';
+    ctx.textAlign = "left";
+    ctx.fillText("TOP 4 PLAYOFF CUTOFF", chartArea.left + 6, cutoffY - 5);
+    ctx.restore();
+  },
+  afterDatasetsDraw(chart) {
+    const { ctx, chartArea } = chart;
+    if (!chartArea) return;
+    ctx.save();
+    chart.data.datasets.forEach((ds, i) => {
+      const meta = chart.getDatasetMeta(i);
+      if (meta.hidden) return;
+      const lastPt = meta.data[meta.data.length - 1];
+      if (!lastPt) return;
+      const isMe = ds.teamId === ACTIVE_TEAM_ID;
+      ctx.font = isMe ? '700 11px "IBM Plex Sans", sans-serif' : '500 10px "IBM Plex Sans", sans-serif';
+      ctx.fillStyle = isMe ? "#1d4ed8" : "#57534e";
+      ctx.textAlign = "left";
+      ctx.textBaseline = "middle";
+      ctx.fillText(`#${ds.finalRank} ${ds.shortName}`, lastPt.x + 8, lastPt.y);
+    });
+    ctx.restore();
+  }
+};
+
+const scatterLabelsPlugin = {
+  id: "scatterLabels",
+  afterDatasetsDraw(chart) {
+    const { ctx, chartArea } = chart;
+    if (!chartArea) return;
+    ctx.save();
+    chart.data.datasets.forEach((ds, i) => {
+      if (!ds.teamId) return;
+      const pt = chart.getDatasetMeta(i).data[0];
+      if (!pt) return;
+      const isMe = ds.teamId === ACTIVE_TEAM_ID;
+      ctx.font = isMe ? '700 11px "IBM Plex Sans", sans-serif' : '500 10px "IBM Plex Sans", sans-serif';
+      ctx.fillStyle = isMe ? "#1d4ed8" : "#44403c";
+      const alignLeft = ds.labelAlign === "right" || pt.x > chartArea.right - 95;
+      ctx.textAlign = alignLeft ? "right" : "left";
+      ctx.textBaseline = "middle";
+      const dx = alignLeft ? -10 : 10;
+      const dy = ds.labelDy || 0;
+      ctx.fillText(ds.shortName, pt.x + dx, pt.y + dy);
+    });
+    ctx.restore();
+  }
+};
+
+const pfpaQuadrantPlugin = {
+  id: "pfpaQuadrant",
+  beforeDatasetsDraw(chart) {
+    const { ctx, chartArea, scales: { x, y } } = chart;
+    if (!chartArea) return;
+    const avgPF = STATS.reduce((s, t) => s + t.pf, 0) / STATS.length;
+    const avgPA = STATS.reduce((s, t) => s + t.pa, 0) / STATS.length;
+    const xAvg = x.getPixelForValue(avgPA);
+    const yAvg = y.getPixelForValue(avgPF);
+
+    ctx.save();
+    ctx.strokeStyle = "rgba(31, 35, 40, 0.28)";
+    ctx.lineWidth = 1;
+    ctx.setLineDash([4, 4]);
+    ctx.beginPath();
+    ctx.moveTo(xAvg, chartArea.top); ctx.lineTo(xAvg, chartArea.bottom);
+    ctx.moveTo(chartArea.left, yAvg); ctx.lineTo(chartArea.right, yAvg);
+    ctx.stroke();
+    ctx.setLineDash([]);
+
+    ctx.font = '700 10px "Barlow Condensed", sans-serif';
+    ctx.fillStyle = "rgba(87, 83, 78, 0.78)";
+    ctx.textAlign = "left";
+    ctx.fillText("DOMINANT · EASY SLATE", chartArea.left + 6, chartArea.top + 13);
+    ctx.fillText("LOW SCORING · SOFT SLATE", chartArea.left + 6, chartArea.bottom - 6);
+    ctx.textAlign = "right";
+    ctx.fillText("BATTLE-TESTED", chartArea.right - 6, chartArea.top + 13);
+    ctx.fillText("TOUGH BREAK", chartArea.right - 6, chartArea.bottom - 6);
+    ctx.restore();
+  }
+};
+
+const luckDiagonalLabelPlugin = {
+  id: "luckDiagonalLabel",
+  beforeDatasetsDraw(chart) {
+    const { ctx, chartArea } = chart;
+    if (!chartArea) return;
+    ctx.save();
+    ctx.font = '700 10px "Barlow Condensed", sans-serif';
+    ctx.fillStyle = "rgba(22, 101, 52, 0.75)";
+    ctx.textAlign = "left";
+    ctx.fillText("↑ LUCKY SCHEDULE", chartArea.left + 8, chartArea.top + 14);
+    ctx.fillStyle = "rgba(185, 28, 28, 0.75)";
+    ctx.textAlign = "right";
+    ctx.fillText("ROBBED BY SCHEDULE ↓", chartArea.right - 8, chartArea.bottom - 8);
+    ctx.restore();
+  }
+};
+
+function renderOrUpdateAnalyticsCharts() {
+  Chart.defaults.color = "#57534e";
+  Chart.defaults.borderColor = "rgba(31, 35, 40, 0.09)";
+  Chart.defaults.font.family = '"IBM Plex Sans", system-ui, sans-serif';
+
+  // 1. Weekly Standings Rank Bump Chart (Weeks 1–15)
+  const weeks15 = Array.from({ length: 15 }, (_, i) => `W${i + 1}`);
+  if (CHARTS.bump) CHARTS.bump.destroy();
+  CHARTS.bump = new Chart(document.getElementById("chart-bump"), {
+    type: "line",
+    data: {
+      labels: weeks15,
+      datasets: STATS.map(t => {
+        const isMe = t.id === ACTIVE_TEAM_ID;
+        return {
+          label: t.name,
+          shortName: t.shortName,
+          teamId: t.id,
+          finalRank: t.rank,
+          data: BUMP_SERIES[t.id].map(p => p.rank),
+          borderColor: isMe ? "#1d4ed8" : "rgba(120, 113, 108, 0.34)",
+          backgroundColor: isMe ? "#1d4ed8" : "rgba(120, 113, 108, 0.34)",
+          borderWidth: isMe ? 3.5 : 1.5,
+          pointRadius: isMe ? 4 : 2,
+          pointHoverRadius: 6,
+          tension: 0.18,
+          order: isMe ? 0 : 2
+        };
+      })
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      layout: { padding: { right: 122 } },
+      interaction: { mode: "nearest", intersect: false },
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          callbacks: {
+            label: ctx => {
+              const pt = BUMP_SERIES[ctx.dataset.teamId][ctx.dataIndex];
+              return `${ctx.dataset.label}: #${pt.rank} (${pt.wCount}-${pt.lCount}, ${pt.cumPf} PF)`;
+            }
+          }
+        }
+      },
+      scales: {
+        y: {
+          reverse: true,
+          min: 0.6,
+          max: 10.4,
+          ticks: {
+            stepSize: 1,
+            callback: v => Number.isInteger(v) && v >= 1 && v <= 10 ? `#${v}` : ""
+          },
+          title: { display: true, text: "Standings Seed" },
+          grid: { color: "rgba(31, 35, 40, 0.06)" }
+        },
+        x: { grid: { display: false } }
+      }
+    },
+    plugins: [bumpOverlayPlugin]
+  });
+
+  // 2. Luck Scatter with Direct Labels
+  const luckOffsets = { 2: { dy: -2, align: "right" }, 3: { dy: 12 }, 9: { dy: 2 }, 1: { dy: 12 } };
+  if (CHARTS.luck) CHARTS.luck.destroy();
+  CHARTS.luck = new Chart(document.getElementById("chart-luck"), {
+    type: "scatter",
+    data: {
+      datasets: [
+        {
+          label: "Expected = Actual",
+          type: "line",
+          data: [{ x: 3.5, y: 3.5 }, { x: 13, y: 13 }],
+          borderColor: "rgba(31, 35, 40, 0.28)",
+          borderDash: [5, 5],
+          pointRadius: 0,
+          fill: false
+        },
+        ...STATS.map(t => {
+          const isMe = t.id === ACTIVE_TEAM_ID;
+          const off = luckOffsets[t.id] || {};
+          return {
+            label: t.name,
+            shortName: t.shortName,
+            teamId: t.id,
+            labelDy: off.dy || 0,
+            labelAlign: off.align || null,
+            data: [{ x: t.expW, y: t.w }],
+            backgroundColor: isMe ? "#1d4ed8" : t.color,
+            pointRadius: isMe ? 8.5 : 5.5,
+            pointBorderColor: isMe ? "#111827" : "#faf8f4",
+            pointBorderWidth: isMe ? 2 : 1.5
+          };
+        })
+      ]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          callbacks: {
+            label: ctx => ctx.dataset.label === "Expected = Actual"
+              ? null
+              : `${ctx.dataset.label}: Exp ${ctx.parsed.x.toFixed(1)} W vs Actual ${ctx.parsed.y} W (Luck ${fmtSigned(ctx.parsed.y - ctx.parsed.x)})`
+          }
+        }
+      },
+      scales: {
+        x: { title: { display: true, text: "All-Play Expected Wins" }, min: 3.5, max: 13, ticks: { stepSize: 2 } },
+        y: { title: { display: true, text: "Actual Wins" }, min: 3.5, max: 13, ticks: { stepSize: 2 } }
+      }
+    },
+    plugins: [luckDiagonalLabelPlugin, scatterLabelsPlugin]
+  });
+
+  // 3. PF vs PA Quadrants with Crosshairs & Direct Labels
+  const pfpaOffsets = {
+    7: { dy: 2, align: "right" },
+    9: { dy: 12, align: "right" },
+    8: { dy: 13 },
+    1: { dy: -12, align: "right" },
+    2: { dy: 10 },
+    3: { dy: -11 },
+    5: { dy: -10, align: "right" }
+  };
+  if (CHARTS.pfpa) CHARTS.pfpa.destroy();
+  CHARTS.pfpa = new Chart(document.getElementById("chart-pfpa"), {
+    type: "scatter",
+    data: {
+      datasets: STATS.map(t => {
+        const isMe = t.id === ACTIVE_TEAM_ID;
+        const off = pfpaOffsets[t.id] || {};
+        return {
+          label: t.name,
+          shortName: t.shortName,
+          teamId: t.id,
+          labelDy: off.dy || 0,
+          labelAlign: off.align || null,
+          data: [{ x: t.pa, y: t.pf }],
+          backgroundColor: isMe ? "#1d4ed8" : t.color,
+          pointRadius: isMe ? 8.5 : 5.5,
+          pointBorderColor: isMe ? "#111827" : "#faf8f4",
+          pointBorderWidth: isMe ? 2 : 1.5
+        };
+      })
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: {
+        legend: { display: false },
+        tooltip: { callbacks: { label: ctx => `${ctx.dataset.label}: PF ${ctx.parsed.y.toFixed(1)} · PA ${ctx.parsed.x.toFixed(1)}` } }
+      },
+      scales: {
+        x: { title: { display: true, text: "Points Against (Tougher Schedule →)" }, min: 1390, max: 1810 },
+        y: { title: { display: true, text: "Points For (Higher Scoring ↑)" }, min: 1480, max: 2020 }
+      }
+    },
+    plugins: [pfpaQuadrantPlugin, scatterLabelsPlugin]
+  });
+
+  // 4. Ceiling / Avg / Floor Range
+  const byAvg = [...STATS].sort((a, b) => b.avg - a.avg);
+  if (CHARTS.range) CHARTS.range.destroy();
+  CHARTS.range = new Chart(document.getElementById("chart-range"), {
+    type: "bar",
+    data: {
+      labels: byAvg.map(t => t.name),
+      datasets: [
+        {
+          label: "Floor–Ceiling Range",
+          data: byAvg.map(t => [t.min, t.max]),
+          backgroundColor: byAvg.map(t => t.id === ACTIVE_TEAM_ID ? "rgba(29, 78, 216, 0.24)" : "rgba(120, 113, 108, 0.16)"),
+          borderColor: byAvg.map(t => t.id === ACTIVE_TEAM_ID ? "#1d4ed8" : "#78716c"),
+          borderWidth: byAvg.map(t => t.id === ACTIVE_TEAM_ID ? 2 : 1),
+          borderSkipped: false,
+          borderRadius: 2
+        },
+        {
+          label: "Weekly Avg",
+          type: "scatter",
+          data: byAvg.map((t, i) => ({ x: t.avg, y: i })),
+          backgroundColor: "#b45309",
+          borderColor: "#faf8f4",
+          borderWidth: 1.5,
+          pointRadius: 6
+        }
+      ]
+    },
+    options: {
+      indexAxis: "y",
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: { legend: { position: "bottom", labels: { boxWidth: 12 } } },
+      scales: {
+        x: { title: { display: true, text: "Weekly Points (Weeks 1–15)" }, min: 35, max: 215 },
+        y: { grid: { display: false } }
+      }
+    }
+  });
+}
+
+function initTabs() {
+  const tabs = [...document.querySelectorAll('.tablist [role="tab"]')];
+  const panels = [...document.querySelectorAll('[role="tabpanel"]')];
+
+  function activateTab(tab, focusTab = false) {
+    ACTIVE_TAB = tab.dataset.tab;
+    tabs.forEach(t => {
+      const selected = t === tab;
+      t.setAttribute("aria-selected", String(selected));
+      t.tabIndex = selected ? 0 : -1;
+    });
+    panels.forEach(p => { p.hidden = p.id !== `panel-${ACTIVE_TAB}`; });
+    if (focusTab) tab.focus();
+    tab.scrollIntoView({ block: "nearest", inline: "nearest" });
+
+    // Lazy-render charts ONLY when their tab is visible (prevents squashed canvas bug)
+    requestAnimationFrame(() => {
+      if (ACTIVE_TAB === "deepdive") renderDeepDiveChart();
+      if (ACTIVE_TAB === "charts") renderOrUpdateAnalyticsCharts();
+    });
+  }
+
+  tabs.forEach((tab, idx) => {
+    tab.tabIndex = idx === 0 ? 0 : -1;
+    tab.addEventListener("click", () => activateTab(tab));
+    tab.addEventListener("keydown", e => {
+      let nextIdx = null;
+      if (e.key === "ArrowRight") nextIdx = (idx + 1) % tabs.length;
+      else if (e.key === "ArrowLeft") nextIdx = (idx - 1 + tabs.length) % tabs.length;
+      else if (e.key === "Home") nextIdx = 0;
+      else if (e.key === "End") nextIdx = tabs.length - 1;
+      if (nextIdx !== null) {
+        e.preventDefault();
+        activateTab(tabs[nextIdx], true);
+      }
+    });
+  });
+}
+
+function initInfoPopovers() {
+  const pop = document.getElementById("info-popover");
+  const titleEl = document.getElementById("info-popover-title");
+  const bodyEl = document.getElementById("info-popover-body");
+  let activeBtn = null;
+
+  function closePop() {
+    if (activeBtn) activeBtn.setAttribute("aria-expanded", "false");
+    activeBtn = null;
+    pop.hidden = true;
+  }
+
+  function openPop(btn) {
+    if (activeBtn === btn) { closePop(); return; }
+    if (activeBtn) activeBtn.setAttribute("aria-expanded", "false");
+    activeBtn = btn;
+    btn.setAttribute("aria-expanded", "true");
+    titleEl.textContent = btn.dataset.infoTitle || "Metric Info";
+    bodyEl.textContent = btn.dataset.info || "";
+    pop.hidden = false;
+
+    const r = btn.getBoundingClientRect();
+    const pw = pop.offsetWidth;
+    const ph = pop.offsetHeight;
+    let left = r.left + r.width / 2 - pw / 2;
+    left = Math.max(12, Math.min(left, window.innerWidth - pw - 12));
+    let top = r.bottom + 8;
+    if (top + ph > window.innerHeight - 12) top = r.top - ph - 8;
+    pop.style.left = `${left}px`;
+    pop.style.top = `${Math.max(12, top)}px`;
+  }
+
+  document.addEventListener("click", e => {
+    const btn = e.target.closest(".info-btn");
+    if (btn) {
+      e.stopPropagation();
+      openPop(btn);
+      return;
+    }
+    if (!pop.hidden && !pop.contains(e.target)) closePop();
+  });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") closePop(); });
+  window.addEventListener("scroll", closePop, { passive: true });
+  window.addEventListener("resize", closePop, { passive: true });
+}
+
+(async function boot() {
+  RAW_DATA = await loadData();
+  computeModel(RAW_DATA);
+  ACTIVE_TEAM_ID = getInitialTeamId();
+  renderTeamSwitcher();
+  renderOverviewStatic();
+  initWeekSelector();
+  initTabs();
+  initInfoPopovers();
+  setActiveTeam(ACTIVE_TEAM_ID, false);
+})();
+</script>
+</body>
+</html>
