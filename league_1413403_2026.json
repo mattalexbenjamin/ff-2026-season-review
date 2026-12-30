@@ -1,0 +1,4778 @@
+{
+  "meta": {
+    "league_id": "1413403",
+    "league_name": "QBK Friends",
+    "season": 2026,
+    "teams_count": 12,
+    "scoring": "Half-PPR (0.5/rec), 4pt Pass TD, No K, 2 Flex",
+    "roster": "QB, 2 WR, 2 RB, TE, 2 W/R/T, DEF, 6 BN, 1 IR",
+    "playoffs": "6 teams, Weeks 15–17 (Top-2 Bye)",
+    "playoff_teams": 6,
+    "regular_season_weeks": 14,
+    "latest_completed_week": 16,
+    "my_team": "digs out for harambe",
+    "my_team_id": 3,
+    "my_manager": "Matthew",
+    "extracted_at": "2026-12-29",
+    "championship_final": {
+      "proj_a": 133.65,
+      "proj_b": 113.16,
+      "seed_a": 1,
+      "seed_b": 3,
+      "team_a": "Leonardo DiCatrio",
+      "team_b": "Moore Boutte",
+      "week": 17
+    }
+  },
+  "teams": [
+    {
+      "id": 4,
+      "rank": 1,
+      "playoff": true,
+      "name": "Leonardo DiCatrio",
+      "manager": "Leo & Catherine",
+      "w": 10,
+      "l": 4,
+      "t": 0,
+      "pf": 1780.66,
+      "pa": 1281.1,
+      "moves": 4,
+      "trades": 0,
+      "rating": 729,
+      "level": "Gold",
+      "streak": "W-1",
+      "draft_grade": "C+",
+      "projected_record": "8-6-0",
+      "projected_finish": "5th"
+    },
+    {
+      "id": 10,
+      "rank": 2,
+      "playoff": true,
+      "name": "Just Here ‘Til Opening Day",
+      "manager": "Ali",
+      "w": 10,
+      "l": 4,
+      "t": 0,
+      "pf": 1581.68,
+      "pa": 1351.84,
+      "moves": 37,
+      "trades": 0,
+      "rating": 675,
+      "level": "Silver",
+      "streak": "W-2",
+      "draft_grade": "F",
+      "projected_record": "4-10-0",
+      "projected_finish": "11th"
+    },
+    {
+      "id": 7,
+      "rank": 3,
+      "playoff": true,
+      "name": "Moore Boutte",
+      "manager": "Julia & Zachary",
+      "w": 9,
+      "l": 5,
+      "t": 0,
+      "pf": 1486.78,
+      "pa": 1335.48,
+      "moves": 31,
+      "trades": 0,
+      "rating": 755,
+      "level": "Gold",
+      "streak": "L-1",
+      "draft_grade": "D+",
+      "projected_record": "9-5-0",
+      "projected_finish": "4th"
+    },
+    {
+      "id": 3,
+      "rank": 4,
+      "playoff": true,
+      "name": "digs out for harambe",
+      "manager": "Matthew",
+      "w": 9,
+      "l": 5,
+      "t": 0,
+      "pf": 1472.84,
+      "pa": 1481.04,
+      "moves": 20,
+      "trades": 0,
+      "rating": 697,
+      "level": "Silver",
+      "streak": "W-2",
+      "draft_grade": "D-",
+      "projected_record": "6-8-0",
+      "projected_finish": "9th"
+    },
+    {
+      "id": 8,
+      "rank": 5,
+      "playoff": true,
+      "name": "Love Tight Ends",
+      "manager": "Brandon",
+      "w": 8,
+      "l": 6,
+      "t": 0,
+      "pf": 1521.32,
+      "pa": 1492.32,
+      "moves": 14,
+      "trades": 1,
+      "rating": 652,
+      "level": "Silver",
+      "streak": "W-1",
+      "draft_grade": "C-",
+      "projected_record": "9-5-0",
+      "projected_finish": "3rd"
+    },
+    {
+      "id": 6,
+      "rank": 6,
+      "playoff": true,
+      "name": "Milo Mayhem",
+      "manager": "David",
+      "w": 8,
+      "l": 6,
+      "t": 0,
+      "pf": 1488.16,
+      "pa": 1345.98,
+      "moves": 23,
+      "trades": 0,
+      "rating": 619,
+      "level": "Silver",
+      "streak": "W-1",
+      "draft_grade": "D+",
+      "projected_record": "8-6-0",
+      "projected_finish": "6th"
+    },
+    {
+      "id": 5,
+      "rank": 7,
+      "playoff": false,
+      "name": "Silence of the CD Lambs",
+      "manager": "Michael",
+      "w": 7,
+      "l": 7,
+      "t": 0,
+      "pf": 1425.3,
+      "pa": 1558.72,
+      "moves": 20,
+      "trades": 1,
+      "rating": 595,
+      "level": "Bronze",
+      "streak": "L-1",
+      "draft_grade": "F",
+      "projected_record": "4-10-0",
+      "projected_finish": "10th"
+    },
+    {
+      "id": 9,
+      "rank": 8,
+      "playoff": false,
+      "name": "Samyville Saguars",
+      "manager": "Samy",
+      "w": 5,
+      "l": 9,
+      "t": 0,
+      "pf": 1519.26,
+      "pa": 1575.38,
+      "moves": 20,
+      "trades": 0,
+      "rating": 593,
+      "level": "Bronze",
+      "streak": "L-1",
+      "draft_grade": "C-",
+      "projected_record": "7-7-0",
+      "projected_finish": "7th"
+    },
+    {
+      "id": 1,
+      "rank": 9,
+      "playoff": false,
+      "name": "The Price Is Right",
+      "manager": "Aaron",
+      "w": 5,
+      "l": 9,
+      "t": 0,
+      "pf": 1470.42,
+      "pa": 1537.3,
+      "moves": 79,
+      "trades": 1,
+      "rating": 617,
+      "level": "Silver",
+      "streak": "W-1",
+      "draft_grade": "D+",
+      "projected_record": "6-8-0",
+      "projected_finish": "8th"
+    },
+    {
+      "id": 12,
+      "rank": 10,
+      "playoff": false,
+      "name": "Cloudy with a Chance of Injury",
+      "manager": "Crawford",
+      "w": 5,
+      "l": 9,
+      "t": 0,
+      "pf": 1249.3,
+      "pa": 1597.2,
+      "moves": 44,
+      "trades": 0,
+      "rating": 572,
+      "level": "Bronze",
+      "streak": "L-4",
+      "draft_grade": "A",
+      "projected_record": "11-3-0",
+      "projected_finish": "1st"
+    },
+    {
+      "id": 2,
+      "rank": 11,
+      "playoff": false,
+      "name": "Nix in 5",
+      "manager": "Katie Kate",
+      "w": 4,
+      "l": 10,
+      "t": 0,
+      "pf": 1300.5,
+      "pa": 1496.52,
+      "moves": 19,
+      "trades": 1,
+      "rating": 567,
+      "level": "Bronze",
+      "streak": "L-2",
+      "draft_grade": "B-",
+      "projected_record": "10-4-0",
+      "projected_finish": "2nd"
+    },
+    {
+      "id": 11,
+      "rank": 12,
+      "playoff": false,
+      "name": "JJ Kaisen",
+      "manager": "Olva",
+      "w": 4,
+      "l": 10,
+      "t": 0,
+      "pf": 1180.26,
+      "pa": 1423.6,
+      "moves": 6,
+      "trades": 0,
+      "rating": 553,
+      "level": "Bronze",
+      "streak": "L-1",
+      "draft_grade": "F",
+      "projected_record": "2-12-0",
+      "projected_finish": "12th"
+    }
+  ],
+  "matchups": [
+    {
+      "a": "digs out for harambe",
+      "b": "Leonardo DiCatrio",
+      "pa": 104.84,
+      "pb": 113.17,
+      "sa": 60.4,
+      "sb": 128.2,
+      "type": "reg",
+      "w": 1
+    },
+    {
+      "a": "The Price Is Right",
+      "b": "Cloudy with a Chance of Injury",
+      "pa": 114.82,
+      "pb": 111.02,
+      "sa": 146.5,
+      "sb": 84.52,
+      "type": "reg",
+      "w": 1
+    },
+    {
+      "a": "Nix in 5",
+      "b": "JJ Kaisen",
+      "pa": 107.96,
+      "pb": 85.17,
+      "sa": 101.04,
+      "sb": 107.16,
+      "type": "reg",
+      "w": 1
+    },
+    {
+      "a": "Silence of the CD Lambs",
+      "b": "Samyville Saguars",
+      "pa": 101.62,
+      "pb": 110.98,
+      "sa": 132.4,
+      "sb": 117.52,
+      "type": "reg",
+      "w": 1
+    },
+    {
+      "a": "Milo Mayhem",
+      "b": "Just Here ‘Til Opening Day",
+      "pa": 110.41,
+      "pb": 106.72,
+      "sa": 94.26,
+      "sb": 120.96,
+      "type": "reg",
+      "w": 1
+    },
+    {
+      "a": "Moore Boutte",
+      "b": "Love Tight Ends",
+      "pa": 107.45,
+      "pb": 103.32,
+      "sa": 149.16,
+      "sb": 111.56,
+      "type": "reg",
+      "w": 1
+    },
+    {
+      "a": "digs out for harambe",
+      "b": "Cloudy with a Chance of Injury",
+      "pa": 109.99,
+      "pb": 105.7,
+      "sa": 134.08,
+      "sb": 81.92,
+      "type": "reg",
+      "w": 2
+    },
+    {
+      "a": "The Price Is Right",
+      "b": "Samyville Saguars",
+      "pa": 107.29,
+      "pb": 109.32,
+      "sa": 137.28,
+      "sb": 110.46,
+      "type": "reg",
+      "w": 2
+    },
+    {
+      "a": "Nix in 5",
+      "b": "Silence of the CD Lambs",
+      "pa": 113.02,
+      "pb": 105.51,
+      "sa": 113.28,
+      "sb": 135.56,
+      "type": "reg",
+      "w": 2
+    },
+    {
+      "a": "Leonardo DiCatrio",
+      "b": "Just Here ‘Til Opening Day",
+      "pa": 116.03,
+      "pb": 107.73,
+      "sa": 84.02,
+      "sb": 116.58,
+      "type": "reg",
+      "w": 2
+    },
+    {
+      "a": "Milo Mayhem",
+      "b": "Moore Boutte",
+      "pa": 91.65,
+      "pb": 114.74,
+      "sa": 89.58,
+      "sb": 92.42,
+      "type": "reg",
+      "w": 2
+    },
+    {
+      "a": "Love Tight Ends",
+      "b": "JJ Kaisen",
+      "pa": 104.38,
+      "pb": 91.8,
+      "sa": 107.34,
+      "sb": 78.7,
+      "type": "reg",
+      "w": 2
+    },
+    {
+      "a": "digs out for harambe",
+      "b": "Samyville Saguars",
+      "pa": 111.44,
+      "pb": 109.1,
+      "sa": 108.84,
+      "sb": 109.12,
+      "type": "reg",
+      "w": 3
+    },
+    {
+      "a": "The Price Is Right",
+      "b": "Nix in 5",
+      "pa": 107.39,
+      "pb": 110.52,
+      "sa": 77.48,
+      "sb": 123.16,
+      "type": "reg",
+      "w": 3
+    },
+    {
+      "a": "Leonardo DiCatrio",
+      "b": "Cloudy with a Chance of Injury",
+      "pa": 114.72,
+      "pb": 89.07,
+      "sa": 102.58,
+      "sb": 62.26,
+      "type": "reg",
+      "w": 3
+    },
+    {
+      "a": "Silence of the CD Lambs",
+      "b": "Love Tight Ends",
+      "pa": 110.99,
+      "pb": 100.98,
+      "sa": 98.54,
+      "sb": 121.1,
+      "type": "reg",
+      "w": 3
+    },
+    {
+      "a": "Milo Mayhem",
+      "b": "JJ Kaisen",
+      "pa": 100.42,
+      "pb": 100.81,
+      "sa": 105.48,
+      "sb": 88.54,
+      "type": "reg",
+      "w": 3
+    },
+    {
+      "a": "Moore Boutte",
+      "b": "Just Here ‘Til Opening Day",
+      "pa": 98.11,
+      "pb": 117.69,
+      "sa": 97.66,
+      "sb": 134.2,
+      "type": "reg",
+      "w": 3
+    },
+    {
+      "a": "digs out for harambe",
+      "b": "Nix in 5",
+      "pa": 110.39,
+      "pb": 101.19,
+      "sa": 72.4,
+      "sb": 105.68,
+      "type": "reg",
+      "w": 4
+    },
+    {
+      "a": "The Price Is Right",
+      "b": "Love Tight Ends",
+      "pa": 110.27,
+      "pb": 119.44,
+      "sa": 95.08,
+      "sb": 98.46,
+      "type": "reg",
+      "w": 4
+    },
+    {
+      "a": "Leonardo DiCatrio",
+      "b": "Samyville Saguars",
+      "pa": 119.97,
+      "pb": 114.77,
+      "sa": 136.08,
+      "sb": 108.82,
+      "type": "reg",
+      "w": 4
+    },
+    {
+      "a": "Silence of the CD Lambs",
+      "b": "Milo Mayhem",
+      "pa": 103.6,
+      "pb": 105.38,
+      "sa": 148.8,
+      "sb": 128.22,
+      "type": "reg",
+      "w": 4
+    },
+    {
+      "a": "Moore Boutte",
+      "b": "JJ Kaisen",
+      "pa": 110.64,
+      "pb": 97.38,
+      "sa": 117.72,
+      "sb": 77.68,
+      "type": "reg",
+      "w": 4
+    },
+    {
+      "a": "Just Here ‘Til Opening Day",
+      "b": "Cloudy with a Chance of Injury",
+      "pa": 120.42,
+      "pb": 94.39,
+      "sa": 122.84,
+      "sb": 116.48,
+      "type": "reg",
+      "w": 4
+    },
+    {
+      "a": "digs out for harambe",
+      "b": "Love Tight Ends",
+      "pa": 108.14,
+      "pb": 113.84,
+      "sa": 146.92,
+      "sb": 166.66,
+      "type": "reg",
+      "w": 5
+    },
+    {
+      "a": "The Price Is Right",
+      "b": "Milo Mayhem",
+      "pa": 105.77,
+      "pb": 121.6,
+      "sa": 70.54,
+      "sb": 170.98,
+      "type": "reg",
+      "w": 5
+    },
+    {
+      "a": "Nix in 5",
+      "b": "Leonardo DiCatrio",
+      "pa": 113.09,
+      "pb": 103.88,
+      "sa": 100.04,
+      "sb": 138.14,
+      "type": "reg",
+      "w": 5
+    },
+    {
+      "a": "Silence of the CD Lambs",
+      "b": "Moore Boutte",
+      "pa": 105.88,
+      "pb": 94.61,
+      "sa": 63.74,
+      "sb": 116.5,
+      "type": "reg",
+      "w": 5
+    },
+    {
+      "a": "Samyville Saguars",
+      "b": "Cloudy with a Chance of Injury",
+      "pa": 109.39,
+      "pb": 106.08,
+      "sa": 102.2,
+      "sb": 108.76,
+      "type": "reg",
+      "w": 5
+    },
+    {
+      "a": "Just Here ‘Til Opening Day",
+      "b": "JJ Kaisen",
+      "pa": 107.82,
+      "pb": 92.26,
+      "sa": 99.14,
+      "sb": 104.68,
+      "type": "reg",
+      "w": 5
+    },
+    {
+      "a": "digs out for harambe",
+      "b": "Milo Mayhem",
+      "pa": 95.62,
+      "pb": 119.36,
+      "sa": 97.78,
+      "sb": 96.92,
+      "type": "reg",
+      "w": 6
+    },
+    {
+      "a": "The Price Is Right",
+      "b": "Moore Boutte",
+      "pa": 94.24,
+      "pb": 96.41,
+      "sa": 90.96,
+      "sb": 93.6,
+      "type": "reg",
+      "w": 6
+    },
+    {
+      "a": "Nix in 5",
+      "b": "Cloudy with a Chance of Injury",
+      "pa": 105.23,
+      "pb": 95.27,
+      "sa": 86.06,
+      "sb": 109.1,
+      "type": "reg",
+      "w": 6
+    },
+    {
+      "a": "Leonardo DiCatrio",
+      "b": "Love Tight Ends",
+      "pa": 110.45,
+      "pb": 113.5,
+      "sa": 130.3,
+      "sb": 101.7,
+      "type": "reg",
+      "w": 6
+    },
+    {
+      "a": "Silence of the CD Lambs",
+      "b": "JJ Kaisen",
+      "pa": 90.09,
+      "pb": 82.8,
+      "sa": 64.22,
+      "sb": 76.32,
+      "type": "reg",
+      "w": 6
+    },
+    {
+      "a": "Samyville Saguars",
+      "b": "Just Here ‘Til Opening Day",
+      "pa": 115.23,
+      "pb": 114.5,
+      "sa": 89.42,
+      "sb": 128.66,
+      "type": "reg",
+      "w": 6
+    },
+    {
+      "a": "digs out for harambe",
+      "b": "Moore Boutte",
+      "pa": 93.97,
+      "pb": 100.49,
+      "sa": 95.3,
+      "sb": 71.34,
+      "type": "reg",
+      "w": 7
+    },
+    {
+      "a": "The Price Is Right",
+      "b": "JJ Kaisen",
+      "pa": 105.96,
+      "pb": 108.46,
+      "sa": 120.82,
+      "sb": 79.9,
+      "type": "reg",
+      "w": 7
+    },
+    {
+      "a": "Nix in 5",
+      "b": "Samyville Saguars",
+      "pa": 103.66,
+      "pb": 112.24,
+      "sa": 82.22,
+      "sb": 140.28,
+      "type": "reg",
+      "w": 7
+    },
+    {
+      "a": "Leonardo DiCatrio",
+      "b": "Milo Mayhem",
+      "pa": 120.33,
+      "pb": 120.56,
+      "sa": 122.02,
+      "sb": 131.58,
+      "type": "reg",
+      "w": 7
+    },
+    {
+      "a": "Silence of the CD Lambs",
+      "b": "Just Here ‘Til Opening Day",
+      "pa": 90.71,
+      "pb": 117.32,
+      "sa": 87.48,
+      "sb": 83.72,
+      "type": "reg",
+      "w": 7
+    },
+    {
+      "a": "Love Tight Ends",
+      "b": "Cloudy with a Chance of Injury",
+      "pa": 110.48,
+      "pb": 109.34,
+      "sa": 93.62,
+      "sb": 129.54,
+      "type": "reg",
+      "w": 7
+    },
+    {
+      "a": "digs out for harambe",
+      "b": "JJ Kaisen",
+      "pa": 103.81,
+      "pb": 69.17,
+      "sa": 130.18,
+      "sb": 82.3,
+      "type": "reg",
+      "w": 8
+    },
+    {
+      "a": "The Price Is Right",
+      "b": "Silence of the CD Lambs",
+      "pa": 103.3,
+      "pb": 106.92,
+      "sa": 95.5,
+      "sb": 95.7,
+      "type": "reg",
+      "w": 8
+    },
+    {
+      "a": "Nix in 5",
+      "b": "Just Here ‘Til Opening Day",
+      "pa": 94.05,
+      "pb": 114.67,
+      "sa": 44.26,
+      "sb": 102.04,
+      "type": "reg",
+      "w": 8
+    },
+    {
+      "a": "Leonardo DiCatrio",
+      "b": "Moore Boutte",
+      "pa": 103.54,
+      "pb": 104.69,
+      "sa": 98.88,
+      "sb": 121.06,
+      "type": "reg",
+      "w": 8
+    },
+    {
+      "a": "Milo Mayhem",
+      "b": "Cloudy with a Chance of Injury",
+      "pa": 127.6,
+      "pb": 106.26,
+      "sa": 146.98,
+      "sb": 92.16,
+      "type": "reg",
+      "w": 8
+    },
+    {
+      "a": "Love Tight Ends",
+      "b": "Samyville Saguars",
+      "pa": 115.65,
+      "pb": 113.85,
+      "sa": 131.48,
+      "sb": 105.78,
+      "type": "reg",
+      "w": 8
+    },
+    {
+      "a": "digs out for harambe",
+      "b": "Silence of the CD Lambs",
+      "pa": 109.81,
+      "pb": 98.02,
+      "sa": 97.88,
+      "sb": 87.88,
+      "type": "reg",
+      "w": 9
+    },
+    {
+      "a": "The Price Is Right",
+      "b": "Just Here ‘Til Opening Day",
+      "pa": 97.81,
+      "pb": 125.25,
+      "sa": 96.48,
+      "sb": 122.92,
+      "type": "reg",
+      "w": 9
+    },
+    {
+      "a": "Nix in 5",
+      "b": "Love Tight Ends",
+      "pa": 101.62,
+      "pb": 107.16,
+      "sa": 70.4,
+      "sb": 91.46,
+      "type": "reg",
+      "w": 9
+    },
+    {
+      "a": "Leonardo DiCatrio",
+      "b": "JJ Kaisen",
+      "pa": 116.38,
+      "pb": 99.58,
+      "sa": 118.16,
+      "sb": 73.24,
+      "type": "reg",
+      "w": 9
+    },
+    {
+      "a": "Milo Mayhem",
+      "b": "Samyville Saguars",
+      "pa": 102.71,
+      "pb": 105.19,
+      "sa": 129.94,
+      "sb": 108,
+      "type": "reg",
+      "w": 9
+    },
+    {
+      "a": "Moore Boutte",
+      "b": "Cloudy with a Chance of Injury",
+      "pa": 111.31,
+      "pb": 112.03,
+      "sa": 74.06,
+      "sb": 99.26,
+      "type": "reg",
+      "w": 9
+    },
+    {
+      "a": "digs out for harambe",
+      "b": "The Price Is Right",
+      "pa": 104.11,
+      "pb": 106.23,
+      "sa": 132.12,
+      "sb": 108.56,
+      "type": "reg",
+      "w": 10
+    },
+    {
+      "a": "Nix in 5",
+      "b": "Milo Mayhem",
+      "pa": 97.93,
+      "pb": 82.13,
+      "sa": 81.52,
+      "sb": 70.46,
+      "type": "reg",
+      "w": 10
+    },
+    {
+      "a": "Leonardo DiCatrio",
+      "b": "Silence of the CD Lambs",
+      "pa": 122.74,
+      "pb": 76.23,
+      "sa": 174.04,
+      "sb": 79.6,
+      "type": "reg",
+      "w": 10
+    },
+    {
+      "a": "Moore Boutte",
+      "b": "Samyville Saguars",
+      "pa": 110.47,
+      "pb": 113.95,
+      "sa": 112.04,
+      "sb": 101.68,
+      "type": "reg",
+      "w": 10
+    },
+    {
+      "a": "Love Tight Ends",
+      "b": "Just Here ‘Til Opening Day",
+      "pa": 108.9,
+      "pb": 116.61,
+      "sa": 99.8,
+      "sb": 121.6,
+      "type": "reg",
+      "w": 10
+    },
+    {
+      "a": "JJ Kaisen",
+      "b": "Cloudy with a Chance of Injury",
+      "pa": 91.81,
+      "pb": 107.35,
+      "sa": 90.98,
+      "sb": 91.72,
+      "type": "reg",
+      "w": 10
+    },
+    {
+      "a": "digs out for harambe",
+      "b": "Just Here ‘Til Opening Day",
+      "pa": 114,
+      "pb": 119.32,
+      "sa": 123.96,
+      "sb": 113.42,
+      "type": "reg",
+      "w": 11
+    },
+    {
+      "a": "The Price Is Right",
+      "b": "Leonardo DiCatrio",
+      "pa": 103.47,
+      "pb": 120.8,
+      "sa": 91.2,
+      "sb": 156.56,
+      "type": "reg",
+      "w": 11
+    },
+    {
+      "a": "Nix in 5",
+      "b": "Moore Boutte",
+      "pa": 76.86,
+      "pb": 114.07,
+      "sa": 69.96,
+      "sb": 111.36,
+      "type": "reg",
+      "w": 11
+    },
+    {
+      "a": "Silence of the CD Lambs",
+      "b": "Cloudy with a Chance of Injury",
+      "pa": 120.13,
+      "pb": 97.8,
+      "sa": 134.9,
+      "sb": 63.52,
+      "type": "reg",
+      "w": 11
+    },
+    {
+      "a": "Milo Mayhem",
+      "b": "Love Tight Ends",
+      "pa": 88.95,
+      "pb": 83.55,
+      "sa": 76.5,
+      "sb": 55.76,
+      "type": "reg",
+      "w": 11
+    },
+    {
+      "a": "Samyville Saguars",
+      "b": "JJ Kaisen",
+      "pa": 116.53,
+      "pb": 87.21,
+      "sa": 76.58,
+      "sb": 59.1,
+      "type": "reg",
+      "w": 11
+    },
+    {
+      "a": "digs out for harambe",
+      "b": "Leonardo DiCatrio",
+      "pa": 93.42,
+      "pb": 120.3,
+      "sa": 66.16,
+      "sb": 140.64,
+      "type": "reg",
+      "w": 12
+    },
+    {
+      "a": "The Price Is Right",
+      "b": "Cloudy with a Chance of Injury",
+      "pa": 100.96,
+      "pb": 88.34,
+      "sa": 123.72,
+      "sb": 74.6,
+      "type": "reg",
+      "w": 12
+    },
+    {
+      "a": "Nix in 5",
+      "b": "JJ Kaisen",
+      "pa": 106.41,
+      "pb": 95.41,
+      "sa": 130.02,
+      "sb": 109.24,
+      "type": "reg",
+      "w": 12
+    },
+    {
+      "a": "Silence of the CD Lambs",
+      "b": "Samyville Saguars",
+      "pa": 114.86,
+      "pb": 117.72,
+      "sa": 110.64,
+      "sb": 148.72,
+      "type": "reg",
+      "w": 12
+    },
+    {
+      "a": "Milo Mayhem",
+      "b": "Just Here ‘Til Opening Day",
+      "pa": 98.88,
+      "pb": 102.45,
+      "sa": 101.94,
+      "sb": 94.86,
+      "type": "reg",
+      "w": 12
+    },
+    {
+      "a": "Moore Boutte",
+      "b": "Love Tight Ends",
+      "pa": 110.23,
+      "pb": 109.56,
+      "sa": 105.44,
+      "sb": 123.7,
+      "type": "reg",
+      "w": 12
+    },
+    {
+      "a": "digs out for harambe",
+      "b": "Cloudy with a Chance of Injury",
+      "pa": 96.05,
+      "pb": 97.52,
+      "sa": 89.6,
+      "sb": 77.9,
+      "type": "reg",
+      "w": 13
+    },
+    {
+      "a": "The Price Is Right",
+      "b": "Samyville Saguars",
+      "pa": 108.7,
+      "pb": 111.7,
+      "sa": 80.72,
+      "sb": 90.18,
+      "type": "reg",
+      "w": 13
+    },
+    {
+      "a": "Nix in 5",
+      "b": "Silence of the CD Lambs",
+      "pa": 110.63,
+      "pb": 95.25,
+      "sa": 88.72,
+      "sb": 96.26,
+      "type": "reg",
+      "w": 13
+    },
+    {
+      "a": "Leonardo DiCatrio",
+      "b": "Just Here ‘Til Opening Day",
+      "pa": 111.2,
+      "pb": 104.78,
+      "sa": 101.96,
+      "sb": 110.9,
+      "type": "reg",
+      "w": 13
+    },
+    {
+      "a": "Milo Mayhem",
+      "b": "Moore Boutte",
+      "pa": 92.88,
+      "pb": 116.18,
+      "sa": 69.14,
+      "sb": 114.98,
+      "type": "reg",
+      "w": 13
+    },
+    {
+      "a": "Love Tight Ends",
+      "b": "JJ Kaisen",
+      "pa": 113.46,
+      "pb": 90.25,
+      "sa": 85,
+      "sb": 94.78,
+      "type": "reg",
+      "w": 13
+    },
+    {
+      "a": "digs out for harambe",
+      "b": "Samyville Saguars",
+      "pa": 110.09,
+      "pb": 107.56,
+      "sa": 117.22,
+      "sb": 110.5,
+      "type": "reg",
+      "w": 14
+    },
+    {
+      "a": "The Price Is Right",
+      "b": "Nix in 5",
+      "pa": 119.33,
+      "pb": 116.64,
+      "sa": 135.58,
+      "sb": 104.14,
+      "type": "reg",
+      "w": 14
+    },
+    {
+      "a": "Leonardo DiCatrio",
+      "b": "Cloudy with a Chance of Injury",
+      "pa": 122.23,
+      "pb": 66.49,
+      "sa": 149.08,
+      "sb": 57.56,
+      "type": "reg",
+      "w": 14
+    },
+    {
+      "a": "Silence of the CD Lambs",
+      "b": "Love Tight Ends",
+      "pa": 93.75,
+      "pb": 111.63,
+      "sa": 89.58,
+      "sb": 133.68,
+      "type": "reg",
+      "w": 14
+    },
+    {
+      "a": "Milo Mayhem",
+      "b": "JJ Kaisen",
+      "pa": 96.24,
+      "pb": 83.38,
+      "sa": 76.18,
+      "sb": 57.64,
+      "type": "reg",
+      "w": 14
+    },
+    {
+      "a": "Moore Boutte",
+      "b": "Just Here ‘Til Opening Day",
+      "pa": 104.15,
+      "pb": 113.37,
+      "sa": 109.44,
+      "sb": 109.84,
+      "type": "reg",
+      "w": 14
+    },
+    {
+      "a": "digs out for harambe",
+      "b": "Love Tight Ends",
+      "pa": 105.04,
+      "pb": 115.18,
+      "sa": 78.56,
+      "sb": 103.78,
+      "type": "champ_qf",
+      "w": 15
+    },
+    {
+      "a": "Milo Mayhem",
+      "b": "Moore Boutte",
+      "pa": 90.49,
+      "pb": 121.86,
+      "sa": 109.88,
+      "sb": 160.74,
+      "type": "champ_qf",
+      "w": 15
+    },
+    {
+      "a": "Leonardo DiCatrio",
+      "b": "BYE",
+      "pa": 128.16,
+      "pb": null,
+      "sa": 146.94,
+      "sb": null,
+      "type": "champ_bye",
+      "w": 15
+    },
+    {
+      "a": "Just Here ‘Til Opening Day",
+      "b": "BYE",
+      "pa": 0,
+      "pb": null,
+      "sa": 0,
+      "sb": null,
+      "type": "champ_bye",
+      "w": 15
+    },
+    {
+      "a": "The Price Is Right",
+      "b": "JJ Kaisen",
+      "pa": 124.75,
+      "pb": 92.42,
+      "sa": 116.28,
+      "sb": 63.78,
+      "type": "consol",
+      "w": 15
+    },
+    {
+      "a": "Nix in 5",
+      "b": "Cloudy with a Chance of Injury",
+      "pa": 103.48,
+      "pb": 94.31,
+      "sa": 94.74,
+      "sb": 72.5,
+      "type": "consol",
+      "w": 15
+    },
+    {
+      "a": "Silence of the CD Lambs",
+      "b": "BYE",
+      "pa": 108.45,
+      "pb": null,
+      "sa": 122.8,
+      "sb": null,
+      "type": "consol_bye",
+      "w": 15
+    },
+    {
+      "a": "Samyville Saguars",
+      "b": "BYE",
+      "pa": 120.53,
+      "pb": null,
+      "sa": 99.42,
+      "sb": null,
+      "type": "consol_bye",
+      "w": 15
+    },
+    {
+      "a": "Leonardo DiCatrio",
+      "b": "Love Tight Ends",
+      "pa": 129.12,
+      "pb": 118.01,
+      "sa": 116.3,
+      "sb": 115.22,
+      "type": "champ_semi",
+      "w": 16
+    },
+    {
+      "a": "Moore Boutte",
+      "b": "Just Here ‘Til Opening Day",
+      "pa": 116.51,
+      "pb": 125.63,
+      "sa": 137.64,
+      "sb": 65.5,
+      "type": "champ_semi",
+      "w": 16
+    },
+    {
+      "a": "digs out for harambe",
+      "b": "Milo Mayhem",
+      "pa": 107.72,
+      "pb": 88.15,
+      "sa": 109.22,
+      "sb": 111.58,
+      "type": "consol",
+      "w": 16
+    },
+    {
+      "a": "The Price Is Right",
+      "b": "Samyville Saguars",
+      "pa": 116.57,
+      "pb": 122.9,
+      "sa": 78.44,
+      "sb": 118.32,
+      "type": "consol",
+      "w": 16
+    },
+    {
+      "a": "Nix in 5",
+      "b": "Silence of the CD Lambs",
+      "pa": 72.27,
+      "pb": 112.45,
+      "sa": 61.64,
+      "sb": 85.4,
+      "type": "consol",
+      "w": 16
+    },
+    {
+      "a": "JJ Kaisen",
+      "b": "Cloudy with a Chance of Injury",
+      "pa": 98.14,
+      "pb": 106.48,
+      "sa": 88.84,
+      "sb": 102.22,
+      "type": "consol",
+      "w": 16
+    }
+  ],
+  "trades": [
+    {
+      "a_got": [
+        "Kyle Monangai (RB)"
+      ],
+      "b_got": [
+        "Cooper Kupp (WR)"
+      ],
+      "date": "2026-11-24",
+      "team_a": "Nix in 5",
+      "team_b": "Silence of the CD Lambs"
+    },
+    {
+      "a_got": [
+        "Rhamondre Stevenson (RB)",
+        "Jayden Reed (WR)"
+      ],
+      "b_got": [
+        "Colston Loveland (TE)"
+      ],
+      "date": "2026-09-20",
+      "team_a": "Love Tight Ends",
+      "team_b": "The Price Is Right"
+    }
+  ],
+  "drafts": {
+    "4": [
+      {
+        "rd": 1,
+        "ovr": 7,
+        "player": "Christian McCaffrey",
+        "nfl": "SF",
+        "pos": "RB",
+        "status": "Starter",
+        "season_pts": 289.1
+      },
+      {
+        "rd": 2,
+        "ovr": 18,
+        "player": "Ashton Jeanty",
+        "nfl": "LV",
+        "pos": "RB",
+        "status": "Starter",
+        "season_pts": 218.1
+      },
+      {
+        "rd": 3,
+        "ovr": 31,
+        "player": "George Pickens",
+        "nfl": "Dal",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 193.9
+      },
+      {
+        "rd": 4,
+        "ovr": 42,
+        "player": "Malik Nabers",
+        "nfl": "NYG",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 170.2
+      },
+      {
+        "rd": 5,
+        "ovr": 55,
+        "player": "Tyler Warren",
+        "nfl": "Ind",
+        "pos": "TE",
+        "status": "Bench",
+        "season_pts": 109.7
+      },
+      {
+        "rd": 6,
+        "ovr": 66,
+        "player": "Terry McLaurin",
+        "nfl": "Was",
+        "pos": "WR",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 7,
+        "ovr": 79,
+        "player": "Caleb Williams",
+        "nfl": "Chi",
+        "pos": "QB",
+        "status": "Starter",
+        "season_pts": 234.46
+      },
+      {
+        "rd": 8,
+        "ovr": 90,
+        "player": "Chuba Hubbard",
+        "nfl": "Car",
+        "pos": "RB",
+        "status": "Starter",
+        "season_pts": 324.2
+      },
+      {
+        "rd": 9,
+        "ovr": 103,
+        "player": "Harold Fannin Jr.",
+        "nfl": "Cle",
+        "pos": "TE",
+        "status": "Starter",
+        "season_pts": 149.7
+      },
+      {
+        "rd": 10,
+        "ovr": 114,
+        "player": "Matthew Golden",
+        "nfl": "GB",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 218.2
+      },
+      {
+        "rd": 11,
+        "ovr": 127,
+        "player": "Jaxson Dart",
+        "nfl": "NYG",
+        "pos": "QB",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 12,
+        "ovr": 138,
+        "player": "Seahawks",
+        "nfl": "Sea",
+        "pos": "DEF",
+        "status": "Starter",
+        "season_pts": 126
+      },
+      {
+        "rd": 13,
+        "ovr": 151,
+        "player": "Mike Washington Jr.",
+        "nfl": "LV",
+        "pos": "RB",
+        "status": "Dropped",
+        "season_pts": 60.8
+      },
+      {
+        "rd": 14,
+        "ovr": 162,
+        "player": "Ja'Kobi Lane",
+        "nfl": "Bal",
+        "pos": "WR",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 15,
+        "ovr": 175,
+        "player": "Kaelon Black",
+        "nfl": "SF",
+        "pos": "RB",
+        "status": "Bench",
+        "season_pts": 78.6
+      }
+    ],
+    "10": [
+      {
+        "rd": 1,
+        "ovr": 12,
+        "player": "Chase Brown",
+        "nfl": "Cin",
+        "pos": "RB",
+        "status": "IR",
+        "season_pts": 153.2
+      },
+      {
+        "rd": 2,
+        "ovr": 13,
+        "player": "Kenneth Walker III",
+        "nfl": "KC",
+        "pos": "RB",
+        "status": "Starter",
+        "season_pts": 249.8
+      },
+      {
+        "rd": 3,
+        "ovr": 36,
+        "player": "Jaylen Waddle",
+        "nfl": "Den",
+        "pos": "WR",
+        "status": "Bench",
+        "season_pts": 114.5
+      },
+      {
+        "rd": 4,
+        "ovr": 37,
+        "player": "Tee Higgins",
+        "nfl": "Cin",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 187.7
+      },
+      {
+        "rd": 5,
+        "ovr": 60,
+        "player": "Christian Watson",
+        "nfl": "GB",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 226.86
+      },
+      {
+        "rd": 6,
+        "ovr": 61,
+        "player": "Parker Washington",
+        "nfl": "Jax",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 140.8
+      },
+      {
+        "rd": 7,
+        "ovr": 84,
+        "player": "George Kittle",
+        "nfl": "SF",
+        "pos": "TE",
+        "status": "Starter",
+        "season_pts": 173.4
+      },
+      {
+        "rd": 8,
+        "ovr": 85,
+        "player": "Jacory Croskey-Merritt",
+        "nfl": "Was",
+        "pos": "RB",
+        "status": "Bench",
+        "season_pts": 119.2
+      },
+      {
+        "rd": 9,
+        "ovr": 108,
+        "player": "Justin Herbert",
+        "nfl": "LAC",
+        "pos": "QB",
+        "status": "Dropped",
+        "season_pts": 213.24
+      },
+      {
+        "rd": 10,
+        "ovr": 109,
+        "player": "KC Concepcion Jr.",
+        "nfl": "Cle",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 125.8
+      },
+      {
+        "rd": 11,
+        "ovr": 132,
+        "player": "Jalen Coker",
+        "nfl": "Car",
+        "pos": "WR",
+        "status": "Bench",
+        "season_pts": 132.8
+      },
+      {
+        "rd": 12,
+        "ovr": 133,
+        "player": "Keaton Mitchell",
+        "nfl": "LAC",
+        "pos": "RB",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 13,
+        "ovr": 156,
+        "player": "Emmett Johnson",
+        "nfl": "KC",
+        "pos": "RB",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 14,
+        "ovr": 157,
+        "player": "Brenton Strange",
+        "nfl": "Jax",
+        "pos": "TE",
+        "status": "Dropped",
+        "season_pts": 84.9
+      },
+      {
+        "rd": 15,
+        "ovr": 180,
+        "player": "Packers",
+        "nfl": "GB",
+        "pos": "DEF",
+        "status": "Dropped",
+        "season_pts": 99
+      }
+    ],
+    "7": [
+      {
+        "rd": 1,
+        "ovr": 1,
+        "player": "Jahmyr Gibbs",
+        "nfl": "Det",
+        "pos": "RB",
+        "status": "Starter",
+        "season_pts": 376.5
+      },
+      {
+        "rd": 2,
+        "ovr": 24,
+        "player": "Josh Allen",
+        "nfl": "Buf",
+        "pos": "QB",
+        "status": "Starter",
+        "season_pts": 367.72
+      },
+      {
+        "rd": 3,
+        "ovr": 25,
+        "player": "Travis Etienne Jr.",
+        "nfl": "NO",
+        "pos": "RB",
+        "status": "Starter",
+        "season_pts": 92.7
+      },
+      {
+        "rd": 4,
+        "ovr": 48,
+        "player": "Tetairoa McMillan",
+        "nfl": "Car",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 217.1
+      },
+      {
+        "rd": 5,
+        "ovr": 49,
+        "player": "DJ Moore",
+        "nfl": "Buf",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 149.8
+      },
+      {
+        "rd": 6,
+        "ovr": 72,
+        "player": "J.K. Dobbins",
+        "nfl": "Jax",
+        "pos": "RB",
+        "status": "Bench",
+        "season_pts": 84.2
+      },
+      {
+        "rd": 7,
+        "ovr": 73,
+        "player": "Carnell Tate",
+        "nfl": "Ten",
+        "pos": "WR",
+        "status": "Bench",
+        "season_pts": 142.7
+      },
+      {
+        "rd": 8,
+        "ovr": 96,
+        "player": "Jordan Mason",
+        "nfl": "Min",
+        "pos": "RB",
+        "status": "Bench",
+        "season_pts": 81.8
+      },
+      {
+        "rd": 9,
+        "ovr": 97,
+        "player": "Dallas Goedert",
+        "nfl": "Phi",
+        "pos": "TE",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 10,
+        "ovr": 120,
+        "player": "Tyler Allgeier",
+        "nfl": "Ari",
+        "pos": "RB",
+        "status": "Starter",
+        "season_pts": 140.7
+      },
+      {
+        "rd": 11,
+        "ovr": 121,
+        "player": "Jakobi Meyers",
+        "nfl": "Jax",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 132.7
+      },
+      {
+        "rd": 12,
+        "ovr": 144,
+        "player": "Eagles",
+        "nfl": "Phi",
+        "pos": "DEF",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 13,
+        "ovr": 145,
+        "player": "Kayshon Boutte",
+        "nfl": "Hou",
+        "pos": "WR",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 14,
+        "ovr": 168,
+        "player": "Isaac TeSlaa",
+        "nfl": "Det",
+        "pos": "WR",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 15,
+        "ovr": 169,
+        "player": "Cole Kmet",
+        "nfl": "Chi",
+        "pos": "TE",
+        "status": "Dropped",
+        "season_pts": null
+      }
+    ],
+    "3": [
+      {
+        "rd": 1,
+        "ovr": 10,
+        "player": "James Cook III",
+        "nfl": "Buf",
+        "pos": "RB",
+        "status": "Starter",
+        "season_pts": 260.9
+      },
+      {
+        "rd": 2,
+        "ovr": 15,
+        "player": "Saquon Barkley",
+        "nfl": "Phi",
+        "pos": "RB",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 3,
+        "ovr": 34,
+        "player": "Rashee Rice",
+        "nfl": "KC",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 104.1
+      },
+      {
+        "rd": 4,
+        "ovr": 39,
+        "player": "Davante Adams",
+        "nfl": "LAR",
+        "pos": "WR",
+        "status": "IR",
+        "season_pts": 87
+      },
+      {
+        "rd": 5,
+        "ovr": 58,
+        "player": "Jameson Williams",
+        "nfl": "Det",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 182.2
+      },
+      {
+        "rd": 6,
+        "ovr": 63,
+        "player": "Bhayshul Tuten",
+        "nfl": "Jax",
+        "pos": "RB",
+        "status": "Starter",
+        "season_pts": 184.1
+      },
+      {
+        "rd": 7,
+        "ovr": 82,
+        "player": "Courtland Sutton",
+        "nfl": "Den",
+        "pos": "WR",
+        "status": "Dropped",
+        "season_pts": 60.9
+      },
+      {
+        "rd": 8,
+        "ovr": 87,
+        "player": "Travis Kelce",
+        "nfl": "KC",
+        "pos": "TE",
+        "status": "Starter",
+        "season_pts": 160.4
+      },
+      {
+        "rd": 9,
+        "ovr": 106,
+        "player": "Aaron Jones Sr.",
+        "nfl": "Min",
+        "pos": "RB",
+        "status": "Starter",
+        "season_pts": 152.5
+      },
+      {
+        "rd": 10,
+        "ovr": 111,
+        "player": "Matthew Stafford",
+        "nfl": "LAR",
+        "pos": "QB",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 11,
+        "ovr": 130,
+        "player": "Josh Jacobs",
+        "nfl": "GB",
+        "pos": "RB",
+        "status": "Dropped",
+        "season_pts": 85.7
+      },
+      {
+        "rd": 12,
+        "ovr": 135,
+        "player": "Patrick Mahomes",
+        "nfl": "KC",
+        "pos": "QB",
+        "status": "Bench",
+        "season_pts": 265.94
+      },
+      {
+        "rd": 13,
+        "ovr": 154,
+        "player": "Jauan Jennings",
+        "nfl": "Was",
+        "pos": "WR",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 14,
+        "ovr": 159,
+        "player": "David Njoku",
+        "nfl": "LAC",
+        "pos": "TE",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 15,
+        "ovr": 178,
+        "player": "Chargers",
+        "nfl": "LAC",
+        "pos": "DEF",
+        "status": "Starter",
+        "season_pts": 81
+      }
+    ],
+    "8": [
+      {
+        "rd": 1,
+        "ovr": 6,
+        "player": "Jaxon Smith-Njigba",
+        "nfl": "Sea",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 327.46
+      },
+      {
+        "rd": 2,
+        "ovr": 19,
+        "player": "Brock Bowers",
+        "nfl": "LV",
+        "pos": "TE",
+        "status": "Starter",
+        "season_pts": 161.8
+      },
+      {
+        "rd": 3,
+        "ovr": 30,
+        "player": "Jeremiyah Love",
+        "nfl": "Ari",
+        "pos": "RB",
+        "status": "Bench",
+        "season_pts": 60.2
+      },
+      {
+        "rd": 4,
+        "ovr": 43,
+        "player": "Emeka Egbuka",
+        "nfl": "TB",
+        "pos": "WR",
+        "status": "Dropped",
+        "season_pts": 118.8
+      },
+      {
+        "rd": 5,
+        "ovr": 54,
+        "player": "Colston Loveland",
+        "nfl": "Chi",
+        "pos": "TE",
+        "status": "Traded",
+        "season_pts": 77.9
+      },
+      {
+        "rd": 6,
+        "ovr": 67,
+        "player": "Jaylen Warren",
+        "nfl": "Pit",
+        "pos": "RB",
+        "status": "Starter",
+        "season_pts": 169.5
+      },
+      {
+        "rd": 7,
+        "ovr": 78,
+        "player": "Jayden Daniels",
+        "nfl": "Was",
+        "pos": "QB",
+        "status": "Starter",
+        "season_pts": 207.38
+      },
+      {
+        "rd": 8,
+        "ovr": 91,
+        "player": "Stefon Diggs",
+        "nfl": "Was",
+        "pos": "WR",
+        "status": "Bench",
+        "season_pts": 131.6
+      },
+      {
+        "rd": 9,
+        "ovr": 102,
+        "player": "Isaiah Likely",
+        "nfl": "NYG",
+        "pos": "TE",
+        "status": "Starter",
+        "season_pts": 189.9
+      },
+      {
+        "rd": 10,
+        "ovr": 115,
+        "player": "Wan'Dale Robinson",
+        "nfl": "Ten",
+        "pos": "WR",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 11,
+        "ovr": 126,
+        "player": "RJ Harvey",
+        "nfl": "Den",
+        "pos": "RB",
+        "status": "Bench",
+        "season_pts": 101
+      },
+      {
+        "rd": 12,
+        "ovr": 139,
+        "player": "Khalil Shakir",
+        "nfl": "Buf",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 161.4
+      },
+      {
+        "rd": 13,
+        "ovr": 150,
+        "player": "Jaguars",
+        "nfl": "Jax",
+        "pos": "DEF",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 14,
+        "ovr": 163,
+        "player": "Dylan Sampson",
+        "nfl": "Cle",
+        "pos": "RB",
+        "status": "Dropped",
+        "season_pts": 72.2
+      },
+      {
+        "rd": 15,
+        "ovr": 174,
+        "player": "Kimani Vidal",
+        "nfl": "LAC",
+        "pos": "RB",
+        "status": "Dropped",
+        "season_pts": null
+      }
+    ],
+    "6": [
+      {
+        "rd": 1,
+        "ovr": 3,
+        "player": "Puka Nacua",
+        "nfl": "LAR",
+        "pos": "WR",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 2,
+        "ovr": 22,
+        "player": "Kyren Williams",
+        "nfl": "LAR",
+        "pos": "RB",
+        "status": "Starter",
+        "season_pts": 185.3
+      },
+      {
+        "rd": 3,
+        "ovr": 27,
+        "player": "Breece Hall",
+        "nfl": "NYJ",
+        "pos": "RB",
+        "status": "Dropped",
+        "season_pts": 99.8
+      },
+      {
+        "rd": 4,
+        "ovr": 46,
+        "player": "Joe Burrow",
+        "nfl": "Cin",
+        "pos": "QB",
+        "status": "Starter",
+        "season_pts": 341.92
+      },
+      {
+        "rd": 5,
+        "ovr": 51,
+        "player": "Bucky Irving",
+        "nfl": "TB",
+        "pos": "RB",
+        "status": "Bench",
+        "season_pts": 221.4
+      },
+      {
+        "rd": 6,
+        "ovr": 70,
+        "player": "Mike Evans",
+        "nfl": "SF",
+        "pos": "WR",
+        "status": "Dropped",
+        "season_pts": 123.1
+      },
+      {
+        "rd": 7,
+        "ovr": 75,
+        "player": "Chris Godwin Jr.",
+        "nfl": "TB",
+        "pos": "WR",
+        "status": "Bench",
+        "season_pts": 63.3
+      },
+      {
+        "rd": 8,
+        "ovr": 94,
+        "player": "Jonathon Brooks",
+        "nfl": "Car",
+        "pos": "RB",
+        "status": "IR",
+        "season_pts": 31
+      },
+      {
+        "rd": 9,
+        "ovr": 99,
+        "player": "Michael Wilson",
+        "nfl": "Ari",
+        "pos": "WR",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 10,
+        "ovr": 118,
+        "player": "Jake Ferguson",
+        "nfl": "Dal",
+        "pos": "TE",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 11,
+        "ovr": 123,
+        "player": "Hunter Henry",
+        "nfl": "NE",
+        "pos": "TE",
+        "status": "Starter",
+        "season_pts": 104.9
+      },
+      {
+        "rd": 12,
+        "ovr": 142,
+        "player": "Broncos",
+        "nfl": "Den",
+        "pos": "DEF",
+        "status": "Starter",
+        "season_pts": 106
+      },
+      {
+        "rd": 13,
+        "ovr": 147,
+        "player": "Alvin Kamara",
+        "nfl": "NO",
+        "pos": "RB",
+        "status": "Dropped",
+        "season_pts": 97.8
+      },
+      {
+        "rd": 14,
+        "ovr": 166,
+        "player": "Keon Coleman",
+        "nfl": "Buf",
+        "pos": "WR",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 15,
+        "ovr": 171,
+        "player": "Tank Dell",
+        "nfl": "Hou",
+        "pos": "WR",
+        "status": "Bench",
+        "season_pts": 58
+      }
+    ],
+    "5": [
+      {
+        "rd": 1,
+        "ovr": 8,
+        "player": "CeeDee Lamb",
+        "nfl": "Dal",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 255.8
+      },
+      {
+        "rd": 2,
+        "ovr": 17,
+        "player": "Derrick Henry",
+        "nfl": "Bal",
+        "pos": "RB",
+        "status": "Starter",
+        "season_pts": 199.88
+      },
+      {
+        "rd": 3,
+        "ovr": 32,
+        "player": "Cam Skattebo",
+        "nfl": "NYG",
+        "pos": "RB",
+        "status": "Bench",
+        "season_pts": 129.4
+      },
+      {
+        "rd": 4,
+        "ovr": 41,
+        "player": "Ladd McConkey",
+        "nfl": "LAC",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 105.8
+      },
+      {
+        "rd": 5,
+        "ovr": 56,
+        "player": "Rome Odunze",
+        "nfl": "Chi",
+        "pos": "WR",
+        "status": "Dropped",
+        "season_pts": 160
+      },
+      {
+        "rd": 6,
+        "ovr": 65,
+        "player": "Brian Thomas Jr.",
+        "nfl": "Jax",
+        "pos": "WR",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 7,
+        "ovr": 80,
+        "player": "Dak Prescott",
+        "nfl": "Dal",
+        "pos": "QB",
+        "status": "Bench",
+        "season_pts": 330.04
+      },
+      {
+        "rd": 8,
+        "ovr": 89,
+        "player": "Kyle Monangai",
+        "nfl": "Chi",
+        "pos": "RB",
+        "status": "Traded",
+        "season_pts": 116.7
+      },
+      {
+        "rd": 9,
+        "ovr": 104,
+        "player": "Mark Andrews",
+        "nfl": "Bal",
+        "pos": "TE",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 10,
+        "ovr": 113,
+        "player": "Romeo Doubs",
+        "nfl": "NE",
+        "pos": "WR",
+        "status": "Bench",
+        "season_pts": 67.3
+      },
+      {
+        "rd": 11,
+        "ovr": 128,
+        "player": "Jonah Coleman",
+        "nfl": "Den",
+        "pos": "RB",
+        "status": "Starter",
+        "season_pts": 149.6
+      },
+      {
+        "rd": 12,
+        "ovr": 137,
+        "player": "Patriots",
+        "nfl": "NE",
+        "pos": "DEF",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 13,
+        "ovr": 152,
+        "player": "Keenan Allen",
+        "nfl": "SF",
+        "pos": "WR",
+        "status": "Dropped",
+        "season_pts": 114.8
+      },
+      {
+        "rd": 14,
+        "ovr": 161,
+        "player": "T.J. Hockenson",
+        "nfl": "Min",
+        "pos": "TE",
+        "status": "Starter",
+        "season_pts": 127.3
+      },
+      {
+        "rd": 15,
+        "ovr": 176,
+        "player": "Jordan Love",
+        "nfl": "GB",
+        "pos": "QB",
+        "status": "Starter",
+        "season_pts": 311.98
+      }
+    ],
+    "9": [
+      {
+        "rd": 1,
+        "ovr": 5,
+        "player": "Jonathan Taylor",
+        "nfl": "Ind",
+        "pos": "RB",
+        "status": "Starter",
+        "season_pts": 229.6
+      },
+      {
+        "rd": 2,
+        "ovr": 20,
+        "player": "Javonte Williams",
+        "nfl": "Dal",
+        "pos": "RB",
+        "status": "Starter",
+        "season_pts": 229.5
+      },
+      {
+        "rd": 3,
+        "ovr": 29,
+        "player": "Trey McBride",
+        "nfl": "Ari",
+        "pos": "TE",
+        "status": "Starter",
+        "season_pts": 183.7
+      },
+      {
+        "rd": 4,
+        "ovr": 44,
+        "player": "Garrett Wilson",
+        "nfl": "NYJ",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 164
+      },
+      {
+        "rd": 5,
+        "ovr": 53,
+        "player": "Luther Burden III",
+        "nfl": "Chi",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 161.1
+      },
+      {
+        "rd": 6,
+        "ovr": 68,
+        "player": "Tony Pollard",
+        "nfl": "Ten",
+        "pos": "RB",
+        "status": "Starter",
+        "season_pts": 220.4
+      },
+      {
+        "rd": 7,
+        "ovr": 77,
+        "player": "Jalen Hurts",
+        "nfl": "Phi",
+        "pos": "QB",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 8,
+        "ovr": 92,
+        "player": "Jordan Addison",
+        "nfl": "Min",
+        "pos": "WR",
+        "status": "Bench",
+        "season_pts": 81.8
+      },
+      {
+        "rd": 9,
+        "ovr": 101,
+        "player": "MarShawn Lloyd",
+        "nfl": "GB",
+        "pos": "RB",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 10,
+        "ovr": 116,
+        "player": "Rams",
+        "nfl": "LAR",
+        "pos": "DEF",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 11,
+        "ovr": 125,
+        "player": "Makai Lemon",
+        "nfl": "Phi",
+        "pos": "WR",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 12,
+        "ovr": 140,
+        "player": "Devaughn Vele",
+        "nfl": "NO",
+        "pos": "WR",
+        "status": "Bench",
+        "season_pts": 113.4
+      },
+      {
+        "rd": 13,
+        "ovr": 149,
+        "player": "Rashid Shaheed",
+        "nfl": "Sea",
+        "pos": "WR",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 14,
+        "ovr": 164,
+        "player": "Zach Charbonnet",
+        "nfl": "Sea",
+        "pos": "RB",
+        "status": "Bench",
+        "season_pts": 80
+      },
+      {
+        "rd": 15,
+        "ovr": 173,
+        "player": "Chig Okonkwo",
+        "nfl": "Was",
+        "pos": "TE",
+        "status": "Dropped",
+        "season_pts": 61.1
+      }
+    ],
+    "1": [
+      {
+        "rd": 1,
+        "ovr": 9,
+        "player": "Amon-Ra St. Brown",
+        "nfl": "Det",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 228.3
+      },
+      {
+        "rd": 2,
+        "ovr": 16,
+        "player": "Omarion Hampton",
+        "nfl": "LAC",
+        "pos": "RB",
+        "status": "Starter",
+        "season_pts": 142.1
+      },
+      {
+        "rd": 3,
+        "ovr": 33,
+        "player": "Chris Olave",
+        "nfl": "NO",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 207.8
+      },
+      {
+        "rd": 4,
+        "ovr": 40,
+        "player": "Zay Flowers",
+        "nfl": "Bal",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 178.9
+      },
+      {
+        "rd": 5,
+        "ovr": 57,
+        "player": "Jadarian Price",
+        "nfl": "Sea",
+        "pos": "RB",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 6,
+        "ovr": 64,
+        "player": "Rhamondre Stevenson",
+        "nfl": "NE",
+        "pos": "RB",
+        "status": "Traded",
+        "season_pts": 181.6
+      },
+      {
+        "rd": 7,
+        "ovr": 81,
+        "player": "Blake Corum",
+        "nfl": "LAR",
+        "pos": "RB",
+        "status": "Starter",
+        "season_pts": 196.5
+      },
+      {
+        "rd": 8,
+        "ovr": 88,
+        "player": "De'Zhaun Stribling",
+        "nfl": "SF",
+        "pos": "WR",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 9,
+        "ovr": 105,
+        "player": "Trevor Lawrence",
+        "nfl": "Jax",
+        "pos": "QB",
+        "status": "Bench",
+        "season_pts": 246.52
+      },
+      {
+        "rd": 10,
+        "ovr": 112,
+        "player": "Jayden Reed",
+        "nfl": "GB",
+        "pos": "WR",
+        "status": "Traded",
+        "season_pts": null
+      },
+      {
+        "rd": 11,
+        "ovr": 129,
+        "player": "Juwan Johnson",
+        "nfl": "NO",
+        "pos": "TE",
+        "status": "Bench",
+        "season_pts": 98.7
+      },
+      {
+        "rd": 12,
+        "ovr": 136,
+        "player": "Jordyn Tyson",
+        "nfl": "NO",
+        "pos": "WR",
+        "status": "Bench",
+        "season_pts": 55.6
+      },
+      {
+        "rd": 13,
+        "ovr": 153,
+        "player": "Brock Purdy",
+        "nfl": "SF",
+        "pos": "QB",
+        "status": "Starter",
+        "season_pts": 307.18
+      },
+      {
+        "rd": 14,
+        "ovr": 160,
+        "player": "Dontayvion Wicks",
+        "nfl": "Phi",
+        "pos": "WR",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 15,
+        "ovr": 177,
+        "player": "Terrance Ferguson",
+        "nfl": "LAR",
+        "pos": "TE",
+        "status": "Dropped",
+        "season_pts": null
+      }
+    ],
+    "12": [
+      {
+        "rd": 1,
+        "ovr": 4,
+        "player": "Ja'Marr Chase",
+        "nfl": "Cin",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 238.2
+      },
+      {
+        "rd": 2,
+        "ovr": 21,
+        "player": "De'Von Achane",
+        "nfl": "Mia",
+        "pos": "RB",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 3,
+        "ovr": 28,
+        "player": "Nico Collins",
+        "nfl": "Hou",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 147.8
+      },
+      {
+        "rd": 4,
+        "ovr": 45,
+        "player": "Drake Maye",
+        "nfl": "NE",
+        "pos": "QB",
+        "status": "IR",
+        "season_pts": 193.2
+      },
+      {
+        "rd": 5,
+        "ovr": 52,
+        "player": "Quinshon Judkins",
+        "nfl": "Cle",
+        "pos": "RB",
+        "status": "Bench",
+        "season_pts": 117.2
+      },
+      {
+        "rd": 6,
+        "ovr": 69,
+        "player": "Rico Dowdle",
+        "nfl": "Pit",
+        "pos": "RB",
+        "status": "Bench",
+        "season_pts": 65.5
+      },
+      {
+        "rd": 7,
+        "ovr": 76,
+        "player": "Tucker Kraft",
+        "nfl": "GB",
+        "pos": "TE",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 8,
+        "ovr": 93,
+        "player": "Alec Pierce",
+        "nfl": "Ind",
+        "pos": "WR",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 9,
+        "ovr": 100,
+        "player": "Kenny Gainwell",
+        "nfl": "TB",
+        "pos": "RB",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 10,
+        "ovr": 117,
+        "player": "Rachaad White",
+        "nfl": "Was",
+        "pos": "RB",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 11,
+        "ovr": 124,
+        "player": "Xavier Worthy",
+        "nfl": "KC",
+        "pos": "WR",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 12,
+        "ovr": 141,
+        "player": "Tank Bigsby",
+        "nfl": "Phi",
+        "pos": "RB",
+        "status": "Starter",
+        "season_pts": 30.1
+      },
+      {
+        "rd": 13,
+        "ovr": 148,
+        "player": "Steelers",
+        "nfl": "Pit",
+        "pos": "DEF",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 14,
+        "ovr": 165,
+        "player": "Tyrone Tracy Jr.",
+        "nfl": "NYG",
+        "pos": "RB",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 15,
+        "ovr": 172,
+        "player": "Tre Tucker",
+        "nfl": "LV",
+        "pos": "WR",
+        "status": "Bench",
+        "season_pts": 130.1
+      }
+    ],
+    "2": [
+      {
+        "rd": 1,
+        "ovr": 2,
+        "player": "Bijan Robinson",
+        "nfl": "Atl",
+        "pos": "RB",
+        "status": "Starter",
+        "season_pts": 240.6
+      },
+      {
+        "rd": 2,
+        "ovr": 23,
+        "player": "Drake London",
+        "nfl": "Atl",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 168.7
+      },
+      {
+        "rd": 3,
+        "ovr": 26,
+        "player": "DeVonta Smith",
+        "nfl": "Phi",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 137.9
+      },
+      {
+        "rd": 4,
+        "ovr": 47,
+        "player": "David Montgomery",
+        "nfl": "Hou",
+        "pos": "RB",
+        "status": "IR",
+        "season_pts": 67.7
+      },
+      {
+        "rd": 5,
+        "ovr": 50,
+        "player": "Bo Nix",
+        "nfl": "Den",
+        "pos": "QB",
+        "status": "Starter",
+        "season_pts": 232.82
+      },
+      {
+        "rd": 6,
+        "ovr": 71,
+        "player": "Sam LaPorta",
+        "nfl": "Det",
+        "pos": "TE",
+        "status": "Starter",
+        "season_pts": 113.7
+      },
+      {
+        "rd": 7,
+        "ovr": 74,
+        "player": "DK Metcalf",
+        "nfl": "Pit",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 122.5
+      },
+      {
+        "rd": 8,
+        "ovr": 95,
+        "player": "Michael Pittman Jr.",
+        "nfl": "Pit",
+        "pos": "WR",
+        "status": "Bench",
+        "season_pts": 20
+      },
+      {
+        "rd": 9,
+        "ovr": 98,
+        "player": "Dalton Kincaid",
+        "nfl": "Buf",
+        "pos": "TE",
+        "status": "Bench",
+        "season_pts": 112.6
+      },
+      {
+        "rd": 10,
+        "ovr": 119,
+        "player": "Brian Robinson Jr.",
+        "nfl": "Atl",
+        "pos": "RB",
+        "status": "Dropped",
+        "season_pts": 60.6
+      },
+      {
+        "rd": 11,
+        "ovr": 122,
+        "player": "Texans",
+        "nfl": "Hou",
+        "pos": "DEF",
+        "status": "Starter",
+        "season_pts": 97
+      },
+      {
+        "rd": 12,
+        "ovr": 143,
+        "player": "Cooper Kupp",
+        "nfl": "Sea",
+        "pos": "WR",
+        "status": "Traded",
+        "season_pts": 92.2
+      },
+      {
+        "rd": 13,
+        "ovr": 146,
+        "player": "James Conner",
+        "nfl": "Ari",
+        "pos": "RB",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 14,
+        "ovr": 167,
+        "player": "Ray Davis",
+        "nfl": "Buf",
+        "pos": "RB",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 15,
+        "ovr": 170,
+        "player": "Jared Goff",
+        "nfl": "Det",
+        "pos": "QB",
+        "status": "Bench",
+        "season_pts": 269.7
+      }
+    ],
+    "11": [
+      {
+        "rd": 1,
+        "ovr": 11,
+        "player": "Justin Jefferson",
+        "nfl": "Min",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 183.7
+      },
+      {
+        "rd": 2,
+        "ovr": 14,
+        "player": "A.J. Brown",
+        "nfl": "NE",
+        "pos": "WR",
+        "status": "Bench",
+        "season_pts": 18.3
+      },
+      {
+        "rd": 3,
+        "ovr": 35,
+        "player": "D'Andre Swift",
+        "nfl": "Chi",
+        "pos": "RB",
+        "status": "Starter",
+        "season_pts": 217.4
+      },
+      {
+        "rd": 4,
+        "ovr": 38,
+        "player": "Lamar Jackson",
+        "nfl": "Bal",
+        "pos": "QB",
+        "status": "IR",
+        "season_pts": 80.08
+      },
+      {
+        "rd": 5,
+        "ovr": 59,
+        "player": "TreVeyon Henderson",
+        "nfl": "NE",
+        "pos": "RB",
+        "status": "Bench",
+        "season_pts": 31.3
+      },
+      {
+        "rd": 6,
+        "ovr": 62,
+        "player": "Marvin Harrison Jr.",
+        "nfl": "Hou",
+        "pos": "WR",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 7,
+        "ovr": 83,
+        "player": "Quentin Johnston",
+        "nfl": "LAC",
+        "pos": "WR",
+        "status": "Bench",
+        "season_pts": 91.2
+      },
+      {
+        "rd": 8,
+        "ovr": 86,
+        "player": "Kyle Pitts Sr.",
+        "nfl": "Atl",
+        "pos": "TE",
+        "status": "Starter",
+        "season_pts": 97.4
+      },
+      {
+        "rd": 9,
+        "ovr": 107,
+        "player": "Chris Rodriguez Jr.",
+        "nfl": "Jax",
+        "pos": "RB",
+        "status": "Bench",
+        "season_pts": 83.8
+      },
+      {
+        "rd": 10,
+        "ovr": 110,
+        "player": "Josh Downs",
+        "nfl": "KC",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 103.2
+      },
+      {
+        "rd": 11,
+        "ovr": 131,
+        "player": "Woody Marks",
+        "nfl": "Hou",
+        "pos": "RB",
+        "status": "Starter",
+        "season_pts": 103.1
+      },
+      {
+        "rd": 12,
+        "ovr": 134,
+        "player": "Deebo Samuel Sr.",
+        "nfl": "SF",
+        "pos": "WR",
+        "status": "Bench",
+        "season_pts": 115.6
+      },
+      {
+        "rd": 13,
+        "ovr": 155,
+        "player": "Tyjae Spears",
+        "nfl": "Ten",
+        "pos": "RB",
+        "status": "Dropped",
+        "season_pts": null
+      },
+      {
+        "rd": 14,
+        "ovr": 158,
+        "player": "Denzel Boston",
+        "nfl": "Cle",
+        "pos": "WR",
+        "status": "Starter",
+        "season_pts": 111.9
+      },
+      {
+        "rd": 15,
+        "ovr": 179,
+        "player": "Vikings",
+        "nfl": "Min",
+        "pos": "DEF",
+        "status": "Starter",
+        "season_pts": 145
+      }
+    ]
+  },
+  "rosters_w16": {
+    "4": [
+      {
+        "slot": "QB",
+        "player": "Caleb Williams",
+        "nfl": "Chi",
+        "pos": "QB",
+        "w16": 7.4,
+        "w16_proj": 19.25,
+        "season_pts": 234.46,
+        "acq": "Draft Rd 7"
+      },
+      {
+        "slot": "RB",
+        "player": "Christian McCaffrey",
+        "nfl": "SF",
+        "pos": "RB",
+        "w16": 7.2,
+        "w16_proj": 17.77,
+        "season_pts": 289.1,
+        "acq": "Draft Rd 1"
+      },
+      {
+        "slot": "RB",
+        "player": "Chuba Hubbard",
+        "nfl": "Car",
+        "pos": "RB",
+        "w16": 16.7,
+        "w16_proj": 17.44,
+        "season_pts": 324.2,
+        "acq": "Draft Rd 8"
+      },
+      {
+        "slot": "WR",
+        "player": "Matthew Golden",
+        "nfl": "GB",
+        "pos": "WR",
+        "w16": 14.5,
+        "w16_proj": 14.41,
+        "season_pts": 218.2,
+        "acq": "Draft Rd 10"
+      },
+      {
+        "slot": "WR",
+        "player": "George Pickens",
+        "nfl": "Dal",
+        "pos": "WR",
+        "w16": 26.3,
+        "w16_proj": 13.86,
+        "season_pts": 193.9,
+        "acq": "Draft Rd 3"
+      },
+      {
+        "slot": "TE",
+        "player": "Harold Fannin Jr.",
+        "nfl": "Cle",
+        "pos": "TE",
+        "w16": 8.4,
+        "w16_proj": 10.17,
+        "season_pts": 149.7,
+        "acq": "Draft Rd 9"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "Ashton Jeanty",
+        "nfl": "LV",
+        "pos": "RB",
+        "w16": 22.7,
+        "w16_proj": 16.18,
+        "season_pts": 218.1,
+        "acq": "Draft Rd 2"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "Malik Nabers",
+        "nfl": "NYG",
+        "pos": "WR",
+        "w16": 5.1,
+        "w16_proj": 13.3,
+        "season_pts": 170.2,
+        "acq": "Draft Rd 4"
+      },
+      {
+        "slot": "DEF",
+        "player": "Seahawks",
+        "nfl": "Sea",
+        "pos": "DEF",
+        "w16": 8,
+        "w16_proj": 6.74,
+        "season_pts": 126,
+        "acq": "Draft Rd 12"
+      },
+      {
+        "slot": "BN",
+        "player": "Breece Hall",
+        "nfl": "NYJ",
+        "pos": "RB",
+        "w16": 7,
+        "w16_proj": 10.92,
+        "season_pts": 99.8,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Kaelon Black",
+        "nfl": "SF",
+        "pos": "RB",
+        "w16": 1,
+        "w16_proj": 4.42,
+        "season_pts": 78.6,
+        "acq": "Draft Rd 15"
+      },
+      {
+        "slot": "BN",
+        "player": "C.J. Stroud",
+        "nfl": "Hou",
+        "pos": "QB",
+        "w16": 14.06,
+        "w16_proj": 17.06,
+        "season_pts": 285.52,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Tyler Warren",
+        "nfl": "Ind",
+        "pos": "TE",
+        "w16": 17.8,
+        "w16_proj": 9.84,
+        "season_pts": 109.7,
+        "acq": "Draft Rd 5"
+      },
+      {
+        "slot": "BN",
+        "player": "Courtland Sutton",
+        "nfl": "Den",
+        "pos": "WR",
+        "w16": 1.3,
+        "w16_proj": 4.11,
+        "season_pts": 60.9,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "49ers",
+        "nfl": "SF",
+        "pos": "DEF",
+        "w16": 4,
+        "w16_proj": 5.48,
+        "season_pts": 118,
+        "acq": "Waiver"
+      }
+    ],
+    "10": [
+      {
+        "slot": "QB",
+        "player": "Fernando Mendoza",
+        "nfl": "LV",
+        "pos": "QB",
+        "w16": 11.24,
+        "w16_proj": 20.51,
+        "season_pts": 102.52,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "RB",
+        "player": "Kenneth Walker III",
+        "nfl": "KC",
+        "pos": "RB",
+        "w16": 15.6,
+        "w16_proj": 17.44,
+        "season_pts": 249.8,
+        "acq": "Draft Rd 2"
+      },
+      {
+        "slot": "RB",
+        "player": "Brian Robinson Jr.",
+        "nfl": "Atl",
+        "pos": "RB",
+        "w16": 4.2,
+        "w16_proj": 12.58,
+        "season_pts": 60.6,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "WR",
+        "player": "Christian Watson",
+        "nfl": "GB",
+        "pos": "WR",
+        "w16": 8.06,
+        "w16_proj": 14.74,
+        "season_pts": 226.86,
+        "acq": "Draft Rd 5"
+      },
+      {
+        "slot": "WR",
+        "player": "Tee Higgins",
+        "nfl": "Cin",
+        "pos": "WR",
+        "w16": 6.8,
+        "w16_proj": 15.41,
+        "season_pts": 187.7,
+        "acq": "Draft Rd 4"
+      },
+      {
+        "slot": "TE",
+        "player": "George Kittle",
+        "nfl": "SF",
+        "pos": "TE",
+        "w16": 3.7,
+        "w16_proj": 11.87,
+        "season_pts": 173.4,
+        "acq": "Draft Rd 7"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "Parker Washington",
+        "nfl": "Jax",
+        "pos": "WR",
+        "w16": 0.9,
+        "w16_proj": 15.18,
+        "season_pts": 140.8,
+        "acq": "Draft Rd 6"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "KC Concepcion Jr.",
+        "nfl": "Cle",
+        "pos": "WR",
+        "w16": 4,
+        "w16_proj": 10.1,
+        "season_pts": 125.8,
+        "acq": "Draft Rd 10"
+      },
+      {
+        "slot": "DEF",
+        "player": "Saints",
+        "nfl": "NO",
+        "pos": "DEF",
+        "w16": 11,
+        "w16_proj": 7.8,
+        "season_pts": 82,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Jacory Croskey-Merritt",
+        "nfl": "Was",
+        "pos": "RB",
+        "w16": 20.7,
+        "w16_proj": 8.78,
+        "season_pts": 119.2,
+        "acq": "Draft Rd 8"
+      },
+      {
+        "slot": "BN",
+        "player": "Jalen Coker",
+        "nfl": "Car",
+        "pos": "WR",
+        "w16": 12.3,
+        "w16_proj": 9.06,
+        "season_pts": 132.8,
+        "acq": "Draft Rd 11"
+      },
+      {
+        "slot": "BN",
+        "player": "Jaylen Waddle",
+        "nfl": "Den",
+        "pos": "WR",
+        "w16": 7.4,
+        "w16_proj": 8.51,
+        "season_pts": 114.5,
+        "acq": "Draft Rd 3"
+      },
+      {
+        "slot": "BN",
+        "player": "Reggie Virgil",
+        "nfl": "Ari",
+        "pos": "WR",
+        "w16": 3.5,
+        "w16_proj": 7.86,
+        "season_pts": 51.2,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Jahan Dotson",
+        "nfl": "Atl",
+        "pos": "WR",
+        "w16": 10.2,
+        "w16_proj": 9.38,
+        "season_pts": 90.5,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Browns",
+        "nfl": "Cle",
+        "pos": "DEF",
+        "w16": 17,
+        "w16_proj": 6.06,
+        "season_pts": 106,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "IR",
+        "player": "Chase Brown",
+        "nfl": "Cin",
+        "pos": "RB",
+        "w16": 0,
+        "w16_proj": 0,
+        "season_pts": 153.2,
+        "acq": "Draft Rd 1"
+      }
+    ],
+    "7": [
+      {
+        "slot": "QB",
+        "player": "Josh Allen",
+        "nfl": "Buf",
+        "pos": "QB",
+        "w16": 26.14,
+        "w16_proj": 22.57,
+        "season_pts": 367.72,
+        "acq": "Draft Rd 2"
+      },
+      {
+        "slot": "RB",
+        "player": "Travis Etienne Jr.",
+        "nfl": "NO",
+        "pos": "RB",
+        "w16": 6.2,
+        "w16_proj": 12.03,
+        "season_pts": 92.7,
+        "acq": "Draft Rd 3"
+      },
+      {
+        "slot": "RB",
+        "player": "Jahmyr Gibbs",
+        "nfl": "Det",
+        "pos": "RB",
+        "w16": 22.4,
+        "w16_proj": 24.96,
+        "season_pts": 376.5,
+        "acq": "Draft Rd 1"
+      },
+      {
+        "slot": "WR",
+        "player": "DJ Moore",
+        "nfl": "Buf",
+        "pos": "WR",
+        "w16": 12.5,
+        "w16_proj": 11.57,
+        "season_pts": 149.8,
+        "acq": "Draft Rd 5"
+      },
+      {
+        "slot": "WR",
+        "player": "Jakobi Meyers",
+        "nfl": "Jax",
+        "pos": "WR",
+        "w16": 13.6,
+        "w16_proj": 9.33,
+        "season_pts": 132.7,
+        "acq": "Draft Rd 11"
+      },
+      {
+        "slot": "TE",
+        "player": "Mike Gesicki",
+        "nfl": "Cin",
+        "pos": "TE",
+        "w16": 7.6,
+        "w16_proj": 6.48,
+        "season_pts": 98.1,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "Tetairoa McMillan",
+        "nfl": "Car",
+        "pos": "WR",
+        "w16": 16.7,
+        "w16_proj": 12.81,
+        "season_pts": 217.1,
+        "acq": "Draft Rd 4"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "Tyler Allgeier",
+        "nfl": "Ari",
+        "pos": "RB",
+        "w16": 14.5,
+        "w16_proj": 9.19,
+        "season_pts": 140.7,
+        "acq": "Draft Rd 10"
+      },
+      {
+        "slot": "DEF",
+        "player": "Panthers",
+        "nfl": "Car",
+        "pos": "DEF",
+        "w16": 18,
+        "w16_proj": 7.57,
+        "season_pts": 95,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Mike Evans",
+        "nfl": "SF",
+        "pos": "WR",
+        "w16": 0,
+        "w16_proj": 0,
+        "season_pts": 123.1,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Carnell Tate",
+        "nfl": "Ten",
+        "pos": "WR",
+        "w16": 0,
+        "w16_proj": 0,
+        "season_pts": 142.7,
+        "acq": "Draft Rd 7"
+      },
+      {
+        "slot": "BN",
+        "player": "Jordan Mason",
+        "nfl": "Min",
+        "pos": "RB",
+        "w16": 7.5,
+        "w16_proj": 7.94,
+        "season_pts": 81.8,
+        "acq": "Draft Rd 8"
+      },
+      {
+        "slot": "BN",
+        "player": "Ryan Flournoy",
+        "nfl": "Dal",
+        "pos": "WR",
+        "w16": 0,
+        "w16_proj": 7.17,
+        "season_pts": 96.5,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "J.K. Dobbins",
+        "nfl": "Jax",
+        "pos": "RB",
+        "w16": 9.4,
+        "w16_proj": 5.33,
+        "season_pts": 84.2,
+        "acq": "Draft Rd 6"
+      },
+      {
+        "slot": "BN",
+        "player": "Mack Hollins",
+        "nfl": "NE",
+        "pos": "WR",
+        "w16": 0,
+        "w16_proj": 7.15,
+        "season_pts": 72.3,
+        "acq": "Waiver"
+      }
+    ],
+    "3": [
+      {
+        "slot": "QB",
+        "player": "Justin Herbert",
+        "nfl": "LAC",
+        "pos": "QB",
+        "w16": 19.92,
+        "w16_proj": 18.27,
+        "season_pts": 213.24,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "RB",
+        "player": "James Cook III",
+        "nfl": "Buf",
+        "pos": "RB",
+        "w16": 11.6,
+        "w16_proj": 15.35,
+        "season_pts": 260.9,
+        "acq": "Draft Rd 1"
+      },
+      {
+        "slot": "RB",
+        "player": "Bhayshul Tuten",
+        "nfl": "Jax",
+        "pos": "RB",
+        "w16": 11.5,
+        "w16_proj": 14.54,
+        "season_pts": 184.1,
+        "acq": "Draft Rd 6"
+      },
+      {
+        "slot": "WR",
+        "player": "Jameson Williams",
+        "nfl": "Det",
+        "pos": "WR",
+        "w16": 13,
+        "w16_proj": 12.83,
+        "season_pts": 182.2,
+        "acq": "Draft Rd 5"
+      },
+      {
+        "slot": "WR",
+        "player": "Rome Odunze",
+        "nfl": "Chi",
+        "pos": "WR",
+        "w16": 8.6,
+        "w16_proj": 11.29,
+        "season_pts": 160,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "TE",
+        "player": "Travis Kelce",
+        "nfl": "KC",
+        "pos": "TE",
+        "w16": 9,
+        "w16_proj": 10.55,
+        "season_pts": 160.4,
+        "acq": "Draft Rd 8"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "Aaron Jones Sr.",
+        "nfl": "Min",
+        "pos": "RB",
+        "w16": 11,
+        "w16_proj": 9.6,
+        "season_pts": 152.5,
+        "acq": "Draft Rd 9"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "Rashee Rice",
+        "nfl": "KC",
+        "pos": "WR",
+        "w16": 15.6,
+        "w16_proj": 8.29,
+        "season_pts": 104.1,
+        "acq": "Draft Rd 3"
+      },
+      {
+        "slot": "DEF",
+        "player": "Chargers",
+        "nfl": "LAC",
+        "pos": "DEF",
+        "w16": 9,
+        "w16_proj": 7,
+        "season_pts": 81,
+        "acq": "Draft Rd 15"
+      },
+      {
+        "slot": "BN",
+        "player": "Patrick Mahomes",
+        "nfl": "KC",
+        "pos": "QB",
+        "w16": 14.84,
+        "w16_proj": 18.08,
+        "season_pts": 265.94,
+        "acq": "Draft Rd 12"
+      },
+      {
+        "slot": "BN",
+        "player": "Alvin Kamara",
+        "nfl": "NO",
+        "pos": "RB",
+        "w16": 9.8,
+        "w16_proj": 3.49,
+        "season_pts": 97.8,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Pat Freiermuth",
+        "nfl": "Pit",
+        "pos": "TE",
+        "w16": 0,
+        "w16_proj": 0,
+        "season_pts": 109,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Adonai Mitchell",
+        "nfl": "NYJ",
+        "pos": "WR",
+        "w16": 0,
+        "w16_proj": 7.18,
+        "season_pts": 78.4,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Bears",
+        "nfl": "Chi",
+        "pos": "DEF",
+        "w16": 7,
+        "w16_proj": 6.39,
+        "season_pts": 115,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "IR",
+        "player": "Davante Adams",
+        "nfl": "LAR",
+        "pos": "WR",
+        "w16": 0,
+        "w16_proj": 0,
+        "season_pts": 87,
+        "acq": "Draft Rd 4"
+      }
+    ],
+    "8": [
+      {
+        "slot": "QB",
+        "player": "Jayden Daniels",
+        "nfl": "Was",
+        "pos": "QB",
+        "w16": 13.42,
+        "w16_proj": 16.99,
+        "season_pts": 207.38,
+        "acq": "Draft Rd 7"
+      },
+      {
+        "slot": "RB",
+        "player": "Jaylen Warren",
+        "nfl": "Pit",
+        "pos": "RB",
+        "w16": 3.6,
+        "w16_proj": 12.84,
+        "season_pts": 169.5,
+        "acq": "Draft Rd 6"
+      },
+      {
+        "slot": "RB",
+        "player": "Rhamondre Stevenson",
+        "nfl": "NE",
+        "pos": "RB",
+        "w16": 6.4,
+        "w16_proj": 14.51,
+        "season_pts": 181.6,
+        "acq": "Trade"
+      },
+      {
+        "slot": "WR",
+        "player": "Jaxon Smith-Njigba",
+        "nfl": "Sea",
+        "pos": "WR",
+        "w16": 22.7,
+        "w16_proj": 18.57,
+        "season_pts": 327.46,
+        "acq": "Draft Rd 1"
+      },
+      {
+        "slot": "WR",
+        "player": "Elic Ayomanor",
+        "nfl": "Ten",
+        "pos": "WR",
+        "w16": 5.7,
+        "w16_proj": 11.14,
+        "season_pts": 95,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "TE",
+        "player": "Isaiah Likely",
+        "nfl": "NYG",
+        "pos": "TE",
+        "w16": 19.1,
+        "w16_proj": 11.49,
+        "season_pts": 189.9,
+        "acq": "Draft Rd 9"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "Brock Bowers",
+        "nfl": "LV",
+        "pos": "TE",
+        "w16": 14.5,
+        "w16_proj": 15.95,
+        "season_pts": 161.8,
+        "acq": "Draft Rd 2"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "Khalil Shakir",
+        "nfl": "Buf",
+        "pos": "WR",
+        "w16": 19.8,
+        "w16_proj": 9.71,
+        "season_pts": 161.4,
+        "acq": "Draft Rd 12"
+      },
+      {
+        "slot": "DEF",
+        "player": "Buccaneers",
+        "nfl": "TB",
+        "pos": "DEF",
+        "w16": 10,
+        "w16_proj": 6.81,
+        "season_pts": 126,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "RJ Harvey",
+        "nfl": "Den",
+        "pos": "RB",
+        "w16": 10.7,
+        "w16_proj": 9.4,
+        "season_pts": 101,
+        "acq": "Draft Rd 11"
+      },
+      {
+        "slot": "BN",
+        "player": "Stefon Diggs",
+        "nfl": "Was",
+        "pos": "WR",
+        "w16": 1.2,
+        "w16_proj": 9.84,
+        "season_pts": 131.6,
+        "acq": "Draft Rd 8"
+      },
+      {
+        "slot": "BN",
+        "player": "Bryce Young",
+        "nfl": "Car",
+        "pos": "QB",
+        "w16": 13.28,
+        "w16_proj": 17.51,
+        "season_pts": 289.96,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Brenton Strange",
+        "nfl": "Jax",
+        "pos": "TE",
+        "w16": 6,
+        "w16_proj": 7.58,
+        "season_pts": 84.9,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Tommy Tremble",
+        "nfl": "Car",
+        "pos": "TE",
+        "w16": -0.1,
+        "w16_proj": 8.03,
+        "season_pts": 99.6,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Jeremiyah Love",
+        "nfl": "Ari",
+        "pos": "RB",
+        "w16": 12.3,
+        "w16_proj": 7.19,
+        "season_pts": 60.2,
+        "acq": "Draft Rd 3"
+      }
+    ],
+    "6": [
+      {
+        "slot": "QB",
+        "player": "Joe Burrow",
+        "nfl": "Cin",
+        "pos": "QB",
+        "w16": 21.48,
+        "w16_proj": 24.81,
+        "season_pts": 341.92,
+        "acq": "Draft Rd 4"
+      },
+      {
+        "slot": "RB",
+        "player": "Braelon Allen",
+        "nfl": "NYJ",
+        "pos": "RB",
+        "w16": 19.5,
+        "w16_proj": 10.63,
+        "season_pts": 163.8,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "RB",
+        "player": "Justice Hill",
+        "nfl": "Bal",
+        "pos": "RB",
+        "w16": 16.8,
+        "w16_proj": 8.44,
+        "season_pts": 124.7,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "WR",
+        "player": "Pat Bryant",
+        "nfl": "Den",
+        "pos": "WR",
+        "w16": 22.1,
+        "w16_proj": 11.38,
+        "season_pts": 135.3,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "WR",
+        "player": "Germie Bernard",
+        "nfl": "Pit",
+        "pos": "WR",
+        "w16": 6.8,
+        "w16_proj": 6.39,
+        "season_pts": 84.4,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "TE",
+        "player": "Hunter Henry",
+        "nfl": "NE",
+        "pos": "TE",
+        "w16": 2.7,
+        "w16_proj": 6.6,
+        "season_pts": 104.9,
+        "acq": "Draft Rd 11"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "Kyren Williams",
+        "nfl": "LAR",
+        "pos": "RB",
+        "w16": 7.6,
+        "w16_proj": 7.64,
+        "season_pts": 185.3,
+        "acq": "Draft Rd 2"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "Dylan Sampson",
+        "nfl": "Cle",
+        "pos": "RB",
+        "w16": 6.6,
+        "w16_proj": 6.78,
+        "season_pts": 72.2,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "DEF",
+        "player": "Broncos",
+        "nfl": "Den",
+        "pos": "DEF",
+        "w16": 8,
+        "w16_proj": 5.48,
+        "season_pts": 106,
+        "acq": "Draft Rd 12"
+      },
+      {
+        "slot": "BN",
+        "player": "DeMario Douglas",
+        "nfl": "NE",
+        "pos": "WR",
+        "w16": 0.8,
+        "w16_proj": 6.3,
+        "season_pts": 105.8,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Bucky Irving",
+        "nfl": "TB",
+        "pos": "RB",
+        "w16": 0,
+        "w16_proj": 0,
+        "season_pts": 221.4,
+        "acq": "Draft Rd 5"
+      },
+      {
+        "slot": "BN",
+        "player": "Tank Dell",
+        "nfl": "Hou",
+        "pos": "WR",
+        "w16": 0,
+        "w16_proj": 0,
+        "season_pts": 58,
+        "acq": "Draft Rd 15"
+      },
+      {
+        "slot": "BN",
+        "player": "Chris Godwin Jr.",
+        "nfl": "TB",
+        "pos": "WR",
+        "w16": 7.3,
+        "w16_proj": 3.55,
+        "season_pts": 63.3,
+        "acq": "Draft Rd 7"
+      },
+      {
+        "slot": "BN",
+        "player": "Dalton Schultz",
+        "nfl": "Hou",
+        "pos": "TE",
+        "w16": 0,
+        "w16_proj": 5.66,
+        "season_pts": 84.9,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "IR",
+        "player": "Jonathon Brooks",
+        "nfl": "Car",
+        "pos": "RB",
+        "w16": 2.5,
+        "w16_proj": 4.18,
+        "season_pts": 31,
+        "acq": "Draft Rd 8"
+      }
+    ],
+    "5": [
+      {
+        "slot": "QB",
+        "player": "Jordan Love",
+        "nfl": "GB",
+        "pos": "QB",
+        "w16": 17.2,
+        "w16_proj": 19.16,
+        "season_pts": 311.98,
+        "acq": "Draft Rd 15"
+      },
+      {
+        "slot": "RB",
+        "player": "Jonah Coleman",
+        "nfl": "Den",
+        "pos": "RB",
+        "w16": 6.7,
+        "w16_proj": 12.38,
+        "season_pts": 149.6,
+        "acq": "Draft Rd 11"
+      },
+      {
+        "slot": "RB",
+        "player": "Derrick Henry",
+        "nfl": "Bal",
+        "pos": "RB",
+        "w16": 0.4,
+        "w16_proj": 13.81,
+        "season_pts": 199.88,
+        "acq": "Draft Rd 2"
+      },
+      {
+        "slot": "WR",
+        "player": "Ladd McConkey",
+        "nfl": "LAC",
+        "pos": "WR",
+        "w16": 7.7,
+        "w16_proj": 11.99,
+        "season_pts": 105.8,
+        "acq": "Draft Rd 4"
+      },
+      {
+        "slot": "WR",
+        "player": "CeeDee Lamb",
+        "nfl": "Dal",
+        "pos": "WR",
+        "w16": 9.2,
+        "w16_proj": 17.99,
+        "season_pts": 255.8,
+        "acq": "Draft Rd 1"
+      },
+      {
+        "slot": "TE",
+        "player": "T.J. Hockenson",
+        "nfl": "Min",
+        "pos": "TE",
+        "w16": 6.4,
+        "w16_proj": 9.88,
+        "season_pts": 127.3,
+        "acq": "Draft Rd 14"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "Cooper Kupp",
+        "nfl": "Sea",
+        "pos": "WR",
+        "w16": 1.7,
+        "w16_proj": 5.37,
+        "season_pts": 92.2,
+        "acq": "Trade"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "Samaje Perine",
+        "nfl": "Cin",
+        "pos": "RB",
+        "w16": 30.1,
+        "w16_proj": 14.52,
+        "season_pts": 111.9,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "DEF",
+        "player": "Lions",
+        "nfl": "Det",
+        "pos": "DEF",
+        "w16": 6,
+        "w16_proj": 7.35,
+        "season_pts": 100,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Cam Skattebo",
+        "nfl": "NYG",
+        "pos": "RB",
+        "w16": 3.3,
+        "w16_proj": 10.11,
+        "season_pts": 129.4,
+        "acq": "Draft Rd 3"
+      },
+      {
+        "slot": "BN",
+        "player": "Austin Ekeler",
+        "nfl": "Was",
+        "pos": "RB",
+        "w16": 3,
+        "w16_proj": 4.58,
+        "season_pts": 54.6,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Ameer Abdullah",
+        "nfl": "Jax",
+        "pos": "RB",
+        "w16": 7.2,
+        "w16_proj": 0.74,
+        "season_pts": 32.6,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Romeo Doubs",
+        "nfl": "NE",
+        "pos": "WR",
+        "w16": 1.2,
+        "w16_proj": 6.47,
+        "season_pts": 67.3,
+        "acq": "Draft Rd 10"
+      },
+      {
+        "slot": "BN",
+        "player": "Dak Prescott",
+        "nfl": "Dal",
+        "pos": "QB",
+        "w16": 21.88,
+        "w16_proj": 21.11,
+        "season_pts": 330.04,
+        "acq": "Draft Rd 7"
+      },
+      {
+        "slot": "BN",
+        "player": "Tyler Higbee",
+        "nfl": "LAR",
+        "pos": "TE",
+        "w16": 3.4,
+        "w16_proj": 5.48,
+        "season_pts": 69.6,
+        "acq": "Waiver"
+      }
+    ],
+    "9": [
+      {
+        "slot": "QB",
+        "player": "Spencer Rattler",
+        "nfl": "NO",
+        "pos": "QB",
+        "w16": 24.52,
+        "w16_proj": 19.41,
+        "season_pts": 85.8,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "RB",
+        "player": "Tony Pollard",
+        "nfl": "Ten",
+        "pos": "RB",
+        "w16": 18,
+        "w16_proj": 17.34,
+        "season_pts": 220.4,
+        "acq": "Draft Rd 6"
+      },
+      {
+        "slot": "RB",
+        "player": "Jonathan Taylor",
+        "nfl": "Ind",
+        "pos": "RB",
+        "w16": 13,
+        "w16_proj": 14.48,
+        "season_pts": 229.6,
+        "acq": "Draft Rd 1"
+      },
+      {
+        "slot": "WR",
+        "player": "Luther Burden III",
+        "nfl": "Chi",
+        "pos": "WR",
+        "w16": 3.7,
+        "w16_proj": 11.13,
+        "season_pts": 161.1,
+        "acq": "Draft Rd 5"
+      },
+      {
+        "slot": "WR",
+        "player": "Garrett Wilson",
+        "nfl": "NYJ",
+        "pos": "WR",
+        "w16": 22.1,
+        "w16_proj": 11.66,
+        "season_pts": 164,
+        "acq": "Draft Rd 4"
+      },
+      {
+        "slot": "TE",
+        "player": "Trey McBride",
+        "nfl": "Ari",
+        "pos": "TE",
+        "w16": 3.2,
+        "w16_proj": 12.84,
+        "season_pts": 183.7,
+        "acq": "Draft Rd 3"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "Javonte Williams",
+        "nfl": "Dal",
+        "pos": "RB",
+        "w16": 5.4,
+        "w16_proj": 13.13,
+        "season_pts": 229.5,
+        "acq": "Draft Rd 2"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "Sean Tucker",
+        "nfl": "TB",
+        "pos": "RB",
+        "w16": 20.4,
+        "w16_proj": 15.26,
+        "season_pts": 65.5,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "DEF",
+        "player": "Ravens",
+        "nfl": "Bal",
+        "pos": "DEF",
+        "w16": 8,
+        "w16_proj": 7.65,
+        "season_pts": 79,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Zach Charbonnet",
+        "nfl": "Sea",
+        "pos": "RB",
+        "w16": 0,
+        "w16_proj": 0,
+        "season_pts": 80,
+        "acq": "Draft Rd 14"
+      },
+      {
+        "slot": "BN",
+        "player": "Emeka Egbuka",
+        "nfl": "TB",
+        "pos": "WR",
+        "w16": 18.9,
+        "w16_proj": 8.17,
+        "season_pts": 118.8,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Caleb Douglas",
+        "nfl": "Mia",
+        "pos": "WR",
+        "w16": 22,
+        "w16_proj": 10.79,
+        "season_pts": 115.1,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Jordan Addison",
+        "nfl": "Min",
+        "pos": "WR",
+        "w16": 4.7,
+        "w16_proj": 9.37,
+        "season_pts": 81.8,
+        "acq": "Draft Rd 8"
+      },
+      {
+        "slot": "BN",
+        "player": "Devaughn Vele",
+        "nfl": "NO",
+        "pos": "WR",
+        "w16": 2.6,
+        "w16_proj": 7.13,
+        "season_pts": 113.4,
+        "acq": "Draft Rd 12"
+      },
+      {
+        "slot": "BN",
+        "player": "Harrison Wallace III",
+        "nfl": "Ari",
+        "pos": "WR",
+        "w16": 7,
+        "w16_proj": 10.27,
+        "season_pts": 53.8,
+        "acq": "Waiver"
+      }
+    ],
+    "1": [
+      {
+        "slot": "QB",
+        "player": "Brock Purdy",
+        "nfl": "SF",
+        "pos": "QB",
+        "w16": 4.64,
+        "w16_proj": 19.5,
+        "season_pts": 307.18,
+        "acq": "Draft Rd 13"
+      },
+      {
+        "slot": "RB",
+        "player": "Omarion Hampton",
+        "nfl": "LAC",
+        "pos": "RB",
+        "w16": 9.8,
+        "w16_proj": 12.94,
+        "season_pts": 142.1,
+        "acq": "Draft Rd 2"
+      },
+      {
+        "slot": "RB",
+        "player": "Blake Corum",
+        "nfl": "LAR",
+        "pos": "RB",
+        "w16": 14,
+        "w16_proj": 13.95,
+        "season_pts": 196.5,
+        "acq": "Draft Rd 7"
+      },
+      {
+        "slot": "WR",
+        "player": "Amon-Ra St. Brown",
+        "nfl": "Det",
+        "pos": "WR",
+        "w16": 12.9,
+        "w16_proj": 15.53,
+        "season_pts": 228.3,
+        "acq": "Draft Rd 1"
+      },
+      {
+        "slot": "WR",
+        "player": "Chris Olave",
+        "nfl": "NO",
+        "pos": "WR",
+        "w16": 15.4,
+        "w16_proj": 13.75,
+        "season_pts": 207.8,
+        "acq": "Draft Rd 3"
+      },
+      {
+        "slot": "TE",
+        "player": "Colston Loveland",
+        "nfl": "Chi",
+        "pos": "TE",
+        "w16": 3.7,
+        "w16_proj": 7.47,
+        "season_pts": 77.9,
+        "acq": "Trade"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "Josh Jacobs",
+        "nfl": "GB",
+        "pos": "RB",
+        "w16": 4.6,
+        "w16_proj": 14.03,
+        "season_pts": 85.7,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "Zay Flowers",
+        "nfl": "Bal",
+        "pos": "WR",
+        "w16": 8.4,
+        "w16_proj": 13.84,
+        "season_pts": 178.9,
+        "acq": "Draft Rd 4"
+      },
+      {
+        "slot": "DEF",
+        "player": "Packers",
+        "nfl": "GB",
+        "pos": "DEF",
+        "w16": 5,
+        "w16_proj": 5.56,
+        "season_pts": 99,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Juwan Johnson",
+        "nfl": "NO",
+        "pos": "TE",
+        "w16": 10.7,
+        "w16_proj": 7.26,
+        "season_pts": 98.7,
+        "acq": "Draft Rd 11"
+      },
+      {
+        "slot": "BN",
+        "player": "Jordyn Tyson",
+        "nfl": "NO",
+        "pos": "WR",
+        "w16": 11.6,
+        "w16_proj": 7.68,
+        "season_pts": 55.6,
+        "acq": "Draft Rd 12"
+      },
+      {
+        "slot": "BN",
+        "player": "Trevor Lawrence",
+        "nfl": "Jax",
+        "pos": "QB",
+        "w16": 14.64,
+        "w16_proj": 21.11,
+        "season_pts": 246.52,
+        "acq": "Draft Rd 9"
+      },
+      {
+        "slot": "BN",
+        "player": "Raheim Sanders",
+        "nfl": "Cle",
+        "pos": "RB",
+        "w16": 0.9,
+        "w16_proj": 3.49,
+        "season_pts": 53.3,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Mike Washington Jr.",
+        "nfl": "LV",
+        "pos": "RB",
+        "w16": 3.2,
+        "w16_proj": 6.12,
+        "season_pts": 60.8,
+        "acq": "Waiver"
+      }
+    ],
+    "12": [
+      {
+        "slot": "QB",
+        "player": "Anthony Richardson Sr.",
+        "nfl": "Ind",
+        "pos": "QB",
+        "w16": 20.42,
+        "w16_proj": 19.64,
+        "season_pts": 82.16,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "RB",
+        "player": "Ollie Gordon II",
+        "nfl": "Mia",
+        "pos": "RB",
+        "w16": 14.3,
+        "w16_proj": 10.86,
+        "season_pts": 131,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "RB",
+        "player": "Emanuel Wilson",
+        "nfl": "Sea",
+        "pos": "RB",
+        "w16": 12.9,
+        "w16_proj": 11.34,
+        "season_pts": 112.7,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "WR",
+        "player": "Nico Collins",
+        "nfl": "Hou",
+        "pos": "WR",
+        "w16": 2.8,
+        "w16_proj": 11.39,
+        "season_pts": 147.8,
+        "acq": "Draft Rd 3"
+      },
+      {
+        "slot": "WR",
+        "player": "Ja'Marr Chase",
+        "nfl": "Cin",
+        "pos": "WR",
+        "w16": 11.5,
+        "w16_proj": 18.25,
+        "season_pts": 238.2,
+        "acq": "Draft Rd 1"
+      },
+      {
+        "slot": "TE",
+        "player": "Gunnar Helm",
+        "nfl": "Ten",
+        "pos": "TE",
+        "w16": 1.2,
+        "w16_proj": 7.44,
+        "season_pts": 64.3,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "Tank Bigsby",
+        "nfl": "Phi",
+        "pos": "RB",
+        "w16": 12.7,
+        "w16_proj": 11.15,
+        "season_pts": 30.1,
+        "acq": "Draft Rd 12"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "Keenan Allen",
+        "nfl": "SF",
+        "pos": "WR",
+        "w16": 11.4,
+        "w16_proj": 9.09,
+        "season_pts": 114.8,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "DEF",
+        "player": "Jets",
+        "nfl": "NYJ",
+        "pos": "DEF",
+        "w16": 15,
+        "w16_proj": 7.32,
+        "season_pts": 95,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Xavier Restrepo",
+        "nfl": "Ten",
+        "pos": "WR",
+        "w16": 5,
+        "w16_proj": 9.68,
+        "season_pts": 34.7,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Tre Tucker",
+        "nfl": "LV",
+        "pos": "WR",
+        "w16": 1.3,
+        "w16_proj": 9.07,
+        "season_pts": 130.1,
+        "acq": "Draft Rd 15"
+      },
+      {
+        "slot": "BN",
+        "player": "Cade Otton",
+        "nfl": "TB",
+        "pos": "TE",
+        "w16": 3.6,
+        "w16_proj": 5.95,
+        "season_pts": 75,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Quinshon Judkins",
+        "nfl": "Cle",
+        "pos": "RB",
+        "w16": 4.5,
+        "w16_proj": 8.01,
+        "season_pts": 117.2,
+        "acq": "Draft Rd 5"
+      },
+      {
+        "slot": "BN",
+        "player": "Rico Dowdle",
+        "nfl": "Pit",
+        "pos": "RB",
+        "w16": 3.6,
+        "w16_proj": 8.9,
+        "season_pts": 65.5,
+        "acq": "Draft Rd 6"
+      },
+      {
+        "slot": "BN",
+        "player": "Omar Cooper Jr.",
+        "nfl": "NYJ",
+        "pos": "WR",
+        "w16": 14.2,
+        "w16_proj": 6.95,
+        "season_pts": 72.1,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "IR",
+        "player": "Drake Maye",
+        "nfl": "NE",
+        "pos": "QB",
+        "w16": 0,
+        "w16_proj": 0,
+        "season_pts": 193.2,
+        "acq": "Draft Rd 4"
+      }
+    ],
+    "2": [
+      {
+        "slot": "QB",
+        "player": "Bo Nix",
+        "nfl": "Den",
+        "pos": "QB",
+        "w16": 18.44,
+        "w16_proj": 17.72,
+        "season_pts": 232.82,
+        "acq": "Draft Rd 5"
+      },
+      {
+        "slot": "RB",
+        "player": "Bijan Robinson",
+        "nfl": "Atl",
+        "pos": "RB",
+        "w16": 0,
+        "w16_proj": 0,
+        "season_pts": 240.6,
+        "acq": "Draft Rd 1"
+      },
+      {
+        "slot": "RB",
+        "player": "Kyle Monangai",
+        "nfl": "Chi",
+        "pos": "RB",
+        "w16": 7.3,
+        "w16_proj": 8.87,
+        "season_pts": 116.7,
+        "acq": "Trade"
+      },
+      {
+        "slot": "WR",
+        "player": "DK Metcalf",
+        "nfl": "Pit",
+        "pos": "WR",
+        "w16": 6.7,
+        "w16_proj": 8.4,
+        "season_pts": 122.5,
+        "acq": "Draft Rd 7"
+      },
+      {
+        "slot": "WR",
+        "player": "DeVonta Smith",
+        "nfl": "Phi",
+        "pos": "WR",
+        "w16": 5.9,
+        "w16_proj": 11.66,
+        "season_pts": 137.9,
+        "acq": "Draft Rd 3"
+      },
+      {
+        "slot": "TE",
+        "player": "Sam LaPorta",
+        "nfl": "Det",
+        "pos": "TE",
+        "w16": 4,
+        "w16_proj": 9.26,
+        "season_pts": 113.7,
+        "acq": "Draft Rd 6"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "Drake London",
+        "nfl": "Atl",
+        "pos": "WR",
+        "w16": 0,
+        "w16_proj": 0,
+        "season_pts": 168.7,
+        "acq": "Draft Rd 2"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "Konata Mumpfield",
+        "nfl": "LAR",
+        "pos": "WR",
+        "w16": 10.3,
+        "w16_proj": 8.13,
+        "season_pts": 82.4,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "DEF",
+        "player": "Texans",
+        "nfl": "Hou",
+        "pos": "DEF",
+        "w16": 9,
+        "w16_proj": 8.23,
+        "season_pts": 97,
+        "acq": "Draft Rd 11"
+      },
+      {
+        "slot": "BN",
+        "player": "Jared Goff",
+        "nfl": "Det",
+        "pos": "QB",
+        "w16": 13,
+        "w16_proj": 19.8,
+        "season_pts": 269.7,
+        "acq": "Draft Rd 15"
+      },
+      {
+        "slot": "BN",
+        "player": "Antonio Williams",
+        "nfl": "Was",
+        "pos": "WR",
+        "w16": 18.8,
+        "w16_proj": 8.36,
+        "season_pts": 111.9,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Darren Waller",
+        "nfl": "Car",
+        "pos": "TE",
+        "w16": 0,
+        "w16_proj": 0,
+        "season_pts": 87,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Dalton Kincaid",
+        "nfl": "Buf",
+        "pos": "TE",
+        "w16": 14.6,
+        "w16_proj": 7.22,
+        "season_pts": 112.6,
+        "acq": "Draft Rd 9"
+      },
+      {
+        "slot": "BN",
+        "player": "Audric Estime",
+        "nfl": "NO",
+        "pos": "RB",
+        "w16": 22.2,
+        "w16_proj": 6.34,
+        "season_pts": 79.7,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Michael Pittman Jr.",
+        "nfl": "Pit",
+        "pos": "WR",
+        "w16": 0.9,
+        "w16_proj": 3.01,
+        "season_pts": 20,
+        "acq": "Draft Rd 8"
+      },
+      {
+        "slot": "IR",
+        "player": "David Montgomery",
+        "nfl": "Hou",
+        "pos": "RB",
+        "w16": 0,
+        "w16_proj": 0,
+        "season_pts": 67.7,
+        "acq": "Draft Rd 4"
+      }
+    ],
+    "11": [
+      {
+        "slot": "QB",
+        "player": "Kirk Cousins",
+        "nfl": "Min",
+        "pos": "QB",
+        "w16": 14.34,
+        "w16_proj": 17.3,
+        "season_pts": 279.66,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "RB",
+        "player": "Woody Marks",
+        "nfl": "Hou",
+        "pos": "RB",
+        "w16": 8.9,
+        "w16_proj": 12.55,
+        "season_pts": 103.1,
+        "acq": "Draft Rd 11"
+      },
+      {
+        "slot": "RB",
+        "player": "D'Andre Swift",
+        "nfl": "Chi",
+        "pos": "RB",
+        "w16": 21,
+        "w16_proj": 12.24,
+        "season_pts": 217.4,
+        "acq": "Draft Rd 3"
+      },
+      {
+        "slot": "WR",
+        "player": "Justin Jefferson",
+        "nfl": "Min",
+        "pos": "WR",
+        "w16": 8.9,
+        "w16_proj": 16.01,
+        "season_pts": 183.7,
+        "acq": "Draft Rd 1"
+      },
+      {
+        "slot": "WR",
+        "player": "Josh Downs",
+        "nfl": "KC",
+        "pos": "WR",
+        "w16": 5.2,
+        "w16_proj": 7.79,
+        "season_pts": 103.2,
+        "acq": "Draft Rd 10"
+      },
+      {
+        "slot": "TE",
+        "player": "Kyle Pitts Sr.",
+        "nfl": "Atl",
+        "pos": "TE",
+        "w16": 5.1,
+        "w16_proj": 8.72,
+        "season_pts": 97.4,
+        "acq": "Draft Rd 8"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "Denzel Boston",
+        "nfl": "Cle",
+        "pos": "WR",
+        "w16": 16.4,
+        "w16_proj": 9,
+        "season_pts": 111.9,
+        "acq": "Draft Rd 14"
+      },
+      {
+        "slot": "W/R/T",
+        "player": "Xavier Hutchinson",
+        "nfl": "Hou",
+        "pos": "WR",
+        "w16": 2,
+        "w16_proj": 6.42,
+        "season_pts": 102.4,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "DEF",
+        "player": "Vikings",
+        "nfl": "Min",
+        "pos": "DEF",
+        "w16": 7,
+        "w16_proj": 8.11,
+        "season_pts": 145,
+        "acq": "Draft Rd 15"
+      },
+      {
+        "slot": "BN",
+        "player": "Chig Okonkwo",
+        "nfl": "Was",
+        "pos": "TE",
+        "w16": 3.6,
+        "w16_proj": 6.56,
+        "season_pts": 61.1,
+        "acq": "Waiver"
+      },
+      {
+        "slot": "BN",
+        "player": "Chris Rodriguez Jr.",
+        "nfl": "Jax",
+        "pos": "RB",
+        "w16": 0.3,
+        "w16_proj": 2.51,
+        "season_pts": 83.8,
+        "acq": "Draft Rd 9"
+      },
+      {
+        "slot": "BN",
+        "player": "Deebo Samuel Sr.",
+        "nfl": "SF",
+        "pos": "WR",
+        "w16": 0,
+        "w16_proj": 0,
+        "season_pts": 115.6,
+        "acq": "Draft Rd 12"
+      },
+      {
+        "slot": "BN",
+        "player": "A.J. Brown",
+        "nfl": "NE",
+        "pos": "WR",
+        "w16": 0,
+        "w16_proj": 0,
+        "season_pts": 18.3,
+        "acq": "Draft Rd 2"
+      },
+      {
+        "slot": "BN",
+        "player": "Quentin Johnston",
+        "nfl": "LAC",
+        "pos": "WR",
+        "w16": 12.4,
+        "w16_proj": 9.01,
+        "season_pts": 91.2,
+        "acq": "Draft Rd 7"
+      },
+      {
+        "slot": "BN",
+        "player": "TreVeyon Henderson",
+        "nfl": "NE",
+        "pos": "RB",
+        "w16": 0,
+        "w16_proj": 0,
+        "season_pts": 31.3,
+        "acq": "Draft Rd 5"
+      },
+      {
+        "slot": "IR",
+        "player": "Lamar Jackson",
+        "nfl": "Bal",
+        "pos": "QB",
+        "w16": 0,
+        "w16_proj": 0,
+        "season_pts": 80.08,
+        "acq": "Draft Rd 4"
+      }
+    ]
+  }
+}
